@@ -33,6 +33,15 @@ jobs:
           KALSHI_API_KEY_ID: ${{ secrets.KALSHI_API_KEY_ID }}
           KALSHI_PRIVATE_KEY: ${{ secrets.KALSHI_PRIVATE_KEY }}
         run: python ws_book.py --tail 120 --duration 20400 --out "$RUNNER_TEMP/ws" $SERIES
+      - name: Keep the raw order-book stream (30-day artifact, for testing new L2 hypotheses retroactively)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: l2-raw-${{ github.run_id }}
+          path: ${{ runner.temp }}/ws
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: ignore
       - name: Simulations (0.2 / 0.4 / 0.8 s latency)
         env:
           KALSHI_API_KEY_ID: ${{ secrets.KALSHI_API_KEY_ID }}
