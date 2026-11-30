@@ -44,7 +44,7 @@ def ladder_markets(c, band=0.015, horizon=70 * 60):
     if not os.path.exists(fn): return out
     for ln in open(fn):
         if not ln.strip() or ln.startswith("#"): continue
-        lad, ref = ln.split()[:2]
+        parts = ln.split(); lad, ref = parts[:2]; bd = float(parts[2]) if len(parts) > 2 else band
         try:
             r = c._req("GET", "/markets", params={"series_ticker": ref, "status": "open", "limit": 5}).get("markets", [])
             k = next((float(m["floor_strike"]) for m in r if m.get("floor_strike")), None)
@@ -56,8 +56,8 @@ def ladder_markets(c, band=0.015, horizon=70 * 60):
                 d = c._req("GET", "/markets", params=p); ms = d.get("markets", [])
                 for m in ms:
                     cl = calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))
-                    fs = m.get("floor_strike")
-                    if fs is not None and abs(float(fs) / k - 1) <= band and cl - time.time() <= horizon: out.append((m["ticker"], cl))
+                    fs = m.get("floor_strike") if m.get("floor_strike") is not None else m.get("cap_strike")
+                    if fs is not None and abs(float(fs if fs is not None else 0) / k - 1) <= bd and cl - time.time() <= horizon: out.append((m["ticker"], cl))
                 cur = d.get("cursor")
                 if not cur or not ms: break
         except Exception as e: print("ladder list fail", lad, e, flush=True)

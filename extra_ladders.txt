@@ -1,3 +1,5 @@
-# ladder_series  reference_15m_series   (near-the-money strikes, final 70 minutes; read by ws_book.py)
-KXBTCD KXBTC15M
-KXETHD KXETH15M
+# ladder_series  reference_15m_series  [band, fraction of spot; default 0.015]   (strikes closing within 70 minutes; read by ws_book.py)
+KXBTCD KXBTC15M 0.04
+KXETHD KXETH15M 0.04
+KXBTC KXBTC15M 0.04
+KXETH KXETH15M 0.04
