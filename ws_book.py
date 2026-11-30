@@ -36,7 +36,7 @@ def open_markets(c, series, throttle=()):
             for m in ms:
                 out.append((m["ticker"], calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))))
             if s not in throttle:   # next window before it opens, so the opening book is recorded from its first quote
-                for m in c._req("GET", "/markets", params={"series_ticker": s, "status": "unopened", "limit": 5}).get("markets", []):
+                for m in c._req("GET", "/markets", params={"series_ticker": s, "status": "unopened", "limit": 5, "max_close_ts": int(time.time()) + 900 + 150}).get("markets", []):
                     ot = calendar.timegm(time.strptime(m["open_time"][:19], "%Y-%m-%dT%H:%M:%S"))
                     if ot - time.time() <= 90:
                         out.append((m["ticker"], calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))))

@@ -1,0 +1,28 @@
+"""Shrink the full-window websocket stream for the 30-day artifact: keep every 15M window from subscription until
+HEAD seconds after its open (opening books, H95), all messages of the hourly ladders (H87), and messages without a
+ticker. Usage: python slim_raw.py IN_DIR OUT_DIR [HEAD]"""
+import sys, os, glob, gzip, json, datetime
+from zoneinfo import ZoneInfo
+ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-")
+src, dst = sys.argv[1], sys.argv[2]; head = float(sys.argv[3]) if len(sys.argv) > 3 else 180.0
+os.makedirs(dst, exist_ok=True); opens = {}
+
+def open_s(t):
+    if t not in opens:
+        try: opens[t] = datetime.datetime.strptime(t.split("-")[1], "%y%b%d%H%M").replace(tzinfo=ET).timestamp() - 900
+        except Exception: opens[t] = None
+    return opens[t]
+
+for fn in sorted(glob.glob(f"{src}/*.jsonl.gz")):
+    kept = tot = 0
+    with gzip.open(fn, "rt") as fi, gzip.open(f"{dst}/{os.path.basename(fn)}", "wt") as fo:
+        for ln in fi:
+            tot += 1
+            i = ln.find('"market_ticker":"')
+            if i < 0: fo.write(ln); kept += 1; continue
+            t = ln[i + 17: ln.find('"', i + 17)]
+            if t.startswith(LADDERS): fo.write(ln); kept += 1; continue
+            if "15M" in t.split("-")[0]:
+                op = open_s(t)
+                if op is not None and int(ln[6:ln.find(",")]) / 1e9 <= op + head: fo.write(ln); kept += 1
+    print(os.path.basename(fn), tot, "->", kept, flush=True)
