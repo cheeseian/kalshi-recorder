@@ -1,9 +1,9 @@
 """Shrink the full-window websocket stream for the 30-day artifact: keep every 15M window from subscription until
-HEAD seconds after its open (opening books, H95), all messages of the hourly ladders (H87), and messages without a
+HEAD seconds after its open (opening books, H95), all messages of the hourly ladders (H87) and the coin race (H99m), and messages without a
 ticker. Usage: python slim_raw.py IN_DIR OUT_DIR [HEAD]"""
 import sys, os, glob, gzip, json, datetime
 from zoneinfo import ZoneInfo
-ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-")
+ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-")   # kept in full
 src, dst = sys.argv[1], sys.argv[2]; head = float(sys.argv[3]) if len(sys.argv) > 3 else 180.0
 os.makedirs(dst, exist_ok=True); opens = {}
 
