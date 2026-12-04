@@ -22,6 +22,7 @@ for fn in sorted(glob.glob(f"{src}/*.jsonl.gz")):
             if i < 0: fo.write(ln); kept += 1; continue
             t = ln[i + 17: ln.find('"', i + 17)]
             if t.startswith(LADDERS): fo.write(ln); kept += 1; continue
+            if t.startswith(("KXBTC15M-", "KXETH15M-")) and t.endswith("-00"): fo.write(ln); kept += 1; continue   # H104: windows closing on the hour, in full
             if "15M" in t.split("-")[0]:
                 op = open_s(t)
                 if op is not None and int(ln[6:ln.find(",")]) / 1e9 <= op + head: fo.write(ln); kept += 1
