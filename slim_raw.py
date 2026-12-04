@@ -5,7 +5,7 @@ import sys, os, glob, gzip, json, datetime
 from zoneinfo import ZoneInfo
 ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-")   # kept in full
 src, dst = sys.argv[1], sys.argv[2]; head = float(sys.argv[3]) if len(sys.argv) > 3 else 180.0
-os.makedirs(dst, exist_ok=True); opens = {}
+os.makedirs(dst, exist_ok=True); opens = {}; last_seq = {}; gaps = [0]
 
 def open_s(t):
     if t not in opens:
@@ -18,6 +18,14 @@ for fn in sorted(glob.glob(f"{src}/*.jsonl.gz")):
     with gzip.open(fn, "rt") as fi, gzip.open(f"{dst}/{os.path.basename(fn)}", "wt") as fo:
         for ln in fi:
             tot += 1
+            si, sq = ln.find('"sid":'), ln.find('"seq":')      # sequence gaps are only detectable on the full stream
+            if si >= 0 and sq >= 0:
+                try:
+                    sid = int(ln[si + 6: ln.find(",", si)].strip("} ")); seq = int(ln[sq + 6: ln.find(",", sq)].strip("} "))
+                    if sid in last_seq and seq != last_seq[sid] + 1:
+                        gaps[0] += 1; fo.write('{"rx":%s,"m":{"type":"seq_gap","sid":%d,"expected":%d,"got":%d}}\n' % (ln[6:ln.find(",")], sid, last_seq[sid] + 1, seq))
+                    last_seq[sid] = seq
+                except ValueError: pass
             i = ln.find('"market_ticker":"')
             if i < 0: fo.write(ln); kept += 1; continue
             t = ln[i + 17: ln.find('"', i + 17)]
@@ -26,4 +34,4 @@ for fn in sorted(glob.glob(f"{src}/*.jsonl.gz")):
             if "15M" in t.split("-")[0]:
                 op = open_s(t)
                 if op is not None and int(ln[6:ln.find(",")]) / 1e9 <= op + head: fo.write(ln); kept += 1
-    print(os.path.basename(fn), tot, "->", kept, flush=True)
+    print(os.path.basename(fn), tot, "->", kept, "seq gaps so far", gaps[0], flush=True)
