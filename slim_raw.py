@@ -3,7 +3,7 @@ HEAD seconds after its open (opening books, H95), all messages of the hourly lad
 ticker. Usage: python slim_raw.py IN_DIR OUT_DIR [HEAD]"""
 import sys, os, glob, gzip, json, datetime
 from zoneinfo import ZoneInfo
-ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-")   # kept in full
+ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-", "KXAAAGASD-")   # KXAAAGASD: H119 prospective opening-book test   # kept in full
 src, dst = sys.argv[1], sys.argv[2]; head = float(sys.argv[3]) if len(sys.argv) > 3 else 180.0
 os.makedirs(dst, exist_ok=True); opens = {}; last_seq = {}; gaps = [0]
 
