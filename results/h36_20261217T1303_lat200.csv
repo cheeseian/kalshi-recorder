@@ -1,0 +1,2 @@
+close,ladder,typ,start_ms,min_cost,max_size,secs_to_close,legs,exec_cost,exec_size,end_ms,dur_s,profit_at_size,exec_profit
+1797505200,KXETHD,L,1797505018501,0.99874325,125.0,181.49900007247925,KXETHD-26DEC1706-T1419.99|KXETH15M-26DEC170600-00,,,1797505018502,0.001,0.15709375000000358,
