@@ -65,6 +65,16 @@ jobs:
           zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"(KXALBUMSTREAMS|KXALBUMEQUIV|KXTOPSONG|KXBILLBOARDRUNNERUPSONG|KXTOPALBUM|KXBILLBOARDRUNNERUPALBUM|KXARTISTSTREAMSY)-|"type":"seq_gap"' | gzip -9 > "$f" || true
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "Luminate album / Billboard / artist-streams websocket order books + trades (and seq_gap markers), one asset per run (H141/H142)" || true
           gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
+      - name: Keep the gas and mortgage ladders' order books durably (H125/H136/H145 prospective tests) as a monthly release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/gasmort_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="gasmort-l2-$(date -u +%Y%m)"
+          ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
+          zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"(KXAAAGAS[A-Z]*|KX30YMORTW)-|"type":"seq_gap"' | gzip -9 > "$f" || true
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "AAA gas (KXAAAGAS*) and KX30YMORTW websocket order books + trades (and seq_gap markers), one asset per run (H125/H136/H145)" || true
+          gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
       - name: Simulations (0.2 / 0.4 / 0.8 s latency)
         env:
           KALSHI_API_KEY_ID: ${{ secrets.KALSHI_API_KEY_ID }}
