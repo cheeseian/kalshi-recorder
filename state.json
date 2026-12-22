@@ -1,8 +1,8 @@
 {
  "global_daily": {
-  "chart_date": "2026/12/20",
-  "first_seen_ts": 1797918121.92,
-  "hash": "edadeb0818be306f"
+  "chart_date": "2026/12/21",
+  "first_seen_ts": 1797971624.566,
+  "hash": "3fbd0b68ab6c04d0"
  },
  "global_weekly": {
   "chart_date": "2026/12/17",
@@ -10,9 +10,9 @@
   "hash": "b5f263dce8c079ad"
  },
  "us_daily": {
-  "chart_date": "2026/12/20",
-  "first_seen_ts": 1797918119.249,
-  "hash": "e184afd64bf61476"
+  "chart_date": "2026/12/21",
+  "first_seen_ts": 1797971621.473,
+  "hash": "84af5490641448e9"
  },
  "us_weekly": {
   "chart_date": "2026/12/17",
