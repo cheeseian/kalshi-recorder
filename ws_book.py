@@ -49,12 +49,14 @@ def open_markets(c, series, throttle=(), fast=()):
     return out
 
 def ladder_markets(c, band=0.015, horizon=70 * 60):
-    """Near-the-money hourly ladder strikes (extra_ladders.txt) closing within `horizon` seconds."""
+    """Near-the-money hourly ladder strikes (extra_ladders.txt) closing within `horizon` seconds (per-line overrides)."""
     fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra_ladders.txt"); out = []
     if not os.path.exists(fn): return out
     for ln in open(fn):
         if not ln.strip() or ln.startswith("#"): continue
         parts = ln.split(); lad, ref = parts[:2]; bd = float(parts[2]) if len(parts) > 2 else band
+        hz = float(parts[3]) if len(parts) > 3 else horizon      # optional horizon (s) and event-hour suffix: e.g. the 5pm
+        suf = parts[4] if len(parts) > 4 else None               # daily ladders from 9 h out (H149), event tickers ending '17'
         try:
             r = c._req("GET", "/markets", params={"series_ticker": ref, "status": "open", "limit": 5}).get("markets", [])
             k = next((float(m["floor_strike"]) for m in r if m.get("floor_strike")), None)
@@ -67,11 +69,12 @@ def ladder_markets(c, band=0.015, horizon=70 * 60):
                 for m in ms:
                     cl = calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))
                     fs = m.get("floor_strike") if m.get("floor_strike") is not None else m.get("cap_strike")
-                    if fs is not None and abs(float(fs if fs is not None else 0) / k - 1) <= bd and cl - time.time() <= horizon: out.append((m["ticker"], cl))
+                    if fs is not None and abs(float(fs if fs is not None else 0) / k - 1) <= bd and cl - time.time() <= hz \
+                            and (suf is None or m.get("event_ticker", "").endswith(suf)): out.append((m["ticker"], cl))
                 cur = d.get("cursor")
                 if not cur or not ms: break
         except Exception as e: print("ladder list fail", lad, e, flush=True)
-    return out
+    return list(dict(out).items())   # dedupe: a strike can match several lines
 
 def headers(c):
     ts = str(int(time.time() * 1000)); msg = (ts + "GET" + "/trade-api/ws/v2").encode(); k = c._key
