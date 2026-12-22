@@ -1,0 +1,185 @@
+{
+ "KXRT-ANG": {
+  "film": "The Angry Birds Movie 3",
+  "flag": "",
+  "resolved_ts": 1797915221,
+  "source": "search",
+  "url": "https://www.rottentomatoes.com/m/the_angry_birds_movie_3"
+ },
+ "KXRT-ANIF": {
+  "film": "Animal Friends",
+  "flag": "",
+  "resolved_ts": 1797915239,
+  "search": [
+   {
+    "title": "Animal Friends",
+    "url": "https://www.rottentomatoes.com/m/animal_friends",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/animal_friends"
+ },
+ "KXRT-ART": {
+  "film": "Artificial",
+  "flag": "",
+  "resolved_ts": 1797915233,
+  "search": [
+   {
+    "title": "Artificial",
+    "url": "https://www.rottentomatoes.com/m/artificial_2026",
+    "year": 2026
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/artificial_2026"
+ },
+ "KXRT-BEE": {
+  "film": "The Beekeeper 2",
+  "flag": "",
+  "resolved_ts": 1797915235,
+  "search": [
+   {
+    "title": "The Beekeeper 2",
+    "url": "https://www.rottentomatoes.com/m/the_beekeeper_2",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/the_beekeeper_2"
+ },
+ "KXRT-CHI": {
+  "film": "Children of Blood and Bone",
+  "flag": "",
+  "resolved_ts": 1797915237,
+  "search": [
+   {
+    "title": "Children of Blood and Bone",
+    "url": "https://www.rottentomatoes.com/m/children_of_blood_and_bone",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/children_of_blood_and_bone"
+ },
+ "KXRT-COM": {
+  "film": "The Comeback King",
+  "flag": "",
+  "resolved_ts": 1797915244,
+  "search": [
+   {
+    "title": "The Comeback King",
+    "url": "https://www.rottentomatoes.com/m/the_comeback_king",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/the_comeback_king"
+ },
+ "KXRT-ICEA": {
+  "film": "Ice Age: Boiling Point",
+  "flag": "",
+  "resolved_ts": 1797915246,
+  "search": [
+   {
+    "title": "Ice Age: Boiling Point",
+    "url": "https://www.rottentomatoes.com/m/ice_age_boiling_point",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/ice_age_boiling_point"
+ },
+ "KXRT-JUM": {
+  "film": "Jumanji: Open World",
+  "flag": "",
+  "resolved_ts": 1797915224,
+  "search": [
+   {
+    "title": "Jumanji: Open World",
+    "url": "https://www.rottentomatoes.com/m/jumanji_open_world",
+    "year": 2026
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/jumanji_open_world"
+ },
+ "KXRT-KAR": {
+  "film": "Karoshi",
+  "flag": "",
+  "resolved_ts": 1797915249,
+  "search": [
+   {
+    "title": "Karoshi",
+    "url": "https://www.rottentomatoes.com/m/karoshi",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/karoshi"
+ },
+ "KXRT-LOR": {
+  "film": "Lords of War",
+  "flag": "",
+  "resolved_ts": 1797915242,
+  "search": [
+   {
+    "title": "Lords of War",
+    "url": "https://www.rottentomatoes.com/m/lords_of_war",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/lords_of_war"
+ },
+ "KXRT-MRI": {
+  "film": "Mr. Irrelevant",
+  "flag": "",
+  "resolved_ts": 1797915226,
+  "search": [
+   {
+    "title": "Mr. Irrelevant",
+    "url": "https://www.rottentomatoes.com/m/mr_irrelevant_2026",
+    "year": 2026
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/mr_irrelevant_2026"
+ },
+ "KXRT-NAR": {
+  "film": "Narnia: The Magician's Nephew",
+  "flag": "",
+  "resolved_ts": 1797915252,
+  "search": [],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/narnia_the_magicians_nephew"
+ },
+ "KXRT-PEN": {
+  "film": "Pendulum",
+  "flag": "",
+  "resolved_ts": 1797915230,
+  "search": [
+   {
+    "title": "Pendulum",
+    "url": "https://www.rottentomatoes.com/m/pendulum_2027",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/pendulum_2027"
+ },
+ "KXRT-WER": {
+  "film": "Werwulf",
+  "flag": "",
+  "resolved_ts": 1797915228,
+  "search": [
+   {
+    "title": "Werwulf",
+    "url": "https://www.rottentomatoes.com/m/werwulf",
+    "year": 2026
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/werwulf"
+ }
+}
