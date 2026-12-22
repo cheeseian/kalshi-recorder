@@ -1,0 +1,22 @@
+{
+ "global_daily": {
+  "chart_date": "2026/12/20",
+  "first_seen_ts": 1797918121.92,
+  "hash": "edadeb0818be306f"
+ },
+ "global_weekly": {
+  "chart_date": "2026/12/17",
+  "first_seen_ts": 1797918127.238,
+  "hash": "b5f263dce8c079ad"
+ },
+ "us_daily": {
+  "chart_date": "2026/12/20",
+  "first_seen_ts": 1797918119.249,
+  "hash": "e184afd64bf61476"
+ },
+ "us_weekly": {
+  "chart_date": "2026/12/17",
+  "first_seen_ts": 1797918124.602,
+  "hash": "84b877e2a4e71d24"
+ }
+}
