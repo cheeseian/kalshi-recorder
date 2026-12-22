@@ -25,7 +25,7 @@ class Sink:
         if self.f: self.f.close()
 
 _empty = {}   # series -> time it last had no open markets (re-checked every 15 min, keeps the listing loop short)
-def open_markets(c, series, throttle=()):
+def open_markets(c, series, throttle=(), fast=()):
     out = []
     for s in series:
         if s in throttle and time.time() - _empty.get(s, 0) < 900: continue
@@ -35,10 +35,15 @@ def open_markets(c, series, throttle=()):
             else: _empty[s] = time.time()
             for m in ms:
                 out.append((m["ticker"], calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))))
-            if s not in throttle:   # next window before it opens, so the opening book is recorded from its first quote
+            if s not in throttle and s not in fast:   # next window before it opens, so the opening book is recorded from its first quote
                 for m in c._req("GET", "/markets", params={"series_ticker": s, "status": "unopened", "limit": 5, "max_close_ts": int(time.time()) + 900 + 150}).get("markets", []):
                     ot = calendar.timegm(time.strptime(m["open_time"][:19], "%Y-%m-%dT%H:%M:%S"))
                     if ot - time.time() <= 90:
+                        out.append((m["ticker"], calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))))
+            elif s in fast:   # '!' in extra_series.txt: daily/weekly ladders whose first minutes matter (gas, mortgage); no throttle, pre-subscribe before the open
+                for m in c._req("GET", "/markets", params={"series_ticker": s, "status": "unopened", "limit": 200}).get("markets", []):
+                    ot = calendar.timegm(time.strptime(m["open_time"][:19], "%Y-%m-%dT%H:%M:%S"))
+                    if ot - time.time() <= 150:
                         out.append((m["ticker"], calendar.timegm(time.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S"))))
         except Exception as e: print("list fail", s, e, flush=True)
     return out
@@ -87,7 +92,8 @@ async def run(series, tail, duration, out):
                     if now - last_list > 60:
                         xf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra_series.txt")
                         extra = [l.strip() for l in open(xf) if l.strip() and not l.startswith("#")] if os.path.exists(xf) else []
-                        xs = [x for x in extra if x not in series]; markets = open_markets(c, list(series) + xs, throttle=set(xs)) + ladder_markets(c); last_list = now
+                        fast = {x.lstrip("!") for x in extra if x.startswith("!")}; extra = [x.lstrip("!") for x in extra]
+                        xs = [x for x in extra if x not in series]; markets = open_markets(c, list(series) + xs, throttle=set(xs) - fast, fast=fast) + ladder_markets(c); last_list = now
                     if now - last > (5 if tail else 60):
                         last = now
                         closes.update(dict(markets))
