@@ -1,0 +1,42 @@
+# kworb Spotify chart snapshots + open Kalshi music ladders (H141/H142 prospective). Read-only, no Kalshi key, never orders.
+# Every 3 h: kworb US/Global daily + weekly chart pages (4 requests; full rows stored only when a chart changes, a fetch
+# line every run records when each chart was first seen) and the open / recently closed Luminate album, Billboard and
+# Spotify ladders with top of book. Per-run JSONL goes to a 90-day artifact and, gzipped, to the `kworb-data` branch.
+name: kworb
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kworb
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the kworb-data branch
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          if git ls-remote --exit-code origin kworb-data >/dev/null; then
+            git fetch -q origin kworb-data && git worktree add -q "$RUNNER_TEMP/kwd" origin/kworb-data && git -C "$RUNNER_TEMP/kwd" checkout -q -B kworb-data
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/kwd" && git -C "$RUNNER_TEMP/kwd" checkout -q --orphan kworb-data && git -C "$RUNNER_TEMP/kwd" rm -rqf . && git -C "$RUNNER_TEMP/kwd" clean -fdqx
+          fi
+      - name: Snapshot
+        run: python3 kworb_watch.py "$RUNNER_TEMP/kw" "$RUNNER_TEMP/kwd/state.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kworb-${{ github.run_id }}
+          path: ${{ runner.temp }}/kw
+          retention-days: 90
+          if-no-files-found: error
+      - name: Commit to kworb-data
+        run: |
+          cd "$RUNNER_TEMP/kwd"; d=$(date -u +%Y-%m-%d); mkdir -p "snap/$d"
+          for f in "$RUNNER_TEMP"/kw/*.jsonl; do gzip -9c "$f" > "snap/$d/$(basename "$f").gz"; done
+          git add state.json snap && git commit -qm "kworb $(date -u +%FT%H:%M)"
+          for i in 1 2 3; do git push -q origin kworb-data && break; git pull -q --rebase origin kworb-data; done

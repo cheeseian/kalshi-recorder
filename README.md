@@ -10,3 +10,8 @@ for this so it can be revoked independently. Then run the `record` workflow once
 Files: `ws_book.py` (collector), `kalshi_client.py` (request signing), `series_watch.py` (new-listing / reward watch),
 `sim/` (H7b late favorite maker, H7c two-sided maker, H36 ladder arbitrage, H54 Coin Race basket, H8a equity open,
 ladder snapshots).
+
+`rt_watch.py` / `rt.yml`: Rotten Tomatoes snapshots for open KXRT ladders every 30 min (`rt-data` branch).
+`kworb_watch.py` / `kworb.yml`: kworb.net Spotify US/Global daily + weekly charts every 3 h (full rows only when a chart
+changes; every run logs when each chart was first seen) plus the open Luminate album / Billboard / artist-streams ladders
+(`kworb-data` branch, 90-day artifacts). kworb keeps only ~30 days of daily history, so this is the only durable copy.
