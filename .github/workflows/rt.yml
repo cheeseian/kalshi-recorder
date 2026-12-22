@@ -1,0 +1,42 @@
+# Rotten Tomatoes snapshots for open Kalshi KXRT ladders (H140 prospective test). Read-only, no Kalshi key, never orders.
+# Every 30 min: list open/recently closed KXRT events (public API), map each to its RT page, record Tomatometer %,
+# liked/not-liked counts, review count and top of book. Per-run JSONL goes to a 90-day artifact and, gzipped, to the
+# `rt-data` branch (durable; ~10 KB per run). The event -> RT page mapping (with flags) lives at rt-data:map.json.
+name: rt
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rt
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the rt-data branch
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          if git ls-remote --exit-code origin rt-data >/dev/null; then
+            git fetch -q origin rt-data && git worktree add -q "$RUNNER_TEMP/rtd" origin/rt-data && git -C "$RUNNER_TEMP/rtd" checkout -q -B rt-data
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/rtd" && git -C "$RUNNER_TEMP/rtd" checkout -q --orphan rt-data && git -C "$RUNNER_TEMP/rtd" rm -rqf . && git -C "$RUNNER_TEMP/rtd" clean -fdqx
+          fi
+      - name: Snapshot
+        run: python3 rt_watch.py "$RUNNER_TEMP/rt" "$RUNNER_TEMP/rtd/map.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rt-${{ github.run_id }}
+          path: ${{ runner.temp }}/rt
+          retention-days: 90
+          if-no-files-found: error
+      - name: Commit to rt-data
+        run: |
+          cd "$RUNNER_TEMP/rtd"; d=$(date -u +%Y-%m-%d); mkdir -p "snap/$d"
+          for f in "$RUNNER_TEMP"/rt/*.jsonl; do gzip -9c "$f" > "snap/$d/$(basename "$f").gz"; done
+          git add map.json snap && git commit -qm "rt $(date -u +%FT%H:%M)"
+          for i in 1 2 3; do git push -q origin rt-data && break; git pull -q --rebase origin rt-data; done

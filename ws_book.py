@@ -30,7 +30,7 @@ def open_markets(c, series, throttle=()):
     for s in series:
         if s in throttle and time.time() - _empty.get(s, 0) < 900: continue
         try:
-            ms = c._req("GET", "/markets", params={"series_ticker": s, "status": "open", "limit": 50}).get("markets", [])
+            ms = c._req("GET", "/markets", params={"series_ticker": s, "status": "open", "limit": 1000}).get("markets", [])
             if ms: _empty.pop(s, None)
             else: _empty[s] = time.time()
             for m in ms:
