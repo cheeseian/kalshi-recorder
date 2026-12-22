@@ -3,7 +3,7 @@ HEAD seconds after its open (opening books, H95), all messages of the hourly lad
 ticker. Usage: python slim_raw.py IN_DIR OUT_DIR [HEAD]"""
 import sys, os, glob, gzip, json, datetime
 from zoneinfo import ZoneInfo
-ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-", "KXAAAGASD-", "KXTRUEV-", "KXDIESELW-", "KX30YMORTW-", "KXJOBLESSCLAIMS-", "KXEIACRUDEW-", "KXJETFUEL-", "KXAAAGASD", "KXRT-", "KXALBUMSTREAMS-", "KXALBUMEQUIV-", "KXTOPSONG-", "KXBILLBOARDRUNNERUPSONG-", "KXTOPALBUM-", "KXBILLBOARDRUNNERUPALBUM-", "KXARTISTSTREAMSY-")   # KXALBUM*/Billboard/KXARTISTSTREAMSY: H141/H142 music ladders vs kworb   # KXRT: H140 prospective Rotten Tomatoes ladders   # KXAAAGASD: H119 prospective opening-book test   # kept in full
+ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-", "KXAAAGASD-", "KXTRUEV-", "KXDIESELW-", "KX30YMORTW-", "KXJOBLESSCLAIMS-", "KXEIACRUDEW-", "KXJETFUEL-", "KXAAAGASD", "KXRT-", "KXALBUMSTREAMS-", "KXALBUMEQUIV-", "KXTOPSONG-", "KXBILLBOARDRUNNERUPSONG-", "KXTOPALBUM-", "KXBILLBOARDRUNNERUPALBUM-", "KXARTISTSTREAMSY-", "KXBTCMAXMON-", "KXBTCMINMON-", "KXETHMAXMON-", "KXETHMINMON-", "KXBTCMAXY-", "KXBTCMINY-", "KXETHMAXY-", "KXETHMINY-", "KXBTCY-", "KXETHY-")   # long-dated crypto one-touch / year-end ladders (H147 static arb, dump catcher)   # KXALBUM*/Billboard/KXARTISTSTREAMSY: H141/H142 music ladders vs kworb   # KXRT: H140 prospective Rotten Tomatoes ladders   # KXAAAGASD: H119 prospective opening-book test   # kept in full
 src, dst = sys.argv[1], sys.argv[2]; head = float(sys.argv[3]) if len(sys.argv) > 3 else 180.0
 os.makedirs(dst, exist_ok=True); opens = {}; last_seq = {}; gaps = [0]
 
