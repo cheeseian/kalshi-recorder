@@ -1,0 +1,30 @@
+# Clock for the snapshot jobs: GitHub's cron is unreliable (rt.yml and kworb.yml did not fire on schedule for 4 h on
+# 2026-12-22), so this job dispatches rt.yml every 30 min and kworb.yml every 3 h for ~5.5 h, then dispatches itself.
+# Their crons stay as a backup. Public repo: runner minutes are free. No Kalshi key, never orders.
+name: ticker
+on:
+  schedule:
+    - cron: "3 */6 * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: ticker
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Dispatch rt every 30 min, kworb every 3 h
+        run: |
+          for i in $(seq 0 10); do
+            gh workflow run rt.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+            if [ $((i % 6)) -eq 0 ]; then gh workflow run kworb.yml --repo "$GITHUB_REPOSITORY" --ref main || true; fi
+            sleep 1800
+          done
+      - name: Chain the next ticker run
+        if: always()
+        run: gh workflow run ticker.yml --repo "$GITHUB_REPOSITORY" --ref main
