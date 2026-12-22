@@ -1,4 +1,18 @@
 {
+ "KXRT-AIRB": {
+  "film": "Air Bud Returns",
+  "flag": "",
+  "resolved_ts": 1797980625,
+  "search": [
+   {
+    "title": "Air Bud Returns",
+    "url": "https://www.rottentomatoes.com/m/air_bud_returns",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/air_bud_returns"
+ },
  "KXRT-ANG": {
   "film": "The Angry Birds Movie 3",
   "flag": "",
@@ -167,6 +181,34 @@
   ],
   "source": "kalshi",
   "url": "https://www.rottentomatoes.com/m/pendulum_2027"
+ },
+ "KXRT-REMA": {
+  "film": "Remain",
+  "flag": "",
+  "resolved_ts": 1797980635,
+  "search": [
+   {
+    "title": "Remain",
+    "url": "https://www.rottentomatoes.com/m/remain_2027",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/remain_2027"
+ },
+ "KXRT-SLAY": {
+  "film": "Slayground",
+  "flag": "",
+  "resolved_ts": 1797980630,
+  "search": [
+   {
+    "title": "Slayground",
+    "url": "https://www.rottentomatoes.com/m/slayground_2",
+    "year": 2027
+   }
+  ],
+  "source": "kalshi",
+  "url": "https://www.rottentomatoes.com/m/slayground_2"
  },
  "KXRT-WER": {
   "film": "Werwulf",
