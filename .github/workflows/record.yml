@@ -95,6 +95,16 @@ jobs:
           zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"KX(BTC|ETH)D-[0-9]{2}[A-Z]{3}[0-9]{2}17-|"type":"seq_gap"' | gzip -9 > "$f" || true
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "KXBTCD/KXETHD 17:00 ET ladders (events ending 17, +/-10% of spot from 9 h before the close) websocket order books + trades (and seq_gap markers), one asset per run (H149)" || true
           gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
+      - name: Keep the H151 non-crypto ladder series' order books durably (H151 prospective dump catcher) as a monthly release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/ladders151_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="ladders151-l2-$(date -u +%Y%m)"
+          ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
+          zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"(KXAAAGASMAXNY|KXAAAGASMINTX|KXAAPLPRICEFOLD|KXAIRFARECPI|KXALBUMSALESCARDIB|KXALBUMSALESSWIFT|KXARCTICICEMIN|KXB200MAX|KXBRRATECUT|KXBWAYATTENDANCEW|KXCHISNOWM|KXCPI|KXCPISHELTER|KXCREDEF|KXCYCLOCOUNT|KXDDCOLDBREW|KXDEBTGROWTH|KXDEEPSHARE|KXECONSTATCPICORE|KXFIRSTSNOWCHI|KXGOVTCUTS|KXH100MON|KXH5N1CASES|KXHURCTOTMAJ|KXIAETHANOL|KXIAFARMLAND|KXISMPMI|KXLAUNCHCOUNTM|KXMCMAHONCOUNT|KXMEAD|KXMIASNOWM|KXNERIVISITS|KXNEWPOPEROUNDS|KXNYNJPORTTEU|KXORBOFHARVEST|KXPADATACENTERS|KXPHLHOME|KXRAINDALM|KXRAINHOLIDAY|KXRAINNAPAM|KXRAINSEAM|KXRAINTHANKSGIVING|KXRIRESPOWER|KXRTAVATARFIREANDASH|KXRTDOWNTONABBEY|KXRTM3GAN2|KXRTRETURNTOSILENTHILL|KXRTX5090Q|KXSDCORNYIELD|KXSLCSNOWM|KXSNOWTHANKSGIVING|KXSPACEXCOUNT|KXTORNADO|KXTRUFTSA|KXUSADATACENTERS|KXUSGASCPI|KXWALLSTBONUS|KXWAYMOCITIES|KXWEIGHTDRUGSQ)-|"type":"seq_gap"' | gzip -9 > "$f" || true
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "H151 long-dated non-crypto ladder series (59 Economics/Climate/Sci-Tech/... series, list in kalshi-edge strategies/H151_dump_catcher_ladders/series.txt) websocket order books + trades (and seq_gap markers), one asset per run" || true
+          gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
       - name: Keep newly listed series' order books durably (H150 prospective; auto-added by listing_watch) as a monthly release asset
         if: always()
         env:
