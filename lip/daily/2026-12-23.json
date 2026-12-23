@@ -1,22 +1,22 @@
 {
  "day": "2026-12-23",
- "runs": 16,
- "last_run": "2026-12-23T13:09:57Z",
+ "runs": 17,
+ "last_run": "2026-12-23T14:10:05Z",
  "active_max": 6750,
  "active_last": 6750,
  "usd_per_day_active_last": 131735.44,
  "by_class": {
   "thin_ladder": [
-   3129,
-   59974.11
+   3105,
+   59463.42
   ],
   "other": [
    3105,
    50195.29
   ],
   "ladder": [
-   516,
-   21566.04
+   540,
+   22076.74
   ]
  },
  "by_category": {
@@ -270,7 +270,7 @@
    51,
    729.11,
    "Climate and Weather",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXRAINNYE",
