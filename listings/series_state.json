@@ -610,6 +610,11 @@ null
 "2026-12-23",
 "baseline"
 ],
+"KXSPCXLA":[
+0,
+null,
+null
+],
 "KXTEMPAUSH":[
 0,
 null,
@@ -826,9 +831,9 @@ null
 "baseline"
 ],
 "KXUSDMXNAH":[
-0,
-null,
-null
+1,
+"2026-12-23",
+"2026-12-23T13:05:55Z"
 ],
 "KXUSDMYR15M":[
 0,
@@ -1023,6 +1028,10 @@ null
 "why":"first_markets Financials hourly"
 },
 "KXUSDCNYAH":{
+"date":"2026-12-23",
+"why":"first_markets Financials hourly"
+},
+"KXUSDMXNAH":{
 "date":"2026-12-23",
 "why":"first_markets Financials hourly"
 }
@@ -86348,6 +86357,12 @@ null
 "quarterly",
 "baseline",
 "SpaceX revenue guidance"
+],
+"KXSPCXLA":[
+"Science and Technology",
+"one_off",
+"2026-12-23T13:05:55Z",
+"SpaceX Louisiana rocket launch"
 ],
 "KXSPCXLAUNCH":[
 "Science and Technology",
