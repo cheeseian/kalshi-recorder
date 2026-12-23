@@ -20,9 +20,9 @@ KXUSDMXN15M
 KXDJIA15M
 KXNDQ15M
 KXCOFFEE15M
-KXTON15M
-KXADA15M
-KXBCH15M
+!KXTON15M  # H14/H150 pre-listed, no markets yet: no 15-min empty throttle, pre-subscribe so the first windows are recorded
+!KXADA15M  # H14/H150 pre-listed
+!KXBCH15M  # H14/H150 pre-listed
 KXKPOWMID15M
 KXCRYPTOCOMP15M
 !KXAAAGASD
