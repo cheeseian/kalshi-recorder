@@ -7,7 +7,7 @@ Flags new series by category, frequency and ticker pattern. A flagged crypto ser
 series, is appended to extra_series.txt as `!SERIES  # auto <date> ...` (pre-subscribed before each open, so the L2
 recorder has it from its first windows; slim_raw keeps auto series' windows in full for 60 days), within the ws_book
 per-series listing limit (<= MAX_OPEN open markets; bigger ladders belong in extra_ladders.txt with a strike band).
-Every event goes to <state>/listings/new_listings.jsonl with the frozen rule that would apply (strategies/H150 spec in
+Every event goes to <state>/listings/new_listings.jsonl (state: listings/series_state.json) with the frozen rule that would apply (strategies/H150 spec in
 kalshi-edge); one summary line per run to <state>/listings/runs.jsonl.
 
 Usage: listing_watch.py STATE_DIR [--extra extra_series.txt] [--record-yml .github/workflows/record.yml] [--no-auto]
@@ -36,7 +36,7 @@ def classify(s):
     tags = " ".join(s.get("tags") or []) + " " + " ".join(s.get("categories") or [])
     pat = "15m" if re.search(r"(5|10|15|30)M(TEST)?$", t) else "hourly" if re.search(r"(1H|HOURLY|H)$", t) and freq == "hourly" \
         else "daily_ladder" if re.search(r"D$", t) and freq == "daily" else ""
-    crypto = cat == "Crypto" or "Crypto" in tags or (cat == "" and any(c in t[2:] for c in COINS if len(c) >= 3))
+    crypto = cat == "Crypto" or ("Crypto" in tags and cat in FIN_CATS) or (cat == "" and any(c in t[2:] for c in COINS if len(c) >= 3))
     fast = freq in FAST_FREQ or pat == "15m" or (freq == "daily" and crypto)
     fin = cat in FIN_CATS
     prio = ("fast_" if fast else "") + ("crypto" if crypto else "financial" if fin else "other")
@@ -92,13 +92,14 @@ def main():
     ap.add_argument("--no-auto", action="store_true"); ap.add_argument("--seed"); ap.add_argument("--log-only", action="store_true")
     a = ap.parse_args()
     d = os.path.join(a.state_dir, "listings"); os.makedirs(d, exist_ok=True)
-    sfn = os.path.join(d, "series_state.json.gz"); ts = now_iso(); today = ts[:10]
+    sfn = os.path.join(d, "series_state.json"); ts = now_iso(); today = ts[:10]   # plain JSON, one entry per line: git deltas stay small
     series = get("/series").get("series") or []
     if len(series) < 15000:
         print(f"only {len(series)} series returned; skipping the diff (API hiccup?)"); sys.exit(1)
     cur = {s["ticker"]: s for s in series}
     if a.seed: st = {"series": load_seed(a.seed), "act": {}, "baseline": "seed:" + os.path.basename(a.seed)}
-    elif os.path.exists(sfn): st = json.load(gzip.open(sfn, "rt"))
+    elif os.path.exists(sfn): st = json.load(open(sfn))
+    elif os.path.exists(sfn + ".gz"): st = json.load(gzip.open(sfn + ".gz", "rt"))   # first-run format
     else: st = None
     baseline = st is None
     if baseline: st = {"series": {}, "act": {}, "baseline": ts}
@@ -121,11 +122,11 @@ def main():
         if n > 0:
             if prev is not None and t not in new and not baseline and not a.seed:
                 if prev[2] is None: events.append(("first_markets", t))
-                elif prev[1] and (datetime.datetime.fromisoformat(ts[:-1]) - datetime.datetime.fromisoformat(prev[1][:-1])).total_seconds() >= RELIST_GAP_S:
+                elif prev[1] and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(prev[1][:10])).days * 86400 >= RELIST_GAP_S:
                     events.append(("relisted", t))
-            act[t] = [n, ts, (prev[2] if prev and prev[2] else (ts if not baseline else "baseline"))]
+            act[t] = [1, today, (prev[2] if prev and prev[2] else (ts if not baseline else "baseline"))]   # [active, last active day, first open]
         else:
-            act[t] = [0, prev[1] if prev else None, prev[2] if prev else None]
+            act[t] = [0, prev[1][:10] if prev and prev[1] else None, prev[2] if prev else None]
     events = [("new_series", t) for t in new] + events + [("removed_series", t) for t in removed]
 
     # auto-add flagged series to extra_series.txt
@@ -176,7 +177,8 @@ def main():
     else:
         with open(os.path.join(d, "new_listings.jsonl"), "a") as f:
             for r in log: f.write(json.dumps(r) + "\n")
-        with gzip.GzipFile(sfn, "wb", mtime=0) as f: f.write(json.dumps(st, sort_keys=True, separators=(",", ":")).encode())
+        with open(sfn, "w") as f: json.dump(st, f, sort_keys=True, indent=0, separators=(",", ":"))
+        if os.path.exists(sfn + ".gz"): os.remove(sfn + ".gz")
         summ = dict(ts=ts, n_series=len(cur), baseline=baseline, probed=len(counts), active_fast=sum(1 for n in counts.values() if n),
                     new=len(new), removed=len(removed), first_markets=sum(e == "first_markets" for e, _ in events),
                     relisted=sum(e == "relisted" for e, _ in events),
