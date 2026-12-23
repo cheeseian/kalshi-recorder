@@ -1,6 +1,6 @@
 {
  "date_et": "2026-12-23",
- "updated": "2026-12-23T19:56:31Z",
+ "updated": "2026-12-23T20:06:34Z",
  "mode": "dry",
  "creds": false,
  "stopped": false,
@@ -167,43 +167,43 @@
   "orders_placed_today": 15,
   "cancels_today": 0,
   "last_quote": {
-   "ts": "2026-12-23T19:01:13Z",
-   "t": 1798052473.181,
+   "ts": "2026-12-23T20:01:13Z",
+   "t": 1798056073.482,
    "kind": "h146_quote",
    "mode": "dry",
    "pilot": "h146",
-   "hour": "2026-12-23T19:00:00Z",
+   "hour": "2026-12-23T20:00:00Z",
    "n_universe": 140,
    "skipped": {
     "shard": 69,
     "days": 0,
-    "book": 44,
+    "book": 45,
     "mids": 0,
     "conflict": 0
    },
-   "n_eligible": 27,
-   "n_candidates": 30,
+   "n_eligible": 26,
+   "n_candidates": 29,
    "kept": 15,
    "placed": 0,
-   "not_placed_cap": 15,
+   "not_placed_cap": 14,
    "at_risk": 4.875,
    "cap": 5.0,
    "stop_new": null,
    "spot_dvol": {
     "BTC": [
-     46917.5,
-     0.6372
+     47171.82,
+     0.634
     ],
     "ETH": [
-     1512.48,
-     0.7143999999999999
+     1518.56,
+     0.7095
     ]
    },
    "markets": [
     {
      "ticker": "KXBTCMINY-27JAN01-25000.00",
      "event": "KXBTCMINY-27JAN01",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "mids": [
@@ -224,7 +224,7 @@
     {
      "ticker": "KXBTCMINY-27JAN01-30000.00",
      "event": "KXBTCMINY-27JAN01",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "mids": [
@@ -232,7 +232,7 @@
       0.02,
       0.02,
       0.02,
-      0.02,
+      0.015,
       0.015
      ],
      "fair": 0.02,
@@ -245,82 +245,82 @@
     {
      "ticker": "KXBTCMINY-27JAN01-35000.00",
      "event": "KXBTCMINY-27JAN01",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "mids": [
+      0.045,
+      0.045,
       0.035,
-      0.045,
-      0.045,
       0.035,
       0.035,
       0.035
      ],
      "fair": 0.035,
-     "model_yes": 0.0048,
+     "model_yes": 0.0038,
      "bids": {
       "yes": "below 10c",
-      "no": "0.71 (model 0.995)"
+      "no": "0.71 (model 0.996)"
      }
     },
     {
      "ticker": "KXBTCMINY-27JAN01-40000.00",
      "event": "KXBTCMINY-27JAN01",
-     "days": 8.42,
-     "yes_bid": 0.13,
-     "yes_ask": 0.14,
+     "days": 8.37,
+     "yes_bid": 0.12,
+     "yes_ask": 0.13,
      "mids": [
-      0.135,
       0.145,
       0.145,
       0.145,
       0.135,
-      0.135
+      0.135,
+      0.125
      ],
      "fair": 0.14,
-     "model_yes": 0.1289,
+     "model_yes": 0.1134,
      "bids": {
       "yes": "below 10c",
-      "no": "0.61 (model 0.871)"
+      "no": "0.61 (model 0.887)"
      }
     },
     {
      "ticker": "KXETHMINY-27JAN01-1250",
      "event": "KXETHMINY-27JAN01",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.07,
-     "yes_ask": 0.09,
+     "yes_ask": 0.08,
      "mids": [
       0.125,
-      0.125,
       0.095,
       0.095,
       0.095,
-      0.08
+      0.08,
+      0.075
      ],
      "fair": 0.095,
-     "model_yes": 0.0867,
+     "model_yes": 0.0772,
      "bids": {
       "yes": "below 10c",
-      "no": "0.65 (model 0.913)"
+      "no": "0.65 (model 0.923)"
      }
     },
     {
      "ticker": "KXETHMINY-27JAN01-1000",
      "event": "KXETHMINY-27JAN01",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "mids": [
-      0.035,
       0.04,
       0.045,
+      0.035,
       0.035,
       0.035,
       0.035
      ],
      "fair": 0.035,
-     "model_yes": 0.0002,
+     "model_yes": 0.0001,
      "bids": {
       "yes": "below 10c",
       "no": "0.71 (model 1.000)"
@@ -329,39 +329,18 @@
     {
      "ticker": "KXBTCY-27JAN0100-T20000.00",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.003,
+     "days": 8.37,
+     "yes_bid": 0.002,
      "yes_ask": 0.005,
      "mids": [
-      0.0015,
       0.002,
       0.0025,
       0.0035,
       0.0035,
-      0.004
+      0.004,
+      0.0035
      ],
-     "fair": 0.003,
-     "model_yes": 0.0,
-     "bids": {
-      "yes": "below 10c",
-      "no": "0.74 (model 1.000)"
-     }
-    },
-    {
-     "ticker": "KXBTCY-27JAN0100-B87500",
-     "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.001,
-     "yes_ask": 0.004,
-     "mids": [
-      0.0015,
-      0.002,
-      0.0045,
-      0.0025,
-      null,
-      0.0025
-     ],
-     "fair": 0.0025,
+     "fair": 0.0035,
      "model_yes": 0.0,
      "bids": {
       "yes": "below 10c",
@@ -371,13 +350,13 @@
     {
      "ticker": "KXBTCY-27JAN0100-B77500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.001,
      "yes_ask": 0.002,
      "mids": [
       null,
       null,
-      null,
+      0.0015,
       0.0015,
       0.0015,
       0.0015
@@ -392,7 +371,7 @@
     {
      "ticker": "KXBTCY-27JAN0100-B72500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.002,
      "yes_ask": 0.003,
      "mids": [
@@ -413,12 +392,12 @@
     {
      "ticker": "KXBTCY-27JAN0100-B67500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.004,
      "yes_ask": 0.005,
      "mids": [
-      0.006,
       0.0055,
+      0.0045,
       0.0045,
       0.0045,
       0.0045,
@@ -434,145 +413,145 @@
     {
      "ticker": "KXBTCY-27JAN0100-B62500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.009,
+     "days": 8.37,
+     "yes_bid": 0.008,
      "yes_ask": 0.01,
      "mids": [
-      0.015,
       0.0145,
       0.0105,
       0.0095,
       0.0095,
-      0.0095
+      0.0095,
+      0.009
      ],
-     "fair": 0.01,
-     "model_yes": 0.0065,
+     "fair": 0.0095,
+     "model_yes": 0.0071,
      "bids": {
       "yes": "below 10c",
-      "no": "0.74 (model 0.994)"
+      "no": "0.74 (model 0.993)"
      }
     },
     {
      "ticker": "KXBTCY-27JAN0100-B57500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.046,
-     "yes_ask": 0.049,
+     "days": 8.37,
+     "yes_bid": 0.043,
+     "yes_ask": 0.046,
      "mids": [
-      0.051,
       0.048,
       0.037,
       0.0385,
       0.046,
-      0.0475
+      0.0475,
+      0.0445
      ],
-     "fair": 0.0467,
-     "model_yes": 0.0473,
+     "fair": 0.0452,
+     "model_yes": 0.0514,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.953)"
+      "no": "0.70 (model 0.949)"
      }
     },
     {
      "ticker": "KXBTCY-27JAN0100-B52500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.187,
-     "yes_ask": 0.189,
+     "days": 8.37,
+     "yes_bid": 0.194,
+     "yes_ask": 0.195,
      "mids": [
-      0.198,
       0.18,
       0.174,
       0.1905,
       0.182,
-      0.188
+      0.188,
+      0.1945
      ],
      "fair": 0.185,
-     "model_yes": 0.1962,
+     "model_yes": 0.2072,
      "bids": {
       "yes": "below 10c",
-      "no": "0.56 (model 0.804)"
+      "no": "0.56 (model 0.793)"
      }
     },
     {
      "ticker": "KXBTCY-27JAN0100-B47500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.41,
-     "yes_ask": 0.415,
+     "days": 8.37,
+     "yes_bid": 0.426,
+     "yes_ask": 0.434,
      "mids": [
-      0.38,
       0.3545,
       0.4025,
       0.408,
       0.4145,
-      0.4125
+      0.4095,
+      0.43
      ],
-     "fair": 0.4052,
-     "model_yes": 0.3888,
+     "fair": 0.4088,
+     "model_yes": 0.3939,
      "bids": {
-      "yes": "0.15 (model 0.389)",
-      "no": "0.34 (model 0.611)"
+      "yes": "0.15 (model 0.394)",
+      "no": "0.34 (model 0.606)"
      }
     },
     {
      "ticker": "KXBTCY-27JAN0100-B42500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.232,
-     "yes_ask": 0.235,
+     "days": 8.37,
+     "yes_bid": 0.217,
+     "yes_ask": 0.219,
      "mids": [
-      0.2545,
       0.2865,
       0.2565,
       0.252,
       0.2355,
-      0.2335
+      0.233,
+      0.218
      ],
-     "fair": 0.2532,
-     "model_yes": 0.2949,
+     "fair": 0.2437,
+     "model_yes": 0.2818,
      "bids": {
       "yes": "below 10c",
-      "no": "0.49 (model 0.705)"
+      "no": "0.50 (model 0.718)"
      }
     },
     {
      "ticker": "KXBTCY-27JAN0100-B37500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.065,
-     "yes_ask": 0.067,
+     "days": 8.37,
+     "yes_bid": 0.057,
+     "yes_ask": 0.059,
      "mids": [
-      0.053,
       0.059,
       0.059,
       0.048,
       0.0525,
-      0.066
+      0.065,
+      0.058
      ],
-     "fair": 0.056,
-     "model_yes": 0.0634,
+     "fair": 0.0585,
+     "model_yes": 0.056,
      "bids": {
       "yes": "below 10c",
-      "no": "0.69 (model 0.937)"
+      "no": "0.69 (model 0.944)"
      }
     },
     {
      "ticker": "KXBTCY-27JAN0100-B32500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.018,
+     "days": 8.37,
+     "yes_bid": 0.019,
      "yes_ask": 0.021,
      "mids": [
-      0.0085,
       0.013,
       0.0145,
       0.0155,
       0.0155,
-      0.0195
+      0.0195,
+      0.02
      ],
-     "fair": 0.015,
-     "model_yes": 0.0025,
+     "fair": 0.0155,
+     "model_yes": 0.0019,
      "bids": {
       "yes": "below 10c",
       "no": "0.73 (model 0.998)"
@@ -581,16 +560,16 @@
     {
      "ticker": "KXBTCY-27JAN0100-B27500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.005,
-     "yes_ask": 0.006,
+     "days": 8.37,
+     "yes_bid": 0.004,
+     "yes_ask": 0.005,
      "mids": [
-      0.0045,
       0.0045,
       0.005,
       0.0055,
       0.0055,
-      0.0055
+      0.0055,
+      0.0045
      ],
      "fair": 0.0052,
      "model_yes": 0.0,
@@ -602,16 +581,16 @@
     {
      "ticker": "KXBTCY-27JAN0100-B22500",
      "event": "KXBTCY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.003,
-     "yes_ask": 0.004,
+     "days": 8.37,
+     "yes_bid": 0.001,
+     "yes_ask": 0.003,
      "mids": [
-      0.0015,
       0.003,
       0.003,
       0.0035,
       0.0035,
-      0.0035
+      0.0035,
+      0.002
      ],
      "fair": 0.0033,
      "model_yes": 0.0,
@@ -623,19 +602,19 @@
     {
      "ticker": "KXETHY-27JAN0100-T1000.00",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.013,
      "yes_ask": 0.014,
      "mids": [
-      0.0125,
       0.0135,
       0.014,
       0.0145,
       0.0145,
+      0.0135,
       0.0135
      ],
      "fair": 0.0137,
-     "model_yes": 0.0002,
+     "model_yes": 0.0001,
      "bids": {
       "yes": "below 10c",
       "no": "0.73 (model 1.000)"
@@ -644,7 +623,7 @@
     {
      "ticker": "KXETHY-27JAN0100-B2375",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.001,
      "yes_ask": 0.002,
      "mids": [
@@ -665,19 +644,19 @@
     {
      "ticker": "KXETHY-27JAN0100-B2125",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.013,
-     "yes_ask": 0.014,
+     "days": 8.37,
+     "yes_bid": 0.004,
+     "yes_ask": 0.006,
      "mids": [
-      0.013,
       0.014,
       0.0135,
       0.0135,
       0.0135,
-      0.0135
+      0.0135,
+      0.005
      ],
      "fair": 0.0135,
-     "model_yes": 0.0061,
+     "model_yes": 0.0064,
      "bids": {
       "yes": "below 10c",
       "no": "0.73 (model 0.994)"
@@ -686,85 +665,85 @@
     {
      "ticker": "KXETHY-27JAN0100-B1875",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.044,
-     "yes_ask": 0.048,
+     "yes_ask": 0.049,
      "mids": [
-      0.059,
       0.049,
       0.0445,
       0.0435,
       0.045,
-      0.046
+      0.046,
+      0.0465
      ],
      "fair": 0.0455,
-     "model_yes": 0.0856,
+     "model_yes": 0.0895,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.914)"
+      "no": "0.70 (model 0.911)"
      }
     },
     {
      "ticker": "KXETHY-27JAN0100-B1625",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.476,
+     "days": 8.37,
+     "yes_bid": 0.478,
      "yes_ask": 0.479,
      "mids": [
-      0.471,
       0.4195,
       0.4345,
       0.4345,
       0.4785,
-      0.4775
+      0.4785,
+      0.4785
      ],
-     "fair": 0.4527,
-     "model_yes": 0.4139,
+     "fair": 0.4565,
+     "model_yes": 0.4244,
      "bids": {
-      "yes": "0.20 (model 0.414)",
-      "no": "0.29 (model 0.586)"
+      "yes": "0.20 (model 0.424)",
+      "no": "0.29 (model 0.576)"
      }
     },
     {
      "ticker": "KXETHY-27JAN0100-B1375",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
+     "days": 8.37,
      "yes_bid": 0.399,
      "yes_ask": 0.4,
      "mids": [
-      0.3855,
       0.411,
       0.4245,
       0.4225,
       0.3995,
+      0.3995,
       0.3995
      ],
      "fair": 0.4052,
-     "model_yes": 0.4397,
+     "model_yes": 0.4305,
      "bids": {
-      "yes": "0.15 (model 0.440)",
-      "no": "0.34 (model 0.560)"
+      "yes": "0.15 (model 0.431)",
+      "no": "0.34 (model 0.569)"
      }
     },
     {
      "ticker": "KXETHY-27JAN0100-B1125",
      "event": "KXETHY-27JAN0100",
-     "days": 8.42,
-     "yes_bid": 0.029,
-     "yes_ask": 0.03,
+     "days": 8.37,
+     "yes_bid": 0.028,
+     "yes_ask": 0.029,
      "mids": [
-      0.05,
       0.057,
       0.0535,
       0.053,
       0.029,
-      0.0295
+      0.0295,
+      0.0285
      ],
-     "fair": 0.0515,
-     "model_yes": 0.0542,
+     "fair": 0.0413,
+     "model_yes": 0.0488,
      "bids": {
       "yes": "below 10c",
-      "no": "0.69 (model 0.946)"
+      "no": "0.70 (model 0.951)"
      }
     }
    ]
