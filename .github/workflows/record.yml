@@ -75,6 +75,16 @@ jobs:
           zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"(KXAAAGAS[A-Z]*|KX30YMORTW)-|"type":"seq_gap"' | gzip -9 > "$f" || true
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "AAA gas (KXAAAGAS*) and KX30YMORTW websocket order books + trades (and seq_gap markers), one asset per run (H125/H136/H145)" || true
           gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
+      - name: Keep the long-dated crypto ladders' order books durably (H146 prospective dump catcher, H147) as a monthly release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/cryptolong_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="cryptolong-l2-$(date -u +%Y%m)"
+          ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
+          zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"(KX(BTC|ETH)(MAXMON|MINMON|MAXY|MINY|Y)|KXBTCPRICE|KXBTCMAX100|KXBTCMAX150|KXBTCMAXW)-|"type":"seq_gap"' | gzip -9 > "$f" || true
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "Long-dated BTC/ETH (monthly/yearly one-touch, year-end ranges, dated hits, weekly max) websocket order books + trades (and seq_gap markers), one asset per run (H146/H147)" || true
+          gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
       - name: Keep newly listed series' order books durably (H150 prospective; auto-added by listing_watch) as a monthly release asset
         if: always()
         env:

@@ -101,3 +101,8 @@ KXETHMAXY
 KXETHMINY
 KXBTCY
 KXETHY
+# dated-hit and weekly BTC series used by the H146 dump-catcher edge (prospective paper test): ~40 slow markets
+KXBTCPRICE
+KXBTCMAX100
+KXBTCMAX150
+KXBTCMAXW
