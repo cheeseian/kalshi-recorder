@@ -201,7 +201,7 @@ null
 "baseline"
 ],
 "KXBTCMINH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -520,6 +520,11 @@ null
 null,
 null
 ],
+"KXORHEALTHBALLOT":[
+0,
+null,
+null
+],
 "KXPALLADIUM15M":[
 1,
 "2026-12-23",
@@ -741,9 +746,9 @@ null,
 null
 ],
 "KXUSDCNYAH":[
-0,
-null,
-null
+1,
+"2026-12-23",
+"2026-12-23T02:04:00Z"
 ],
 "KXUSDCZK15M":[
 0,
@@ -995,6 +1000,12 @@ null
 null,
 null
 ]
+},
+"auto":{
+"KXUSDCNYAH":{
+"date":"2026-12-23",
+"why":"first_markets Financials hourly"
+}
 },
 "baseline":"2026-12-23T00:33:26Z",
 "series":{
@@ -72115,6 +72126,12 @@ null
 "annual",
 "baseline",
 "O\u2019Hare International Airport annual passengers"
+],
+"KXORHEALTHBALLOT":[
+"Elections",
+"one_off",
+"2026-12-23T02:04:00Z",
+"Oregon universal health care ballot measure"
 ],
 "KXORLANDOMAYOR":[
 "Elections",
