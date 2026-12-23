@@ -191,7 +191,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -286,7 +286,7 @@ null,
 null
 ],
 "KXCOPPER15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -426,12 +426,12 @@ null,
 null
 ],
 "KXGOLD15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXGOLDH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -535,6 +535,11 @@ null
 null,
 null
 ],
+"KXMXDATACENTERS":[
+0,
+null,
+null
+],
 "KXMXDENGUE":[
 0,
 null,
@@ -566,7 +571,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -636,22 +641,22 @@ null,
 null
 ],
 "KXPALLADIUM15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXPALLADIUMH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXPLATINUM15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXPLATINUMH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -686,12 +691,12 @@ null
 "baseline"
 ],
 "KXSILVER15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXSILVERH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -891,7 +896,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -911,7 +916,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -931,7 +936,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -941,7 +946,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -971,12 +976,12 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXUSDMXN15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -1006,7 +1011,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -1016,7 +1021,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -1046,7 +1051,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -1056,7 +1061,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -1066,7 +1071,7 @@ null,
 null
 ],
 "KXUSDZARAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -1076,12 +1081,12 @@ null,
 null
 ],
 "KXWTI15M":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
 "KXWTIH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -59818,6 +59823,12 @@ null
 "monthly",
 "baseline",
 "Mexico annual inflation"
+],
+"KXMXDATACENTERS":[
+"Science and Technology",
+"one_off",
+"2026-12-23T23:37:24Z",
+"Mexico data center count"
 ],
 "KXMXDEBTGDP":[
 "Economics",
