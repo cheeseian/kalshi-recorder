@@ -1,28 +1,28 @@
 {
  "day": "2026-12-23",
- "runs": 27,
- "last_run": "2026-12-23T21:41:28Z",
- "active_max": 7170,
- "active_last": 7170,
- "usd_per_day_active_last": 143069.47,
+ "runs": 28,
+ "last_run": "2026-12-23T22:41:21Z",
+ "active_max": 7183,
+ "active_last": 7183,
+ "usd_per_day_active_last": 144347.04,
  "by_class": {
   "thin_ladder": [
-   3211,
-   63809.76
+   3233,
+   64879.08
   ],
   "other": [
    3413,
    57766.6
   ],
   "ladder": [
-   546,
-   21493.1
+   537,
+   21701.36
   ]
  },
  "by_category": {
   "Entertainment": [
-   1021,
-   29842.2
+   1034,
+   31119.78
   ],
   "Financials": [
    1569,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5701,
-   105348.82
+   5714,
+   106626.39
   ],
   "new_event": [
    1463,
@@ -81,8 +81,8 @@
    58323.74
   ],
   "custom": [
-   1206,
-   35783.92
+   1219,
+   37061.49
   ],
   "weekly": [
    298,
@@ -108,13 +108,13 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1040,
+ "new_programs_today": 1178,
  "vanished_today": 146,
  "top_series": [
   [
    "KXRT",
-   173,
-   17301.64,
+   186,
+   18579.22,
    "Entertainment",
    "thin_ladder"
   ],
@@ -186,7 +186,7 @@
    12,
    1200.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXPRECIPNIGHTSWEEKENDS",
