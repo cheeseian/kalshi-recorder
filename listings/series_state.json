@@ -110,6 +110,11 @@ null
 null,
 null
 ],
+"KXARGCPTPP":[
+0,
+null,
+null
+],
 "KXARTEMIS3LAUNCH":[
 0,
 null,
@@ -240,12 +245,27 @@ null
 "2026-12-23",
 "baseline"
 ],
+"KXCAPHONEBAN":[
+0,
+null,
+null
+],
 "KXCARGAMXN":[
 0,
 null,
 null
 ],
+"KXCASB27":[
+0,
+null,
+null
+],
 "KXCHAICUTSY":[
+0,
+null,
+null
+],
+"KXCHINARAREBAN":[
 0,
 null,
 null
@@ -410,6 +430,11 @@ null
 "2026-12-23",
 "baseline"
 ],
+"KXGRASSLEYANNOUNCERETIRE":[
+0,
+null,
+null
+],
 "KXHIGHNYD":[
 0,
 null,
@@ -504,6 +529,11 @@ null
 1,
 "2026-12-23",
 "baseline"
+],
+"KXNCMINWAGE":[
+0,
+null,
+null
 ],
 "KXNDQ15M":[
 0,
@@ -614,6 +644,16 @@ null
 1,
 "2026-12-23",
 "baseline"
+],
+"KXSNAPELECTIONGRC":[
+0,
+null,
+null
+],
+"KXSNAPELECTIONMYS":[
+0,
+null,
+null
 ],
 "KXSOL":[
 0,
@@ -841,7 +881,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -936,7 +976,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -10442,6 +10482,12 @@ null
 "baseline",
 "Argentina central bank shuts down"
 ],
+"KXARGCPTPP":[
+"Politics",
+"one_off",
+"2026-12-23T17:06:20Z",
+"Will Argentina be blocked from the CPTPP?"
+],
 "KXARGCUPADVANCE":[
 "Sports",
 "custom",
@@ -18608,6 +18654,12 @@ null
 "baseline",
 "Will Trump index capital gains to inflation?"
 ],
+"KXCAPHONEBAN":[
+"Politics",
+"one_off",
+"2026-12-23T17:06:20Z",
+"California school phone ban"
+],
 "KXCAPITALCHANGE":[
 "Politics",
 "custom",
@@ -18763,6 +18815,12 @@ null
 "one_off",
 "baseline",
 "Carson v Makin outcome"
+],
+"KXCASB27":[
+"Politics",
+"one_off",
+"2026-12-23T17:06:20Z",
+"California Keeping Human Control of AI Act"
 ],
 "KXCASE":[
 "Politics",
@@ -20413,6 +20471,12 @@ null
 "one_off",
 "baseline",
 "Will China announce looser rare-earth export curbs to the U.S. in Sep 2026?"
+],
+"KXCHINARAREBAN":[
+"Politics",
+"one_off",
+"2026-12-23T17:06:20Z",
+"China rare earth export ban"
 ],
 "KXCHINATARIFF":[
 "Politics",
@@ -40201,6 +40265,12 @@ null
 "custom",
 "baseline",
 "Grants Pass, Oregon v. Johnson"
+],
+"KXGRASSLEYANNOUNCERETIRE":[
+"Politics",
+"one_off",
+"2026-12-23T17:06:20Z",
+"Grassley announces retirement"
 ],
 "KXGRASSLEYRESIGN":[
 "Politics",
@@ -64586,6 +64656,12 @@ null
 "baseline",
 "Norwegian Cruise Line KPI"
 ],
+"KXNCMINWAGE":[
+"Politics",
+"one_off",
+"2026-12-23T17:06:20Z",
+"Will North Carolina raise its minimum wage?"
+],
 "KXNCPHARMAEMP":[
 "Economics",
 "annual",
@@ -85052,11 +85128,23 @@ null
 "baseline",
 "France snap election time"
 ],
+"KXSNAPELECTIONGRC":[
+"Politics",
+"custom",
+"2026-12-23T17:06:20Z",
+"Greece early election"
+],
 "KXSNAPELECTIONJPN":[
 "Elections",
 "custom",
 "baseline",
 "Japan snap election"
+],
+"KXSNAPELECTIONMYS":[
+"Politics",
+"custom",
+"2026-12-23T17:06:20Z",
+"Malaysia snap election"
 ],
 "KXSNAPELECTIONNZ":[
 "Politics",
