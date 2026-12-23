@@ -105,6 +105,11 @@ null
 null,
 null
 ],
+"KXAICUTSPCT":[
+0,
+null,
+null
+],
 "KXARTEMIS3LAUNCH":[
 0,
 null,
@@ -236,6 +241,11 @@ null
 "baseline"
 ],
 "KXCARGAMXN":[
+0,
+null,
+null
+],
+"KXCHAICUTSY":[
 0,
 null,
 null
@@ -7731,6 +7741,12 @@ null
 "annual",
 "2026-12-23T15:06:08Z",
 "Annual AI-related job cuts"
+],
+"KXAICUTSPCT":[
+"Economics",
+"annual",
+"2026-12-23T15:49:34Z",
+"AI\u2019s share of annual job cuts"
 ],
 "KXAIDEBATES":[
 "Politics",
@@ -19851,6 +19867,12 @@ null
 "monthly",
 "baseline",
 "Will AI be the #1 reason for job cuts"
+],
+"KXCHAICUTSY":[
+"Economics",
+"annual",
+"2026-12-23T15:49:34Z",
+"Will AI be the #1 reason for job cuts this year?"
 ],
 "KXCHALLENGERMATCH":[
 "Sports",
