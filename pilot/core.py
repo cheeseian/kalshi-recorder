@@ -138,8 +138,13 @@ class Ledger:
             return None
         st = k.get("status")
         o["status"] = {"executed": "filled", "canceled": "canceled", "cancelled": "canceled"}.get(st, st or o.get("status"))
-        o["remaining"] = num(k, "remaining_count")
-        o["filled"] = num(k, "fill_count")
+        has = lambda f: any(k.get(x) not in (None, "") for x in (f, f + "_fp"))  # noqa: E731
+        if has("remaining_count"):          # the create response may omit fields: never zero a field that is absent
+            o["remaining"] = num(k, "remaining_count")
+        if has("fill_count"):
+            o["filled"] = num(k, "fill_count")
+        if not st and has("remaining_count") and o["remaining"] <= DUST:
+            o["status"] = "filled" if o.get("filled", 0) > DUST else "canceled"
         if k.get("exchange_index") is not None:
             o["shard"] = k.get("exchange_index")
         return o
@@ -282,7 +287,7 @@ class Trader:
         ko = r.get("order") or r
         o.update(order_id=ko.get("order_id"), mode="live", shard=ko.get("exchange_index", shard))
         self.ledger.add_order(o)
-        self.ledger.apply_kalshi_order(ko) if ko.get("status") else None
+        self.ledger.apply_kalshi_order(ko)
         self.store.log("place", order_id=o["order_id"], coid=coid, book_side=book_side, yes_price=yes_price,
                        kalshi_status=ko.get("status"), kalshi_shard=ko.get("exchange_index"), **base)
         return o

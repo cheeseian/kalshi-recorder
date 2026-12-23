@@ -496,3 +496,10 @@ def test_next_boundary_keeps_h149_window_in_one_run():
         b = R.next_boundary(s)
         assert 20 * 60 <= b - s <= 5 * 3600 + 40 * 60
         assert not (T13 - 300 < b < et_at(D, 17) + 300)
+
+
+def test_flat_create_response_without_counts_keeps_order_open(tmp_path):
+    k, st, lg, tr = env(tmp_path, live=True)
+    k.create_order = lambda *a, **kw: {"order_id": "flat1"}                 # V2 create response without counts
+    o = tr.place("h146", "entry", "E1-A", "E1", "yes", "buy", 0.30, 1)
+    assert o["order_id"] == "flat1" and lg.orders["flat1"]["remaining"] == 1 and lg.at_risk("h146") == pytest.approx(0.30)
