@@ -1,28 +1,28 @@
 {
  "day": "2026-12-23",
- "runs": 28,
- "last_run": "2026-12-23T22:41:21Z",
- "active_max": 7183,
- "active_last": 7183,
- "usd_per_day_active_last": 144347.04,
+ "runs": 29,
+ "last_run": "2026-12-23T23:41:26Z",
+ "active_max": 7226,
+ "active_last": 7226,
+ "usd_per_day_active_last": 148358.6,
  "by_class": {
   "thin_ladder": [
-   3233,
-   64879.08
+   3266,
+   68605.89
   ],
   "other": [
-   3413,
-   57766.6
+   3414,
+   57818.92
   ],
   "ladder": [
-   537,
-   21701.36
+   546,
+   21933.79
   ]
  },
  "by_category": {
   "Entertainment": [
-   1034,
-   31119.78
+   1076,
+   35079.02
   ],
   "Financials": [
    1569,
@@ -33,8 +33,8 @@
    21609.04
   ],
   "Economics": [
-   1015,
-   18241.04
+   1016,
+   18293.36
   ],
   "Elections": [
    1684,
@@ -63,12 +63,12 @@
  },
  "by_description": {
   "series_lip": [
-   5714,
-   106626.39
+   5756,
+   110585.64
   ],
   "new_event": [
-   1463,
-   37451.54
+   1464,
+   37503.85
   ],
   "": [
    6,
@@ -81,8 +81,8 @@
    58323.74
   ],
   "custom": [
-   1219,
-   37061.49
+   1258,
+   40996.7
   ],
   "weekly": [
    298,
@@ -93,8 +93,8 @@
    13188.84
   ],
   "monthly": [
-   866,
-   13009.93
+   870,
+   13086.29
   ],
   "quarterly": [
    323,
@@ -108,13 +108,13 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1178,
+ "new_programs_today": 1188,
  "vanished_today": 146,
  "top_series": [
   [
    "KXRT",
-   186,
-   18579.22,
+   225,
+   22514.42,
    "Entertainment",
    "thin_ladder"
   ],
@@ -186,7 +186,7 @@
    12,
    1200.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXPRECIPNIGHTSWEEKENDS",
@@ -239,8 +239,8 @@
   ],
   [
    "KXYTVIEWSHIGH",
-   129,
-   966.2,
+   132,
+   990.24,
    "Entertainment",
    "thin_ladder"
   ],
