@@ -1,0 +1,43 @@
+# H154 prospective scanner: every 10 minutes, logs Kalshi KXBTCD/KXETHD 17:00-ET strike quotes next to the
+# Deribit options-implied fair (public endpoints only, no secrets, never places orders). Rows are appended to
+# options_fair/YYYY-MM-DD.csv on the `data-options-fair` branch (its own branch, so it never races the `data` commits).
+# One job loops for ~5 h 45 min; the 30-minute cron queues the next job (one pending run, no overlap).
+name: options-fair
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: options-fair
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Prepare the data branch worktree
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          if git ls-remote --exit-code origin data-options-fair >/dev/null; then
+            git fetch -q origin data-options-fair
+            git worktree add "$RUNNER_TEMP/df" FETCH_HEAD
+            git -C "$RUNNER_TEMP/df" checkout -q -B data-options-fair
+          else
+            git worktree add --detach "$RUNNER_TEMP/df"
+            git -C "$RUNNER_TEMP/df" checkout -q --orphan data-options-fair
+            git -C "$RUNNER_TEMP/df" rm -rq --cached . ; git -C "$RUNNER_TEMP/df" clean -fdxq
+          fi
+      - name: Scan every 10 minutes and commit each snapshot
+        env:
+          DF: ${{ runner.temp }}/df
+          SNAPSHOT_HOOK: >-
+            cd "$DF" && git add options_fair && git commit -qm "options-fair snapshot" &&
+            (git push -q origin HEAD:data-options-fair || (git pull -q --rebase origin data-options-fair && git push -q origin HEAD:data-options-fair)) || true
+        run: python options_fair_scan.py "$DF" --loop 20700 --every 600
