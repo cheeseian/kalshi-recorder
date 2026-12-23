@@ -7,7 +7,7 @@ commits small result CSVs to the `data` branch. It never places orders.
 Setup: add repository secrets `KALSHI_API_KEY_ID` and `KALSHI_PRIVATE_KEY` (PEM text). Use a dedicated Kalshi API key
 for this so it can be revoked independently. Then run the `record` workflow once from the Actions tab.
 
-Files: `ws_book.py` (collector), `kalshi_client.py` (request signing), `series_watch.py` (new-listing / reward watch),
+Files: `ws_book.py` (collector), `kalshi_client.py` (request signing), `series_watch.py` (older authenticated 15M listing / reward check; superseded by listing_watch.py and lip_watch.py),
 `sim/` (H7b late favorite maker, H7c two-sided maker, H36 ladder arbitrage, H54 Coin Race basket, H8a equity open,
 ladder snapshots).
 
@@ -15,3 +15,15 @@ ladder snapshots).
 `kworb_watch.py` / `kworb.yml`: kworb.net Spotify US/Global daily + weekly charts every 3 h (full rows only when a chart
 changes; every run logs when each chart was first seen) plus the open Luminate album / Billboard / artist-streams ladders
 (`kworb-data` branch, 90-day artifacts). kworb keeps only ~30 days of daily history, so this is the only durable copy.
+
+`listing_watch.py` / `listing.yml`: new-listing watcher (H14/H150), hourly via ticker.yml (cron backup). Diffs public
+GET /series against `watch-data:listings/series_state.json.gz`, probes fast series (15M, hourly, daily crypto) for first
+markets or re-listings, logs every event with its category/frequency/pattern flags and the frozen rule that would apply
+to `watch-data:listings/new_listings.jsonl` (run summaries in `runs.jsonl`). New crypto series, and fast financial /
+commodity series, with <= 200 open markets are appended to `extra_series.txt` as `!SERIES  # auto <date> ...` (max 6 per
+run, 40 live); `slim_raw.py` keeps their windows in full for 60 days and `record.yml` copies them to monthly
+`newlist-l2-YYYYMM` release assets. Put `# noauto SERIES` in extra_series.txt to stop a series being (re-)added.
+`lip_watch.py` / `lip.yml`: liquidity-incentive watcher (H28 data), hourly. Public GET /incentive_programs (active +
+upcoming) to `watch-data:lip/`: program registry (`programs/YYYY-MM.jsonl`), hourly counts and appear/vanish diffs
+(`hourly.jsonl`), programs on fast books (`fast/`) and thin ladders (`thin/`) with top of book, daily totals (`daily/`).
+Both use only the public API (`pub_api.py`), no key, never orders.

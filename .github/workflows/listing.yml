@@ -1,0 +1,40 @@
+# New-listing watcher (H14 / H150 prospective). Read-only, public API, no Kalshi key, never orders.
+# Hourly (dispatched by ticker.yml; the cron is a backup): diff GET /series against the last state on `watch-data`,
+# probe fast series for first markets, log events to watch-data:listings/new_listings.jsonl, and append flagged
+# fast/crypto listings to extra_series.txt on main ("# auto <date>"), so the L2 recorder picks them up at its next run.
+name: listing
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: watch-listing
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the watch-data branch
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          if git ls-remote --exit-code origin watch-data >/dev/null; then
+            git fetch -q origin watch-data && git worktree add -q "$RUNNER_TEMP/wd" origin/watch-data && git -C "$RUNNER_TEMP/wd" checkout -q -B watch-data
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/wd" && git -C "$RUNNER_TEMP/wd" checkout -q --orphan watch-data && git -C "$RUNNER_TEMP/wd" rm -rqf . && git -C "$RUNNER_TEMP/wd" clean -fdqx
+          fi
+      - name: Watch
+        run: python3 listing_watch.py "$RUNNER_TEMP/wd"
+      - name: Commit to watch-data
+        run: |
+          cd "$RUNNER_TEMP/wd"; git add listings
+          git diff --cached --quiet || git commit -qm "listings $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4 5; do git push -q origin watch-data && break; sleep $((i * 5)); git pull -q --rebase origin watch-data; done
+      - name: Commit auto-added series to main
+        run: |
+          git diff --quiet -- extra_series.txt && exit 0
+          git add extra_series.txt && git commit -qm "listing_watch: auto-add new fast/crypto listings to extra_series.txt $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:main && break; sleep $((i * 5)); git pull -q --rebase origin main || { git rebase --abort; echo "rebase conflict: listing_watch re-adds missing auto series next run"; break; }; done

@@ -1,0 +1,35 @@
+# Liquidity-rewards watcher (H28-style data). Read-only, public GET /incentive_programs, no Kalshi key, never orders.
+# Hourly (dispatched by ticker.yml; the cron is a backup): snapshot active + upcoming incentive programs to
+# watch-data:lip/ (program registry, hourly appear/vanish diffs, fast-book and thin-ladder programs with top of book,
+# daily totals). No P&L evaluation here.
+name: lip
+on:
+  schedule:
+    - cron: "47 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: watch-lip
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the watch-data branch
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          if git ls-remote --exit-code origin watch-data >/dev/null; then
+            git fetch -q origin watch-data && git worktree add -q "$RUNNER_TEMP/wd" origin/watch-data && git -C "$RUNNER_TEMP/wd" checkout -q -B watch-data
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/wd" && git -C "$RUNNER_TEMP/wd" checkout -q --orphan watch-data && git -C "$RUNNER_TEMP/wd" rm -rqf . && git -C "$RUNNER_TEMP/wd" clean -fdqx
+          fi
+      - name: Snapshot
+        run: python3 lip_watch.py "$RUNNER_TEMP/wd"
+      - name: Commit to watch-data
+        run: |
+          cd "$RUNNER_TEMP/wd"; git add lip
+          git diff --cached --quiet || git commit -qm "lip $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4 5; do git push -q origin watch-data && break; sleep $((i * 5)); git pull -q --rebase origin watch-data; done

@@ -1,5 +1,6 @@
 # Clock for the snapshot jobs: GitHub's cron is unreliable (rt.yml and kworb.yml did not fire on schedule for 4 h on
-# 2026-12-22), so this job dispatches rt.yml every 30 min and kworb.yml every 3 h for ~5.5 h, then dispatches itself.
+# 2026-12-22), so this job dispatches rt.yml every 30 min, listing.yml and lip.yml (new-listing / liquidity-rewards
+# watchers) every hour and kworb.yml every 3 h for ~5.5 h, then dispatches itself.
 # Their crons stay as a backup. Public repo: runner minutes are free. No Kalshi key, never orders.
 name: ticker
 on:
@@ -18,12 +19,18 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Dispatch rt every 30 min, kworb every 3 h
+      - name: Dispatch rt every 30 min, listing + lip every hour, kworb every 3 h
         run: |
           for i in $(seq 0 10); do
             gh workflow run rt.yml --repo "$GITHUB_REPOSITORY" --ref main || true
             if [ $((i % 6)) -eq 0 ]; then gh workflow run kworb.yml --repo "$GITHUB_REPOSITORY" --ref main || true; fi
-            sleep 1800
+            if [ $((i % 2)) -eq 0 ]; then
+              gh workflow run listing.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+              sleep 240; gh workflow run lip.yml --repo "$GITHUB_REPOSITORY" --ref main || true   # after listing: reuses its series state
+              sleep 1560
+            else
+              sleep 1800
+            fi
           done
       - name: Chain the next ticker run
         if: always()

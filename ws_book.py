@@ -94,7 +94,7 @@ async def run(series, tail, duration, out):
                     now = time.time()
                     if now - last_list > 60:
                         xf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra_series.txt")
-                        extra = [l.strip() for l in open(xf) if l.strip() and not l.startswith("#")] if os.path.exists(xf) else []
+                        extra = [l.split("#")[0].strip() for l in open(xf) if l.split("#")[0].strip()] if os.path.exists(xf) else []   # inline "# auto ..." comments allowed
                         fast = {x.lstrip("!") for x in extra if x.startswith("!")}; extra = [x.lstrip("!") for x in extra]
                         xs = [x for x in extra if x not in series]; markets = open_markets(c, list(series) + xs, throttle=set(xs) - fast, fast=fast) + ladder_markets(c); last_list = now
                     if now - last > (5 if tail else 60):

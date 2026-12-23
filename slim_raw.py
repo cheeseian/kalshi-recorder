@@ -1,9 +1,19 @@
 """Shrink the full-window websocket stream for the 30-day artifact: keep every 15M window from subscription until
 HEAD seconds after its open (opening books, H95), all messages of the hourly ladders (H87) and the coin race (H99m), and messages without a
 ticker. Usage: python slim_raw.py IN_DIR OUT_DIR [HEAD]"""
-import sys, os, glob, gzip, json, datetime
+import sys, os, re, glob, gzip, json, datetime
 from zoneinfo import ZoneInfo
 ET = ZoneInfo("America/New_York"); LADDERS = ("KXBTCD-", "KXBTC-", "KXETHD-", "KXETH-", "KXCRYPTOLEAD15M-", "KXAAAGASD-", "KXTRUEV-", "KXDIESELW-", "KX30YMORTW-", "KXJOBLESSCLAIMS-", "KXEIACRUDEW-", "KXJETFUEL-", "KXAAAGASD", "KXRT-", "KXALBUMSTREAMS-", "KXALBUMEQUIV-", "KXTOPSONG-", "KXBILLBOARDRUNNERUPSONG-", "KXTOPALBUM-", "KXBILLBOARDRUNNERUPALBUM-", "KXARTISTSTREAMSY-", "KXBTCMAXMON-", "KXBTCMINMON-", "KXETHMAXMON-", "KXETHMINMON-", "KXBTCMAXY-", "KXBTCMINY-", "KXETHMAXY-", "KXETHMINY-", "KXBTCY-", "KXETHY-")   # long-dated crypto one-touch / year-end ladders (H147 static arb, dump catcher)   # KXALBUM*/Billboard/KXARTISTSTREAMSY: H141/H142 music ladders vs kworb   # KXRT: H140 prospective Rotten Tomatoes ladders   # KXAAAGASD: H119 prospective opening-book test   # kept in full
+def auto_series(days=60):
+    """Series appended by listing_watch.py ('# auto YYYY-MM-DD' in extra_series.txt): windows kept in full for `days` days."""
+    fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra_series.txt"); out = []
+    if os.path.exists(fn):
+        for ln in open(fn):
+            body, _, com = ln.partition("#"); s = body.strip().lstrip("!"); m = re.match(r"\s*auto (\d{4}-\d{2}-\d{2})", com)
+            if s and m and (datetime.datetime.now(datetime.timezone.utc).date() - datetime.date.fromisoformat(m.group(1))).days < days: out.append(s)
+    return out
+if len(sys.argv) > 1 and sys.argv[1] == "--auto-regex": print("|".join(auto_series())); sys.exit(0)   # for the release-asset step
+LADDERS += tuple(s + "-" for s in auto_series())   # new listings (H150): full windows from day 0
 src, dst = sys.argv[1], sys.argv[2]; head = float(sys.argv[3]) if len(sys.argv) > 3 else 180.0
 os.makedirs(dst, exist_ok=True); opens = {}; last_seq = {}; gaps = [0]
 
