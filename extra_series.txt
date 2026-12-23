@@ -168,3 +168,8 @@ KXWAYMOCITIES
 KXWEIGHTDRUGSQ
 # auto-added by listing_watch.py (new fast/crypto listings; '!' = pre-subscribe before each open; add '# noauto SERIES' to stop)
 !KXUSDCNYAH  # auto 2026-12-23 first_markets Financials hourly
+!KX10YRRATEH  # auto 2026-12-23 first_markets Financials hourly
+!KX2YRRATEH  # auto 2026-12-23 first_markets Financials hourly
+!KX30YRRATEH  # auto 2026-12-23 first_markets Financials hourly
+!KX5YRRATEH  # auto 2026-12-23 first_markets Financials hourly
+!KX7YRRATEH  # auto 2026-12-23 first_markets Financials hourly
