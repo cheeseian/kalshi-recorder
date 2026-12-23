@@ -1,0 +1,83 @@
+# Live micro pilots H149 (far-OTM 5pm maker NO, shard 2) and H146 (dump catcher, shard 0), approved by the owner on
+# 2026-12-23. Code in pilot/ (see pilot/README.md). Logs go to the `pilot-data` branch.
+#
+# DRY-RUN BY DEFAULT. Orders are placed only when BOTH the repo secrets KALSHI_PILOT_KEY_ID / KALSHI_PILOT_PRIVATE_KEY
+# are set AND the file pilot/LIVE exists on main. Kill switch: commit pilot/STOP to main (checked every 2 min) or set
+# the repo variable PILOT_STOP=1; either cancels every h149-/h146- order and stops the chain.
+# Never uses the recorder's read-only KALSHI_API_KEY_ID / KALSHI_PRIVATE_KEY.
+#
+# Self-chaining: each run ends at the next ET boundary (03:50, 08:00, 12:30, 17:10, 22:30; never inside the
+# 13:00-17:00 ET H149 window) and dispatches the next one; the cron is a backup.
+name: pilot
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Run length in minutes (blank = until the next chain boundary)"
+        required: false
+        default: ""
+      chain:
+        description: "Dispatch the next run at the end (true/false)"
+        required: false
+        default: "true"
+      h149_replay:
+        description: "If today's 13:00 ET H149 window was missed, log a replay decision from 1m candles (never placed)"
+        required: false
+        default: "0"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests cryptography pytest
+      - name: Unit tests (mocked APIs; the run does not start if they fail)
+        run: python -m pytest -q pilot/tests
+      - name: Check the spot source from this runner (data-api.binance.vision; api.binance.com blocks US IPs)
+        run: |
+          curl -s -o /dev/null -w "api.binance.com klines: HTTP %{http_code}\n" "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=1" || true
+          curl -sf "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=1" && echo " <- data-api.binance.vision OK"
+      - name: Check out the pilot-data branch
+        run: |
+          git config user.name "pilot"; git config user.email "pilot@users.noreply.github.com"
+          if git ls-remote --exit-code origin pilot-data >/dev/null; then
+            git fetch -q origin pilot-data
+            git worktree add -B pilot-data "$RUNNER_TEMP/pdata" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/pdata"
+            cd "$RUNNER_TEMP/pdata" && git checkout -q --orphan pilot-data && git rm -rqf . && git clean -fdqx
+            printf '%s\n' "# pilot-data" "" "Logs of the H149/H146 live micro pilots (pilot/ on main)." \
+              "events/YYYY-MM-DD.jsonl: every decision, intended/placed order, cancel, fill, settlement, kill (UTC days)." \
+              "summary/YYYY-MM-DD.md|json: daily summary (ET day); summary/latest.md: the newest one. state.json: current status." > README.md
+            git add README.md && git commit -qm "pilot-data: init" && git push -q origin pilot-data
+          fi
+      - name: Run the pilots
+        env:
+          KALSHI_PILOT_KEY_ID: ${{ secrets.KALSHI_PILOT_KEY_ID }}
+          KALSHI_PILOT_PRIVATE_KEY: ${{ secrets.KALSHI_PILOT_PRIVATE_KEY }}
+          PILOT_STOP: ${{ vars.PILOT_STOP }}
+          PILOT_H149_REPLAY: ${{ github.event.inputs.h149_replay || '0' }}
+          MINUTES: ${{ github.event.inputs.minutes }}
+        run: |
+          if [ -n "$MINUTES" ]; then extra="--minutes $MINUTES"; else extra=""; fi
+          python pilot/run.py --data "$RUNNER_TEMP/pdata" --repo "$GITHUB_WORKSPACE" $extra
+      - name: Start the next run (self-chaining; not after a STOP)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN: ${{ github.event.inputs.chain || 'true' }}
+        run: |
+          if [ "$(cat "$RUNNER_TEMP/pdata/.stopped" 2>/dev/null)" = "1" ]; then echo "stopped: not chaining"; exit 0; fi
+          if [ "$CHAIN" != "true" ]; then echo "chain=false"; exit 0; fi
+          gh workflow run pilot.yml --repo "$GITHUB_REPOSITORY" --ref main
