@@ -260,6 +260,11 @@ null
 null,
 null
 ],
+"KXCDCTRAVELRMSF":[
+0,
+null,
+null
+],
 "KXCHAICUTSY":[
 0,
 null,
@@ -435,6 +440,11 @@ null
 null,
 null
 ],
+"KXH5N1MEX":[
+0,
+null,
+null
+],
 "KXHIGHNYD":[
 0,
 null,
@@ -485,6 +495,11 @@ null
 null,
 null
 ],
+"KXIXTLI":[
+0,
+null,
+null
+],
 "KXKPOWMID15M":[
 0,
 null,
@@ -516,6 +531,31 @@ null,
 null
 ],
 "KXLTCD":[
+0,
+null,
+null
+],
+"KXMXDENGUE":[
+0,
+null,
+null
+],
+"KXMXFLU":[
+0,
+null,
+null
+],
+"KXMXHIV":[
+0,
+null,
+null
+],
+"KXMXMPOX":[
+0,
+null,
+null
+],
+"KXMXRESPTB":[
 0,
 null,
 null
@@ -801,6 +841,11 @@ null,
 null
 ],
 "KXTRUFBPPI":[
+0,
+null,
+null
+],
+"KXTRUMPACCTCO":[
 0,
 null,
 null
@@ -19473,6 +19518,12 @@ null
 "custom",
 "baseline",
 "Avian flu travel warning"
+],
+"KXCDCTRAVELRMSF":[
+"Health",
+"custom",
+"2026-12-23T19:37:01Z",
+"CDC travel notice for RMSF in Mexico"
 ],
 "KXCDDATL":[
 "Climate and Weather",
@@ -40906,6 +40957,12 @@ null
 "baseline",
 "Human H5N1 cases"
 ],
+"KXH5N1MEX":[
+"Science and Technology",
+"custom",
+"2026-12-23T19:37:01Z",
+"Human H5N1 case in Mexico"
+],
 "KXH5VACCINE":[
 "Health",
 "custom",
@@ -46317,6 +46374,12 @@ null
 "one_off",
 "baseline",
 "Indian Wells Women's Singles"
+],
+"KXIXTLI":[
+"Science and Technology",
+"one_off",
+"2026-12-23T19:37:01Z",
+"Misi\u00f3n Ixtli Launch"
 ],
 "KXJ2LEAGUEADVANCE":[
 "Sports",
@@ -59752,11 +59815,23 @@ null
 "baseline",
 "Mexico public debt-to-GDP ratio"
 ],
+"KXMXDENGUE":[
+"Science and Technology",
+"annual",
+"2026-12-23T19:37:01Z",
+"Dengue cases in Mexico"
+],
 "KXMXFDI":[
 "Economics",
 "quarterly",
 "baseline",
 "Foreign direct investment in Mexico"
+],
+"KXMXFLU":[
+"Science and Technology",
+"annual",
+"2026-12-23T19:37:01Z",
+"Influenza cases in Mexico"
 ],
 "KXMXGDPQOQ":[
 "Economics",
@@ -59776,6 +59851,12 @@ null
 "baseline",
 "Mexico gross fixed investment growth YoY"
 ],
+"KXMXHIV":[
+"Science and Technology",
+"annual",
+"2026-12-23T19:37:01Z",
+"HIV cases in Mexico"
+],
 "KXMXINFORMALEMP":[
 "Economics",
 "monthly",
@@ -59794,11 +59875,23 @@ null
 "baseline",
 "Mexico average mortgage rate"
 ],
+"KXMXMPOX":[
+"Science and Technology",
+"annual",
+"2026-12-23T19:37:01Z",
+"Mpox cases in Mexico"
+],
 "KXMXRACE":[
 "Sports",
 "custom",
 "baseline",
 "Motorcross of Nations Race"
+],
+"KXMXRESPTB":[
+"Science and Technology",
+"annual",
+"2026-12-23T19:37:01Z",
+"Respiratory TB cases in Mexico"
 ],
 "KXMXRETAILMOM":[
 "Economics",
@@ -94077,6 +94170,12 @@ null
 "one_off",
 "baseline",
 "How many Trump Accounts will be claimed?"
+],
+"KXTRUMPACCTCO":[
+"Companies",
+"custom",
+"2026-12-23T19:37:01Z",
+"Company contributions to Trump Accounts"
 ],
 "KXTRUMPACT":[
 "Politics",
