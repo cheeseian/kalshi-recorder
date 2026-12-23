@@ -46,12 +46,12 @@ null,
 null
 ],
 "KX10YRRATE15M":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX10YRRATEH":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
@@ -61,37 +61,37 @@ null,
 null
 ],
 "KX2YRRATE15M":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX2YRRATEH":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX30YRRATE15M":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX30YRRATEH":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX5YRRATE15M":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX5YRRATEH":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
 "KX7YRRATEH":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T08:35:10Z"
 ],
@@ -191,7 +191,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -286,7 +286,7 @@ null,
 null
 ],
 "KXCOPPER15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -426,7 +426,7 @@ null,
 null
 ],
 "KXGOLD15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -566,7 +566,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -636,24 +636,34 @@ null,
 null
 ],
 "KXPALLADIUM15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
 "KXPALLADIUMH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
 "KXPLATINUM15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
 "KXPLATINUMH":[
-1,
+0,
 "2026-12-23",
 "baseline"
+],
+"KXRAINMCIM":[
+0,
+null,
+null
+],
+"KXRAINSLCM":[
+0,
+null,
+null
 ],
 "KXRIPPLE":[
 0,
@@ -676,7 +686,7 @@ null
 "baseline"
 ],
 "KXSILVER15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -881,7 +891,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -901,7 +911,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -921,7 +931,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -931,7 +941,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -961,12 +971,12 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
 "KXUSDMXN15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -996,7 +1006,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -1006,7 +1016,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -1036,7 +1046,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -1046,7 +1056,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -1066,12 +1076,12 @@ null,
 null
 ],
 "KXWTI15M":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
 "KXWTIH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -77701,6 +77711,12 @@ null
 "baseline",
 "Rain in Las Vegas"
 ],
+"KXRAINMCIM":[
+"Climate and Weather",
+"monthly",
+"2026-12-23T22:37:18Z",
+"Rain in Kansas City"
+],
 "KXRAINMIA":[
 "World",
 "custom",
@@ -77868,6 +77884,12 @@ null
 "custom",
 "baseline",
 "Rainstorm in Los Angeles"
+],
+"KXRAINSLCM":[
+"Climate and Weather",
+"monthly",
+"2026-12-23T22:37:18Z",
+"Rain in Salt Lake City"
 ],
 "KXRAINSNYC":[
 "Climate and Weather",
