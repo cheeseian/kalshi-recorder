@@ -100,6 +100,11 @@ null
 null,
 null
 ],
+"KXARTEMIS3LAUNCH":[
+0,
+null,
+null
+],
 "KXAUDUSD15M":[
 1,
 "2026-12-23",
@@ -224,6 +229,11 @@ null
 1,
 "2026-12-23",
 "baseline"
+],
+"KXCARGAMXN":[
+0,
+null,
+null
 ],
 "KXCOFFEE15M":[
 0,
@@ -510,6 +520,16 @@ null
 null,
 null
 ],
+"KXNISSANMXPROD":[
+0,
+null,
+null
+],
+"KXNISSANMXSALES":[
+0,
+null,
+null
+],
 "KXNKY":[
 0,
 null,
@@ -675,6 +695,16 @@ null
 "2026-12-23",
 "baseline"
 ],
+"KXTMMXPROD":[
+0,
+null,
+null
+],
+"KXTMMXSALES":[
+0,
+null,
+null
+],
 "KXTON":[
 0,
 null,
@@ -821,7 +851,7 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -10800,6 +10830,12 @@ null
 "baseline",
 "price of art collection"
 ],
+"KXARTEMIS3LAUNCH":[
+"Science and Technology",
+"custom",
+"2026-12-23T14:06:01Z",
+"Artemis III launch date"
+],
 "KXARTEMISII":[
 "Science and Technology",
 "custom",
@@ -18599,6 +18635,12 @@ null
 "custom",
 "baseline",
 "UFC White House event"
+],
+"KXCARGAMXN":[
+"Financials",
+"one_off",
+"2026-12-23T14:06:01Z",
+"Olinia Carga Base list price (MXN)"
 ],
 "KXCARIBBEAN":[
 "Sports",
@@ -69540,6 +69582,18 @@ null
 "baseline",
 "Northern Ireland reunification referendum call"
 ],
+"KXNISSANMXPROD":[
+"Financials",
+"monthly",
+"2026-12-23T14:06:01Z",
+"Nissan monthly Mexico production"
+],
+"KXNISSANMXSALES":[
+"Financials",
+"monthly",
+"2026-12-23T14:06:01Z",
+"Nissan monthly Mexico retail sales"
+],
 "KXNJ07D":[
 "Elections",
 "one_off",
@@ -91769,6 +91823,18 @@ null
 "monthly",
 "baseline",
 "Toyota monthly metrics"
+],
+"KXTMMXPROD":[
+"Financials",
+"monthly",
+"2026-12-23T14:06:01Z",
+"Toyota monthly Mexico production"
+],
+"KXTMMXSALES":[
+"Financials",
+"monthly",
+"2026-12-23T14:06:01Z",
+"Toyota monthly Mexico sales"
 ],
 "KXTMOEPS":[
 "Financials",
