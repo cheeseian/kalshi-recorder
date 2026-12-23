@@ -810,6 +810,11 @@ null
 null,
 null
 ],
+"KXUSDBRLH":[
+0,
+null,
+null
+],
 "KXUSDCAD15M":[
 1,
 "2026-12-23",
@@ -1009,6 +1014,11 @@ null
 1,
 "2026-12-23",
 "baseline"
+],
+"KXUSUBI1000":[
+0,
+null,
+null
 ],
 "KXWTI15M":[
 1,
@@ -98832,6 +98842,12 @@ null
 "baseline",
 "USDBRL Weekly"
 ],
+"KXUSDBRLH":[
+"Financials",
+"custom",
+"2026-12-23T18:06:28Z",
+"USD/BRL hedge"
+],
 "KXUSDBRLMAX":[
 "Financials",
 "annual",
@@ -100559,6 +100575,12 @@ null
 "one_off",
 "baseline",
 "U.S. universal basic income law"
+],
+"KXUSUBI1000":[
+"Politics",
+"one_off",
+"2026-12-23T18:06:28Z",
+"U.S. $1,000+ universal basic income law"
 ],
 "KXUSUKCOREINF":[
 "Economics",
