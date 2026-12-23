@@ -1,48 +1,48 @@
 {
  "day": "2026-12-23",
- "runs": 21,
- "last_run": "2026-12-23T17:10:40Z",
- "active_max": 6750,
- "active_last": 6731,
- "usd_per_day_active_last": 132841.13,
+ "runs": 22,
+ "last_run": "2026-12-23T18:10:29Z",
+ "active_max": 6831,
+ "active_last": 6831,
+ "usd_per_day_active_last": 136216.63,
  "by_class": {
   "thin_ladder": [
-   3098,
-   61169.14
+   3099,
+   61170.93
   ],
   "other": [
-   3116,
-   50339.12
+   3207,
+   53545.42
   ],
   "ladder": [
-   517,
-   21332.86
+   525,
+   21500.28
   ]
  },
  "by_category": {
   "Entertainment": [
-   997,
-   29401.86
+   1018,
+   29798.12
   ],
   "Financials": [
    1408,
    20955.32
   ],
   "Politics": [
-   478,
-   19589.48
+   491,
+   20629.39
   ],
   "Economics": [
-   1009,
-   18053.52
+   1014,
+   18227.07
   ],
   "Elections": [
-   1481,
-   13739.71
+   1533,
+   15336.3
   ],
   "Science and Technology": [
-   455,
-   10604.12
+   464,
+   10773.33
   ],
   "Climate and Weather": [
    390,
@@ -63,30 +63,30 @@
  },
  "by_description": {
   "series_lip": [
-   5689,
-   104480.05
+   5697,
+   105290.76
   ],
   "new_event": [
-   1037,
-   28147.62
+   1128,
+   30656.76
   ],
   "": [
-   5,
-   213.46
+   6,
+   269.11
   ]
  },
  "by_frequency": {
   "one_off": [
-   3544,
-   51895.54
+   3631,
+   54286.8
   ],
   "custom": [
-   1187,
-   35266.0
+   1192,
+   35439.54
   ],
   "weekly": [
-   287,
-   13906.02
+   295,
+   14716.73
   ],
   "annual": [
    641,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 882,
+ "new_programs_today": 929,
  "vanished_today": 146,
  "top_series": [
   [
@@ -224,11 +224,25 @@
    "ladder"
   ],
   [
+   "KXLOCALELECTION",
+   40,
+   1073.07,
+   "Elections",
+   "other"
+  ],
+  [
    "KXYTVIEWSHIGH",
    129,
    966.2,
    "Entertainment",
    "thin_ladder"
+  ],
+  [
+   "KXACTBLUETOP",
+   9,
+   904.61,
+   "Politics",
+   "other"
   ],
   [
    "KXFRPRES1RDEPTS",
@@ -242,13 +256,6 @@
    15,
    857.53,
    "Sports",
-   "other"
-  ],
-  [
-   "KXACTBLUETOP",
-   8,
-   802.43,
-   "Politics",
    "other"
   ],
   [
@@ -278,13 +285,6 @@
    728.57,
    "Climate and Weather",
    "ladder"
-  ],
-  [
-   "KXPRESSTATE",
-   100,
-   714.29,
-   "Elections",
-   "other"
   ]
  ],
  "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
