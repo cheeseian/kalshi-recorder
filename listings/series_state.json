@@ -100,6 +100,11 @@ null
 null,
 null
 ],
+"KXAICUTS":[
+0,
+null,
+null
+],
 "KXARTEMIS3LAUNCH":[
 0,
 null,
@@ -426,9 +431,9 @@ null,
 null
 ],
 "KXINX15M":[
-0,
-null,
-null
+1,
+"2026-12-23",
+"2026-12-23T15:06:08Z"
 ],
 "KXINXI":[
 0,
@@ -439,6 +444,11 @@ null
 1,
 "2026-12-23",
 "baseline"
+],
+"KXIPOMOONSHOT":[
+0,
+null,
+null
 ],
 "KXKPOWMID15M":[
 0,
@@ -771,7 +781,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -781,7 +791,7 @@ null,
 null
 ],
 "KXUSDCNYAH":[
-1,
+0,
 "2026-12-23",
 "2026-12-23T02:04:00Z"
 ],
@@ -801,7 +811,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -851,7 +861,7 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-23",
 "baseline"
 ],
@@ -871,7 +881,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -886,7 +896,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -906,7 +916,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -936,7 +946,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-1,
+0,
 "2026-12-23",
 "baseline"
 ],
@@ -7715,6 +7725,12 @@ null
 "one_off",
 "baseline",
 "Will the U.S. require AI cryptography clearances?"
+],
+"KXAICUTS":[
+"Economics",
+"annual",
+"2026-12-23T15:06:08Z",
+"Annual AI-related job cuts"
 ],
 "KXAIDEBATES":[
 "Politics",
@@ -45149,6 +45165,12 @@ null
 "one_off",
 "baseline",
 "When will klarna IPO"
+],
+"KXIPOMOONSHOT":[
+"Financials",
+"one_off",
+"2026-12-23T15:06:08Z",
+"Moonshot AI IPO"
 ],
 "KXIPOOLIPOP":[
 "Financials",
