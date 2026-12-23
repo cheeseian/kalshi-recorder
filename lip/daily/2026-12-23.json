@@ -1,22 +1,22 @@
 {
  "day": "2026-12-23",
- "runs": 23,
- "last_run": "2026-12-23T18:40:54Z",
- "active_max": 6832,
- "active_last": 6832,
- "usd_per_day_active_last": 136230.61,
+ "runs": 24,
+ "last_run": "2026-12-23T19:40:59Z",
+ "active_max": 6893,
+ "active_last": 6893,
+ "usd_per_day_active_last": 137779.28,
  "by_class": {
   "thin_ladder": [
-   3088,
-   60966.6
+   3094,
+   61680.52
   ],
   "other": [
-   3206,
-   53530.83
+   3262,
+   54903.85
   ],
   "ladder": [
-   538,
-   21733.18
+   537,
+   21194.92
   ]
  },
  "by_category": {
@@ -25,20 +25,20 @@
    29798.12
   ],
   "Financials": [
-   1408,
-   20955.32
+   1438,
+   21482.28
   ],
   "Politics": [
-   491,
-   20629.39
+   511,
+   21457.88
   ],
   "Economics": [
    1015,
    18241.04
   ],
   "Elections": [
-   1533,
-   15336.3
+   1544,
+   15529.52
   ],
   "Science and Technology": [
    464,
@@ -67,8 +67,8 @@
    105304.73
   ],
   "new_event": [
-   1128,
-   30656.76
+   1189,
+   32205.44
   ],
   "": [
    6,
@@ -77,12 +77,12 @@
  },
  "by_frequency": {
   "one_off": [
-   3632,
-   54300.77
+   3682,
+   55656.23
   ],
   "custom": [
-   1192,
-   35439.54
+   1203,
+   35632.76
   ],
   "weekly": [
    295,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 934,
+ "new_programs_today": 955,
  "vanished_today": 146,
  "top_series": [
   [
@@ -277,7 +277,7 @@
    51,
    729.11,
    "Climate and Weather",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXRAINNYE",
