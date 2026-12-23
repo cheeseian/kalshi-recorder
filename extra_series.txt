@@ -173,3 +173,4 @@ KXWEIGHTDRUGSQ
 !KX30YRRATEH  # auto 2026-12-23 first_markets Financials hourly
 !KX5YRRATEH  # auto 2026-12-23 first_markets Financials hourly
 !KX7YRRATEH  # auto 2026-12-23 first_markets Financials hourly
+!KXUSDMXNAH  # auto 2026-12-23 first_markets Financials hourly
