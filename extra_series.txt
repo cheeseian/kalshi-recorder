@@ -106,3 +106,5 @@ KXBTCPRICE
 KXBTCMAX100
 KXBTCMAX150
 KXBTCMAXW
+# auto-added by listing_watch.py (new fast/crypto listings; '!' = pre-subscribe before each open; add '# noauto SERIES' to stop)
+!KXUSDCNYAH  # auto 2026-12-23 first_markets Financials hourly
