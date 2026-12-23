@@ -1,44 +1,44 @@
 {
  "day": "2026-12-23",
- "runs": 24,
- "last_run": "2026-12-23T19:40:59Z",
- "active_max": 6893,
- "active_last": 6893,
- "usd_per_day_active_last": 137779.28,
+ "runs": 25,
+ "last_run": "2026-12-23T20:16:00Z",
+ "active_max": 7170,
+ "active_last": 7170,
+ "usd_per_day_active_last": 143069.47,
  "by_class": {
   "thin_ladder": [
-   3094,
-   61680.52
+   3222,
+   64363.44
   ],
   "other": [
-   3262,
-   54903.85
+   3413,
+   57766.6
   ],
   "ladder": [
-   537,
-   21194.92
+   535,
+   20939.42
   ]
  },
  "by_category": {
   "Entertainment": [
-   1018,
-   29798.12
+   1021,
+   29842.2
   ],
   "Financials": [
-   1438,
-   21482.28
+   1569,
+   24087.54
   ],
   "Politics": [
-   511,
-   21457.88
+   514,
+   21609.04
   ],
   "Economics": [
    1015,
    18241.04
   ],
   "Elections": [
-   1544,
-   15529.52
+   1684,
+   18019.2
   ],
   "Science and Technology": [
    464,
@@ -63,12 +63,12 @@
  },
  "by_description": {
   "series_lip": [
-   5698,
-   105304.73
+   5701,
+   105348.82
   ],
   "new_event": [
-   1189,
-   32205.44
+   1463,
+   37451.54
   ],
   "": [
    6,
@@ -77,28 +77,28 @@
  },
  "by_frequency": {
   "one_off": [
-   3682,
-   55656.23
+   3827,
+   58323.74
   ],
   "custom": [
-   1203,
-   35632.76
+   1206,
+   35783.92
   ],
   "weekly": [
-   295,
-   14716.73
+   298,
+   14760.82
   ],
   "annual": [
-   641,
-   13015.45
+   650,
+   13188.84
   ],
   "monthly": [
    866,
    13009.93
   ],
   "quarterly": [
-   206,
-   5748.18
+   323,
+   8002.22
   ]
  },
  "crypto": {
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 955,
+ "new_programs_today": 1018,
  "vanished_today": 146,
  "top_series": [
   [
@@ -147,11 +147,18 @@
    "thin_ladder"
   ],
   [
+   "KXPRESSTATEPERSON",
+   140,
+   2489.68,
+   "Elections",
+   "other"
+  ],
+  [
    "KXBBSINGLE",
    110,
    2422.53,
    "Entertainment",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXRPRESPRIMARY",
@@ -169,8 +176,8 @@
   ],
   [
    "KXYTVIEWSW",
-   130,
-   1691.59,
+   133,
+   1735.68,
    "Entertainment",
    "thin_ladder"
   ],
@@ -263,7 +270,7 @@
    8,
    800.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXAPRPOTUS",
@@ -276,13 +283,6 @@
    "KXRAINCHRISTMAS",
    51,
    729.11,
-   "Climate and Weather",
-   "ladder"
-  ],
-  [
-   "KXRAINNYE",
-   51,
-   728.57,
    "Climate and Weather",
    "ladder"
   ]
