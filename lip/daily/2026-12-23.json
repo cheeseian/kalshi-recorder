@@ -1,28 +1,28 @@
 {
  "day": "2026-12-23",
- "runs": 8,
- "last_run": "2026-12-23T06:37:56Z",
- "active_max": 6730,
- "active_last": 6730,
- "usd_per_day_active_last": 131460.35,
+ "runs": 9,
+ "last_run": "2026-12-23T07:08:32Z",
+ "active_max": 6739,
+ "active_last": 6739,
+ "usd_per_day_active_last": 131581.09,
  "by_class": {
   "thin_ladder": [
-   3118,
-   59692.82
+   3143,
+   59877.54
   ],
   "other": [
    3105,
    50195.29
   ],
   "ladder": [
-   507,
-   21572.25
+   491,
+   21508.26
   ]
  },
  "by_category": {
   "Entertainment": [
-   1126,
-   31060.8
+   1135,
+   31181.54
   ],
   "Financials": [
    1405,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5822,
-   106197.33
+   5831,
+   106318.07
   ],
   "new_event": [
    903,
@@ -85,8 +85,8 @@
    35266.0
   ],
   "weekly": [
-   428,
-   15737.0
+   437,
+   15857.74
   ],
   "annual": [
    641,
@@ -127,8 +127,8 @@
   ],
   [
    "KXYTVIEWSW",
-   259,
-   3350.54,
+   268,
+   3471.28,
    "Entertainment",
    "thin_ladder"
   ],
@@ -137,7 +137,7 @@
    186,
    2657.14,
    "Economics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXGRAMMY",
