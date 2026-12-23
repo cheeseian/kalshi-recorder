@@ -1,22 +1,22 @@
 {
  "day": "2026-12-23",
- "runs": 9,
- "last_run": "2026-12-23T07:08:32Z",
+ "runs": 10,
+ "last_run": "2026-12-23T07:39:05Z",
  "active_max": 6739,
  "active_last": 6739,
  "usd_per_day_active_last": 131581.09,
  "by_class": {
   "thin_ladder": [
-   3143,
-   59877.54
+   3152,
+   60982.51
   ],
   "other": [
    3105,
    50195.29
   ],
   "ladder": [
-   491,
-   21508.26
+   482,
+   20403.3
   ]
  },
  "by_category": {
@@ -172,7 +172,7 @@
    18,
    1800.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXBABELMANDEBWEEKLY",
