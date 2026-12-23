@@ -1,32 +1,32 @@
 {
  "day": "2026-12-23",
- "runs": 10,
- "last_run": "2026-12-23T07:39:05Z",
- "active_max": 6739,
- "active_last": 6739,
- "usd_per_day_active_last": 131581.09,
+ "runs": 11,
+ "last_run": "2026-12-23T08:39:26Z",
+ "active_max": 6745,
+ "active_last": 6745,
+ "usd_per_day_active_last": 131665.43,
  "by_class": {
   "thin_ladder": [
-   3152,
-   60982.51
+   3146,
+   60341.47
   ],
   "other": [
    3105,
    50195.29
   ],
   "ladder": [
-   482,
-   20403.3
+   494,
+   21128.67
   ]
  },
  "by_category": {
   "Entertainment": [
-   1135,
-   31181.54
+   1138,
+   31222.19
   ],
   "Financials": [
-   1405,
-   20911.63
+   1408,
+   20955.32
   ],
   "Politics": [
    478,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5831,
-   106318.07
+   5837,
+   106402.4
   ],
   "new_event": [
    903,
@@ -77,16 +77,16 @@
  },
  "by_frequency": {
   "one_off": [
-   3407,
-   48753.81
+   3410,
+   48797.49
   ],
   "custom": [
    1187,
    35266.0
   ],
   "weekly": [
-   437,
-   15857.74
+   440,
+   15898.39
   ],
   "annual": [
    641,
@@ -127,8 +127,8 @@
   ],
   [
    "KXYTVIEWSW",
-   268,
-   3471.28,
+   271,
+   3511.93,
    "Entertainment",
    "thin_ladder"
   ],
@@ -158,7 +158,7 @@
    110,
    2422.53,
    "Entertainment",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXRPRESPRIMARY",
@@ -172,7 +172,7 @@
    18,
    1800.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXBABELMANDEBWEEKLY",
