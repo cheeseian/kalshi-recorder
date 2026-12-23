@@ -1,22 +1,22 @@
 {
  "day": "2026-12-23",
- "runs": 18,
- "last_run": "2026-12-23T14:26:40Z",
+ "runs": 19,
+ "last_run": "2026-12-23T15:10:10Z",
  "active_max": 6750,
  "active_last": 6750,
  "usd_per_day_active_last": 131735.44,
  "by_class": {
   "thin_ladder": [
-   3110,
-   59319.28
+   3131,
+   60269.21
   ],
   "other": [
    3105,
    50195.29
   ],
   "ladder": [
-   535,
-   22220.88
+   514,
+   21270.95
   ]
  },
  "by_category": {
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 693,
+ "new_programs_today": 800,
  "vanished_today": 2,
  "top_series": [
   [
@@ -151,7 +151,7 @@
    178,
    2542.85,
    "Economics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXBBSINGLE",
