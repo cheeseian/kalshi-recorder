@@ -1,22 +1,22 @@
 {
  "day": "2026-12-24",
- "runs": 13,
- "last_run": "2026-12-24T09:43:01Z",
+ "runs": 14,
+ "last_run": "2026-12-24T10:43:09Z",
  "active_max": 7386,
  "active_last": 7356,
  "usd_per_day_active_last": 150706.23,
  "by_class": {
   "thin_ladder": [
-   3462,
-   72188.96
+   3373,
+   68783.52
   ],
   "other": [
    3504,
    59743.21
   ],
   "ladder": [
-   390,
-   18774.07
+   479,
+   22179.5
   ]
  },
  "by_category": {
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1575,
+ "new_programs_today": 1578,
  "vanished_today": 7,
  "top_series": [
   [
@@ -193,7 +193,7 @@
    12,
    1200.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXPRECIPNIGHTSWEEKENDS",
