@@ -28,6 +28,11 @@ upcoming) to `watch-data:lip/`: program registry (`programs/YYYY-MM.jsonl`), hou
 (`hourly.jsonl`), programs on fast books (`fast/`) and thin ladders (`thin/`) with top of book, daily totals (`daily/`).
 Both use only the public API (`pub_api.py`), no key, never orders.
 
+H164 (kalshi-edge `strategies/H164_lip_resting_quotes/spec.md`): six long-dated LIP series (KXDPRESPRIMARY, KXRPRESPRIMARY,
+KXPRESSTATEPERSON, KXGRAMMY, KXLINEUP, KXCPIYOY) are recorded in full via extra_series.txt + slim_raw.py and kept as monthly
+`lip-l2-YYYYMM` release assets (prospective test to 2027-01-24, evaluation 2027-01-26). KXRT and the other recorded LIP
+markets stay in their own assets.
+
 `sim/h146_shadow.py` / `h146_shadow.yml`: H146 paper shadow (monitoring, not a trial; spec kalshi-edge
 `strategies/H146_dump_catcher/shadow/spec.md`), daily. Replays every dry H146 decision in `pilot-data` (read only)
 against the new `cryptolong-l2-*` assets with queue-aware fills (back of the displayed queue, only prints at our price

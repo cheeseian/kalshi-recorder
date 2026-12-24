@@ -166,6 +166,12 @@ KXUSGASCPI
 KXWALLSTBONUS
 KXWAYMOCITIES
 KXWEIGHTDRUGSQ
+KXDPRESPRIMARY  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/spec.md)
+KXRPRESPRIMARY  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/spec.md)
+KXPRESSTATEPERSON  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/spec.md)
+KXGRAMMY  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/spec.md)
+KXLINEUP  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/spec.md)
+KXCPIYOY  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/spec.md)
 # auto-added by listing_watch.py (new fast/crypto listings; '!' = pre-subscribe before each open; add '# noauto SERIES' to stop)
 !KXUSDCNYAH  # auto 2026-12-23 first_markets Financials hourly
 !KX10YRRATEH  # auto 2026-12-23 first_markets Financials hourly
