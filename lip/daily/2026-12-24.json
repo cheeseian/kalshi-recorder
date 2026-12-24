@@ -1,28 +1,28 @@
 {
  "day": "2026-12-24",
- "runs": 3,
- "last_run": "2026-12-24T01:11:50Z",
- "active_max": 7303,
- "active_last": 7303,
- "usd_per_day_active_last": 149508.83,
+ "runs": 4,
+ "last_run": "2026-12-24T02:11:56Z",
+ "active_max": 7382,
+ "active_last": 7382,
+ "usd_per_day_active_last": 151025.95,
  "by_class": {
   "thin_ladder": [
-   3329,
-   69390.27
+   3308,
+   68353.16
   ],
   "other": [
-   3442,
-   58523.05
+   3521,
+   60040.17
   ],
   "ladder": [
-   532,
-   21595.52
+   553,
+   22632.62
   ]
  },
  "by_category": {
   "Entertainment": [
-   1118,
-   35864.59
+   1197,
+   37381.71
   ],
   "Financials": [
    1569,
@@ -67,8 +67,8 @@
    110795.9
   ],
   "new_event": [
-   1509,
-   38443.82
+   1588,
+   39960.93
   ],
   "": [
    6,
@@ -81,8 +81,8 @@
    59152.65
   ],
   "custom": [
-   1292,
-   41574.32
+   1371,
+   43091.44
   ],
   "weekly": [
    295,
@@ -165,6 +165,13 @@
    316,
    2257.54,
    "Elections",
+   "other"
+  ],
+  [
+   "KXLINEUP",
+   99,
+   1891.2,
+   "Entertainment",
    "other"
   ],
   [
@@ -277,13 +284,6 @@
    8,
    800.0,
    "Politics",
-   "ladder"
-  ],
-  [
-   "KXRAINCHRISTMAS",
-   51,
-   729.11,
-   "Climate and Weather",
    "ladder"
   ]
  ],
