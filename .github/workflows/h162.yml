@@ -1,0 +1,39 @@
+# H162 standing mispricing scanner (research only; spec kalshi-edge strategies/H162_ladder_mispricing_scanner/spec.md).
+# Daily: score every recorder run (>= 51554595787, all-strike BTC/ETH L2) whose recording ended > 32 h ago from its
+# cryptoshort-l2 + ladder5pm-l2 release assets: model-free gap census + sequential-taker attempt P&L vs random-timing
+# control, appended to data-h162:h162/. Public Kalshi GETs only, no Kalshi key, never orders, does not touch pilot/.
+name: h162
+on:
+  schedule:
+    - cron: "37 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h162
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deps and data-h162 worktree
+        run: |
+          pip install -q numpy pandas orjson
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          if git ls-remote --exit-code origin data-h162 >/dev/null; then
+            git fetch -q origin data-h162 && git worktree add -q "$RUNNER_TEMP/hd" origin/data-h162 && git -C "$RUNNER_TEMP/hd" checkout -q -B data-h162
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/hd" && git -C "$RUNNER_TEMP/hd" checkout -q --orphan data-h162 && git -C "$RUNNER_TEMP/hd" rm -rqf . && git -C "$RUNNER_TEMP/hd" clean -fdqx
+          fi
+      - name: Scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 sim/h162_daily.py --out "$RUNNER_TEMP/hd/h162" --max-runs 6
+      - name: Commit to data-h162
+        if: always()
+        run: |
+          cd "$RUNNER_TEMP/hd"; [ -d h162 ] || exit 0; git add h162
+          git diff --cached --quiet || git commit -qm "h162 scan $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4 5; do git push -q origin data-h162 && break; sleep $((i * 5)); git pull -q --rebase origin data-h162; done

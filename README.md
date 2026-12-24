@@ -55,3 +55,11 @@ KXBTC*/KXETH* message in full, KXBTC15M/KXETH15M every window. Monthly release a
 and `cryptoshort-l2-YYYYMM` (every other BTC/ETH ticker not in `cryptolong-l2` or `ladder5pm-l2`; the 5pm KXBTCD/KXETHD
 events go to `ladder5pm-l2`, now every strike from the listing ~25 h out). Estimated +4-5M messages/hour on the slimmed
 stream (~1.4 GB 30-day artifact per run), crypto15m ~0.6 GB and cryptoshort ~0.2-0.3 GB per run.
+
+`sim/h162_daily.py` / `h162.yml`: H162 standing mispricing scanner (research only; spec kalshi-edge
+`strategies/H162_ladder_mispricing_scanner/spec.md`), daily. For every run since the first all-strike run (51554595787)
+whose recording ended > 32 h ago, downloads its `cryptoshort-l2` + `ladder5pm-l2` assets and runs `sim/h162_scan.py`
+(byte-identical copy of kalshi-edge `sim/l2_h162.py`): model-free no-arbitrage census on KXBTCD/KXETHD/KXBTC/KXETH
+(threshold monotonicity, range sums, range-vs-threshold partitions), sequential 250/500 ms taker attempts at $40/$100
+with unwind, and a random-timing control; appends to `data-h162:h162/` (`runs.jsonl` one summary per run,
+`runs/<run>/` episodes/attempts/control). Public Kalshi GETs only, no key, never orders, does not touch `pilot/`.
