@@ -36,4 +36,5 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/hd"; [ -d h162 ] || exit 0; git add h162
           git diff --cached --quiet || git commit -qm "h162 scan $(date -u +%FT%H:%M)"
+          git rev-parse -q --verify HEAD >/dev/null || exit 0
           for i in 1 2 3 4 5; do git push -q origin data-h162 && break; sleep $((i * 5)); git pull -q --rebase origin data-h162; done

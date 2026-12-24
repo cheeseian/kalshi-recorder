@@ -75,6 +75,8 @@ def main():
         end = dt.datetime.strptime(v["cryptoshort"][2], "%Y%m%dT%H%M").replace(tzinfo=dt.timezone.utc)
         if (now - end).total_seconds() / 3600 >= a.min_age_h: todo.append((run, v))
     print("runs to score", [r for r, _ in todo], flush=True)
+    json.dump(dict(ts=now.isoformat(), scored_before=len(done), to_score=[r for r, _ in todo][:a.max_runs],
+                   waiting=[r for r, _ in todo][a.max_runs:]), open(os.path.join(a.out, "last_scan.json"), "w"))
     meta = os.path.join(tempfile.gettempdir(), "h162_meta_cache.json")   # not committed: keeps the data branch small
     for run, v in todo[:a.max_runs]:
         tmp = tempfile.mkdtemp(prefix=f"h162_{run}_"); files = []
