@@ -880,12 +880,22 @@ null
 null,
 null
 ],
+"KXTRGDPQOQ":[
+0,
+null,
+null
+],
 "KXTRUFBPPI":[
 0,
 null,
 null
 ],
 "KXTRUMPACCTCO":[
+0,
+null,
+null
+],
+"KXTRUNEMP":[
 0,
 null,
 null
@@ -94103,6 +94113,12 @@ null
 "baseline",
 "Treasury 5%"
 ],
+"KXTRGDPQOQ":[
+"Economics",
+"quarterly",
+"2026-12-24T16:40:17Z",
+"Turkey GDP growth (QoQ)"
+],
 "KXTRIFOLD":[
 "Science and Technology",
 "custom",
@@ -95620,6 +95636,12 @@ null
 "custom",
 "baseline",
 "What will Trump say with Zelenskyy?"
+],
+"KXTRUNEMP":[
+"Economics",
+"monthly",
+"2026-12-24T16:40:17Z",
+"Turkey unemployment rate"
 ],
 "KXTRUTHAPIBLOCK":[
 "Politics",
