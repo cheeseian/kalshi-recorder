@@ -216,12 +216,12 @@ null,
 null
 ],
 "KXBTCMAXH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
 "KXBTCMINH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -366,12 +366,12 @@ null
 "baseline"
 ],
 "KXETHMAXH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
 "KXETHMINH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -746,12 +746,12 @@ null
 "baseline"
 ],
 "KXSOLMAXH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
 "KXSOLMINH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -916,7 +916,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -926,7 +926,7 @@ null,
 null
 ],
 "KXUSDCNYAH":[
-0,
+1,
 "2026-12-24",
 "2026-12-23T02:04:00Z"
 ],
@@ -936,7 +936,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -946,7 +946,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -956,7 +956,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -966,7 +966,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -996,7 +996,7 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1016,7 +1016,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1031,7 +1031,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1041,7 +1041,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1051,7 +1051,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1061,7 +1061,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1071,7 +1071,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1081,7 +1081,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1091,7 +1091,7 @@ null,
 null
 ],
 "KXUSDZARAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
