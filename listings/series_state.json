@@ -875,6 +875,11 @@ null
 null,
 null
 ],
+"KXTRCPIYOY":[
+0,
+null,
+null
+],
 "KXTRUFBPPI":[
 0,
 null,
@@ -916,7 +921,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -946,7 +951,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -966,7 +971,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -1016,7 +1021,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1031,7 +1036,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1051,7 +1056,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1061,7 +1066,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -1081,7 +1086,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -94043,6 +94048,12 @@ null
 "one_off",
 "baseline",
 "TRAVIS KELCE WEDDING"
+],
+"KXTRCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-24T16:09:54Z",
+"Turkey inflation rate (YoY)"
 ],
 "KXTRDBAN":[
 "Politics",
