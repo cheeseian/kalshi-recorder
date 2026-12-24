@@ -1,56 +1,56 @@
 {
  "day": "2026-12-24",
- "runs": 23,
- "last_run": "2026-12-24T17:44:26Z",
- "active_max": 7494,
- "active_last": 7494,
- "usd_per_day_active_last": 154544.6,
+ "runs": 24,
+ "last_run": "2026-12-24T18:44:32Z",
+ "active_max": 7551,
+ "active_last": 7551,
+ "usd_per_day_active_last": 155858.44,
  "by_class": {
   "thin_ladder": [
-   3520,
-   74089.1
+   3525,
+   73935.37
   ],
   "other": [
-   3502,
-   59656.73
+   3532,
+   60296.76
   ],
   "ladder": [
-   472,
-   20798.77
+   494,
+   21626.31
   ]
  },
  "by_category": {
   "Entertainment": [
-   1203,
-   37497.55
+   1209,
+   37850.98
   ],
   "Financials": [
    1707,
    27835.69
   ],
   "Politics": [
-   511,
-   21567.7
+   526,
+   21891.24
   ],
   "Elections": [
    1717,
    18540.57
   ],
   "Economics": [
-   1002,
-   18125.34
+   1013,
+   18279.05
   ],
   "Science and Technology": [
-   463,
-   10758.92
+   476,
+   11061.0
   ],
   "Climate and Weather": [
    390,
    9528.87
   ],
   "Sports": [
-   379,
-   6444.66
+   391,
+   6625.73
   ],
   "Companies": [
    104,
@@ -63,12 +63,12 @@
  },
  "by_description": {
   "series_lip": [
-   5757,
-   110397.0
+   5795,
+   111224.52
   ],
   "new_event": [
-   1729,
-   43797.82
+   1748,
+   44284.15
   ],
   "": [
    8,
@@ -77,24 +77,24 @@
  },
  "by_frequency": {
   "one_off": [
-   3878,
-   59412.17
+   3891,
+   59714.25
   ],
   "custom": [
-   1353,
-   42729.05
+   1377,
+   43379.18
   ],
   "monthly": [
    924,
    14586.79
   ],
   "weekly": [
-   285,
-   14448.95
+   288,
+   14498.15
   ],
   "annual": [
-   641,
-   13063.14
+   658,
+   13375.57
   ],
   "quarterly": [
    413,
@@ -108,13 +108,13 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1741,
+ "new_programs_today": 1779,
  "vanished_today": 7,
  "top_series": [
   [
    "KXRT",
-   225,
-   22512.78,
+   228,
+   22817.01,
    "Entertainment",
    "thin_ladder"
   ],
@@ -176,8 +176,8 @@
   ],
   [
    "KXYTVIEWSW",
-   139,
-   1831.36,
+   142,
+   1880.56,
    "Entertainment",
    "thin_ladder"
   ],
