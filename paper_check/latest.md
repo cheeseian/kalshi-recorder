@@ -1,6 +1,6 @@
 # Daily paper check (2026-12-24 UTC; monitoring, not a trial)
 
-Updated 2026-12-24T19:51:21Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
+Updated 2026-12-24T19:52:33Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
 
 ## H149 far-OTM 5pm maker NO (frozen prospective rule, 10 ct)
 
@@ -39,8 +39,8 @@ Updated 2026-12-24T19:51:21Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 | fair_mismatch | 0 |
 | few_mids | 0 |
 | spec_bids | 902 |
-| missing_cap | 397 |
-| missing_veto | 39 |
+| missing_cap | 436 |
+| missing_veto | 0 |
 | missing_cross | 0 |
 | missing_other | 0 |
 | stale_price | 295 |
@@ -62,4 +62,3 @@ Examples:
 - late_quotes: ['2026-12-23T17:00:00Z quoted at 2026-12-23T17:35:43Z', '2026-12-23T17:00:00Z quoted at 2026-12-23T17:36:17Z', '2026-12-23T22:00:00Z quoted at 2026-12-23T22:10:37Z', '2026-12-24T03:00:00Z quoted at 2026-12-24T03:30:36Z', '2026-12-24T08:00:00Z quoted at 2026-12-24T08:50:33Z']
 - missing_cap: ['KXBTCMINY-27JAN01-25000.00 no spec 0.73 (0.73 (model 1.000)) 2026-12-23T17:00:00Z', 'KXBTCMINY-27JAN01-30000.00 no spec 0.73 (0.73 (model 1.000)) 2026-12-23T17:00:00Z', 'KXETHMINY-27JAN01-1000 no spec 0.71 (0.71 (model 1.000)) 2026-12-23T17:00:00Z', 'KXBTCY-27JAN0100-T20000.00 no spec 0.74 (0.74 (model 1.000)) 2026-12-23T17:00:00Z', 'KXBTCY-27JAN0100-B87500 no spec 0.74 (0.74 (model 1.000)) 2026-12-23T17:00:00Z']
 - stale_price: ['KXETHMINY-27JAN01-1250 no spec 0.64 resting 0.62 2026-12-23T18:00:00Z', 'KXBTCY-27JAN0100-B52500 no spec 0.56 resting 0.55 2026-12-23T18:00:00Z', 'KXBTCY-27JAN0100-B42500 no spec 0.49 resting 0.50 2026-12-23T18:00:00Z', 'KXETHY-27JAN0100-B1875 no spec 0.70 resting 0.69 2026-12-23T18:00:00Z', 'KXETHY-27JAN0100-B1375 yes spec 0.15 resting 0.14 2026-12-23T18:00:00Z']
-- missing_veto: ['KXBTCMINY-27JAN01-25000.00 no spec 0.73 (0.73 (model unavailable: no veto)) 2026-12-24T10:00:00Z', 'KXBTCMINY-27JAN01-30000.00 no spec 0.73 (0.73 (model unavailable: no veto)) 2026-12-24T10:00:00Z', 'KXETHMINY-27JAN01-1000 no spec 0.72 (0.72 (model unavailable: no veto)) 2026-12-24T10:00:00Z', 'KXBTCY-27JAN0100-T20000.00 no spec 0.74 (0.74 (model unavailable: no veto)) 2026-12-24T10:00:00Z', 'KXBTCY-27JAN0100-B72500 no spec 0.74 (0.74 (model unavailable: no veto)) 2026-12-24T10:00:00Z']

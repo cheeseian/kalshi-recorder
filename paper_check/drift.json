@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:51:21Z",
+ "updated": "2026-12-24T19:52:33Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -36,8 +36,8 @@
    "fair_mismatch": 0,
    "few_mids": 0,
    "spec_bids": 902,
-   "missing_cap": 397,
-   "missing_veto": 39,
+   "missing_cap": 436,
+   "missing_veto": 0,
    "missing_cross": 0,
    "missing_other": 0,
    "stale_price": 295,
@@ -81,13 +81,6 @@
     "KXBTCY-27JAN0100-B42500 no spec 0.49 resting 0.50 2026-12-23T18:00:00Z",
     "KXETHY-27JAN0100-B1875 no spec 0.70 resting 0.69 2026-12-23T18:00:00Z",
     "KXETHY-27JAN0100-B1375 yes spec 0.15 resting 0.14 2026-12-23T18:00:00Z"
-   ],
-   "missing_veto": [
-    "KXBTCMINY-27JAN01-25000.00 no spec 0.73 (0.73 (model unavailable: no veto)) 2026-12-24T10:00:00Z",
-    "KXBTCMINY-27JAN01-30000.00 no spec 0.73 (0.73 (model unavailable: no veto)) 2026-12-24T10:00:00Z",
-    "KXETHMINY-27JAN01-1000 no spec 0.72 (0.72 (model unavailable: no veto)) 2026-12-24T10:00:00Z",
-    "KXBTCY-27JAN0100-T20000.00 no spec 0.74 (0.74 (model unavailable: no veto)) 2026-12-24T10:00:00Z",
-    "KXBTCY-27JAN0100-B72500 no spec 0.74 (0.74 (model unavailable: no veto)) 2026-12-24T10:00:00Z"
    ]
   }
  }
