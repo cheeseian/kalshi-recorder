@@ -1,22 +1,22 @@
 {
  "day": "2026-12-24",
- "runs": 1,
- "last_run": "2026-12-24T00:11:44Z",
- "active_max": 7268,
- "active_last": 7268,
- "usd_per_day_active_last": 149144.17,
+ "runs": 2,
+ "last_run": "2026-12-24T00:56:38Z",
+ "active_max": 7281,
+ "active_last": 7281,
+ "usd_per_day_active_last": 149056.28,
  "by_class": {
   "thin_ladder": [
-   3302,
-   69111.33
+   3318,
+   69464.84
   ],
   "other": [
-   3434,
-   58193.0
+   3438,
+   58333.52
   ],
   "ladder": [
-   532,
-   21839.85
+   525,
+   21257.92
   ]
  },
  "by_category": {
@@ -29,16 +29,16 @@
    24087.54
   ],
   "Politics": [
-   514,
-   21609.04
+   510,
+   21273.91
   ],
   "Economics": [
-   1016,
-   18293.36
+   1019,
+   18337.05
   ],
   "Elections": [
-   1684,
-   18019.2
+   1698,
+   18222.74
   ],
   "Science and Technology": [
    464,
@@ -63,12 +63,12 @@
  },
  "by_description": {
   "series_lip": [
-   5756,
-   110585.64
+   5770,
+   110532.88
   ],
   "new_event": [
-   1506,
-   38289.42
+   1505,
+   38254.29
   ],
   "": [
    6,
@@ -77,24 +77,24 @@
  },
  "by_frequency": {
   "one_off": [
-   3849,
-   58735.23
+   3848,
+   58700.1
   ],
   "custom": [
-   1278,
-   41370.78
+   1292,
+   41574.32
   ],
   "weekly": [
-   298,
-   14760.82
+   295,
+   14460.82
   ],
   "annual": [
    650,
    13188.84
   ],
   "monthly": [
-   870,
-   13086.29
+   873,
+   13129.99
   ],
   "quarterly": [
    323,
@@ -108,8 +108,8 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 9,
- "vanished_today": 0,
+ "new_programs_today": 18,
+ "vanished_today": 4,
  "top_series": [
   [
    "KXRT",
