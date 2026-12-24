@@ -1,6 +1,9 @@
 # Clock for the snapshot jobs: GitHub's cron is unreliable (rt.yml and kworb.yml did not fire on schedule for 4 h on
 # 2026-12-22), so this job dispatches rt.yml every 30 min, listing.yml and lip.yml (new-listing / liquidity-rewards
 # watchers) every hour and kworb.yml every 3 h for ~5.5 h, then dispatches itself.
+# Daily jobs: h146_shadow.yml (after 09:30 UTC) and paper_check.yml (after 10:00 UTC) are dispatched once a day when they
+# have no run created since 09:00 UTC that day (h146_shadow's 09:23 cron did not fire on 2026-12-24 and fired 7 h late);
+# both jobs are idempotent, so a late cron run on top of a dispatched one is harmless.
 # Their crons stay as a backup. Public repo: runner minutes are free. No Kalshi key, never orders.
 name: ticker
 on:
@@ -19,9 +22,21 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Dispatch rt every 30 min, listing + lip every hour, kworb every 3 h
+      - name: Dispatch rt every 30 min, listing + lip every hour, kworb every 3 h, daily jobs once a day
         run: |
+          daily() {   # $1 workflow file, $2 not before HHMM (UTC): dispatch if no run was created since 09:00 UTC today
+            [ "$(date -u +%H%M)" -ge "$2" ] || return 0
+            since=$(date -u +%Y-%m-%dT09:00:00Z)
+            last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$1/runs?per_page=1" --jq '.workflow_runs[0].created_at // ""') || return 0
+            if [ -z "$last" ] || [[ "$last" < "$since" ]]; then
+              echo "daily: $1 last run '${last:-none}' < $since -> dispatch"; gh workflow run "$1" --repo "$GITHUB_REPOSITORY" --ref main || true
+            else
+              echo "daily: $1 already ran at $last (>= $since), skip"
+            fi
+          }
           for i in $(seq 0 10); do
+            daily h146_shadow.yml 0930
+            daily paper_check.yml 1000
             gh workflow run rt.yml --repo "$GITHUB_REPOSITORY" --ref main || true
             if [ $((i % 6)) -eq 0 ]; then gh workflow run kworb.yml --repo "$GITHUB_REPOSITORY" --ref main || true; fi
             if [ $((i % 2)) -eq 0 ]; then

@@ -37,6 +37,16 @@ kill rules itself, settles from public /markets, and appends to `data-h146-shado
 never orders. Local run: `python3 sim/h146_shadow.py --events <pilot-data>/events --l2 <dir> --out <dir> [--fetch]`;
 tests: `python3 -m pytest -q sim/test_h146_shadow.py`.
 
+`sim/paper_check.py` / `paper_check.yml`: daily paper check of the H149 / H161 / H146 forward tests (monitoring, not a
+trial; spec kalshi-edge `strategies/paper_check/spec.md`). Re-derives the frozen H149-prosp rule per 5pm expiry from
+public data (Binance 1m klines on data-api.binance.vision, public /markets, 1m candles, /markets/trades), counts
+print-through fills, runs the L2 queue cross-check on `ladder5pm-l2-*` (`cryptoshort-l2-*` fallback), tags H161 W/H days,
+summarizes the H146 shadow, lists every drift of the dry runner (`pilot-data`, read only) from the specs, and appends to
+`data-paper-check:paper_check/` (`latest.md`, `daily.jsonl`, `h149_orders.json`, `drift.json`, `state.json`). H149/H161
+P&L and settlement results are sealed (never written) until their official evaluations. Never touches `pilot/`, no key,
+never orders. `h146_shadow.yml` and `paper_check.yml` are also dispatched once a day by `ticker.yml` (crons as backup).
+Tests: `python3 -m pytest -q sim/test_paper_check.py`.
+
 BTC/ETH in full (since 2026-12-24): `ws_book.family_markets` discovers every `KXBTC*`/`KXETH*` series from GET /series
 (every 30 min) and subscribes every open market of each, all strikes, whole life: hourly/daily KXBTCD/KXETHD/KXBTC/KXETH
 ladders (hourly listings pre-subscribed before the top of the hour), hourly max/min, daily thresholds, economic-event

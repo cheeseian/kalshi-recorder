@@ -1,0 +1,48 @@
+# Daily paper check of the H149 / H161 / H146 forward tests (monitoring, not a trial; pre-registered in kalshi-edge
+# strategies/paper_check/spec.md). Re-derives the frozen H149 rule from public data (print-through fills on public
+# trades, L2 cross-check on the ladder5pm-l2 / cryptoshort-l2 assets), summarizes the H146 paper shadow, and flags every
+# drift of the dry pilot runner from the specs. H149/H161 P&L stays sealed until their official evaluations.
+# Reads pilot-data and data-h146-shadow (never writes them), appends to data-paper-check:paper_check/.
+# Public Kalshi GETs only, no Kalshi key, never orders, does not touch pilot/. Also dispatched daily by ticker.yml.
+# Incremental and idempotent: a second run on the same day replaces that day's row.
+name: paper_check
+on:
+  schedule:
+    - cron: "47 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paper-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out pilot-data, data-h146-shadow (read only) and data-paper-check
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          git fetch -q origin pilot-data && git worktree add -q --detach "$RUNNER_TEMP/pd" origin/pilot-data
+          if git ls-remote --exit-code origin data-h146-shadow >/dev/null; then
+            git fetch -q origin data-h146-shadow && git worktree add -q --detach "$RUNNER_TEMP/sd" origin/data-h146-shadow
+          else
+            mkdir -p "$RUNNER_TEMP/sd/h146_shadow"
+          fi
+          if git ls-remote --exit-code origin data-paper-check >/dev/null; then
+            git fetch -q origin data-paper-check && git worktree add -q "$RUNNER_TEMP/pc" origin/data-paper-check && git -C "$RUNNER_TEMP/pc" checkout -q -B data-paper-check
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/pc" && git -C "$RUNNER_TEMP/pc" checkout -q --orphan data-paper-check && git -C "$RUNNER_TEMP/pc" rm -rqf . && git -C "$RUNNER_TEMP/pc" clean -fdqx
+          fi
+      - name: Tests
+        run: pip install -q pytest && python3 -m pytest -q sim/test_paper_check.py
+      - name: Paper check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 sim/paper_check.py --pilot "$RUNNER_TEMP/pd" --shadow "$RUNNER_TEMP/sd/h146_shadow" --out "$RUNNER_TEMP/pc/paper_check" --l2 "$RUNNER_TEMP/l2" --fetch --delete
+      - name: Commit to data-paper-check
+        run: |
+          cd "$RUNNER_TEMP/pc"; git add paper_check
+          git diff --cached --quiet || git commit -qm "paper check $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4 5; do git push -q origin data-paper-check && break; sleep $((i * 5)); git pull -q --rebase origin data-paper-check; done
