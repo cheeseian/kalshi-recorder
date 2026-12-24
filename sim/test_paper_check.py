@@ -255,6 +255,8 @@ def test_h146_drift_counts():
     assert c["stale_price"] == 4 and c["size_not_1"] == 1 and c["max_bids_per_event"] == 3
     assert c["missing_cap"] == 0 and c["extra"] == 0
     assert P.spec_bids(0.40) == {"yes": 0.15, "no": 0.35} and P.spec_bids(0.02)["yes"] is None
+    c3, _ = P.h146_drift([_quote(H, [dict(m2, bids={"no": "0.73 (model unavailable: no veto)"})], cap=1)])
+    assert c3["missing_veto"] == 0 and c3["missing_cap"] == 1
     c2, _ = P.h146_drift([_quote(H, [dict(m1, fair=0.30)]), _quote(H + 3 * 3600, [m1])])
     assert c2["fair_mismatch"] == 1 and c2["missing_hours"] == 2 and c2["missing_other"] == 3
 

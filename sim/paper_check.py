@@ -706,7 +706,7 @@ def h146_drift(evs):
                     got = have.get((tk, side))
                     note = str((m.get("bids") or {}).get(side, ""))
                     if not got:
-                        kind = ("missing_veto" if "veto" in note else "missing_cross" if "cross" in note
+                        kind = ("missing_veto" if "vetoed" in note else "missing_cross" if "cross" in note
                                 else "missing_cap" if e.get("not_placed_cap") else "missing_other")
                         c[kind] += 1
                         ex(kind, f"{tk} {side} spec {px:.2f} ({note}) {e['hour']}")
