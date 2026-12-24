@@ -580,6 +580,11 @@ null
 "2026-12-24",
 "baseline"
 ],
+"KXNBA3PTCONTESTQUAL":[
+0,
+null,
+null
+],
 "KXNBAAAAAAAA":[
 0,
 null,
@@ -875,12 +880,27 @@ null
 null,
 null
 ],
+"KXTRCCI":[
+0,
+null,
+null
+],
 "KXTRCPIYOY":[
 0,
 null,
 null
 ],
+"KXTREVREG":[
+0,
+null,
+null
+],
 "KXTRGDPQOQ":[
+0,
+null,
+null
+],
+"KXTRTOURREV":[
 0,
 null,
 null
@@ -981,7 +1001,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -1076,7 +1096,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
+1,
 "2026-12-24",
 "baseline"
 ],
@@ -60783,6 +60803,12 @@ null
 "baseline",
 "NBA 3-Point Contest Winner"
 ],
+"KXNBA3PTCONTESTQUAL":[
+"Sports",
+"one_off",
+"2026-12-24T17:40:26Z",
+"NBA All-Star 3-Point Contest Participants"
+],
 "KXNBA3PTPROT":[
 "Sports",
 "custom",
@@ -94059,6 +94085,12 @@ null
 "baseline",
 "TRAVIS KELCE WEDDING"
 ],
+"KXTRCCI":[
+"Economics",
+"monthly",
+"2026-12-24T17:40:26Z",
+"Turkey consumer confidence"
+],
 "KXTRCPIYOY":[
 "Economics",
 "monthly",
@@ -94113,6 +94145,12 @@ null
 "baseline",
 "Treasury 5%"
 ],
+"KXTREVREG":[
+"Economics",
+"monthly",
+"2026-12-24T17:40:26Z",
+"Turkey electric car registrations"
+],
 "KXTRGDPQOQ":[
 "Economics",
 "quarterly",
@@ -94154,6 +94192,12 @@ null
 "annual",
 "baseline",
 "Number of tropical storms"
+],
+"KXTRTOURREV":[
+"Economics",
+"quarterly",
+"2026-12-24T17:40:26Z",
+"Turkey quarterly tourism revenue"
 ],
 "KXTRUDEAULEADER":[
 "Politics",
