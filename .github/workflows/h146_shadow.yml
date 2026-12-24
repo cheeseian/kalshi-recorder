@@ -1,0 +1,38 @@
+# H146 paper shadow (monitoring, not a trial; spec kalshi-edge strategies/H146_dump_catcher/shadow/spec.md).
+# Daily: replay the dry H146 pilot decisions (pilot-data, read only) against the new cryptolong-l2 release assets with
+# queue-aware fills, append to data-h146-shadow:h146_shadow/. Public Kalshi GETs only, no Kalshi key, never orders,
+# does not touch pilot/ or pilot-data.
+name: h146_shadow
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h146-shadow
+  cancel-in-progress: false
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out pilot-data (read only) and data-h146-shadow
+        run: |
+          git config --global user.name "recorder"; git config --global user.email "recorder@users.noreply.github.com"
+          git fetch -q origin pilot-data && git worktree add -q --detach "$RUNNER_TEMP/pd" origin/pilot-data
+          if git ls-remote --exit-code origin data-h146-shadow >/dev/null; then
+            git fetch -q origin data-h146-shadow && git worktree add -q "$RUNNER_TEMP/sd" origin/data-h146-shadow && git -C "$RUNNER_TEMP/sd" checkout -q -B data-h146-shadow
+          else
+            git worktree add -q --detach "$RUNNER_TEMP/sd" && git -C "$RUNNER_TEMP/sd" checkout -q --orphan data-h146-shadow && git -C "$RUNNER_TEMP/sd" rm -rqf . && git -C "$RUNNER_TEMP/sd" clean -fdqx
+          fi
+      - name: Shadow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 sim/h146_shadow.py --events "$RUNNER_TEMP/pd/events" --l2 "$RUNNER_TEMP/l2" --out "$RUNNER_TEMP/sd/h146_shadow" --fetch --delete
+      - name: Commit to data-h146-shadow
+        run: |
+          cd "$RUNNER_TEMP/sd"; git add h146_shadow
+          git diff --cached --quiet || git commit -qm "h146 shadow $(date -u +%FT%H:%M)"
+          for i in 1 2 3 4 5; do git push -q origin data-h146-shadow && break; sleep $((i * 5)); git pull -q --rebase origin data-h146-shadow; done

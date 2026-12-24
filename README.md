@@ -27,3 +27,12 @@ run, 40 live); `slim_raw.py` keeps their windows in full for 60 days and `record
 upcoming) to `watch-data:lip/`: program registry (`programs/YYYY-MM.jsonl`), hourly counts and appear/vanish diffs
 (`hourly.jsonl`), programs on fast books (`fast/`) and thin ladders (`thin/`) with top of book, daily totals (`daily/`).
 Both use only the public API (`pub_api.py`), no key, never orders.
+
+`sim/h146_shadow.py` / `h146_shadow.yml`: H146 paper shadow (monitoring, not a trial; spec kalshi-edge
+`strategies/H146_dump_catcher/shadow/spec.md`), daily. Replays every dry H146 decision in `pilot-data` (read only)
+against the new `cryptolong-l2-*` assets with queue-aware fills (back of the displayed queue, only prints at our price
+eat the queue, through-prints fill up to their size, maker fee), keeps the pilot's blocks, $5 cap, exit rule and paper
+kill rules itself, settles from public /markets, and appends to `data-h146-shadow:h146_shadow/` (`events.jsonl`,
+`runs.jsonl`, `latest.md`, `summary.json`, `state.json` for the incremental resume). Never touches `pilot/`, no key,
+never orders. Local run: `python3 sim/h146_shadow.py --events <pilot-data>/events --l2 <dir> --out <dir> [--fetch]`;
+tests: `python3 -m pytest -q sim/test_h146_shadow.py`.
