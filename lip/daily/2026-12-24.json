@@ -1,22 +1,22 @@
 {
  "day": "2026-12-24",
- "runs": 21,
- "last_run": "2026-12-24T16:13:56Z",
- "active_max": 7463,
- "active_last": 7463,
- "usd_per_day_active_last": 153797.57,
+ "runs": 22,
+ "last_run": "2026-12-24T16:44:21Z",
+ "active_max": 7471,
+ "active_last": 7471,
+ "usd_per_day_active_last": 153914.07,
  "by_class": {
   "thin_ladder": [
-   3458,
-   71997.69
+   3479,
+   72843.62
   ],
   "other": [
    3506,
    59823.87
   ],
   "ladder": [
-   499,
-   21976.02
+   486,
+   21246.57
   ]
  },
  "by_category": {
@@ -37,8 +37,8 @@
    18540.57
   ],
   "Economics": [
-   1010,
-   18211.41
+   1018,
+   18327.91
   ],
   "Science and Technology": [
    463,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5761,
-   110420.28
+   5769,
+   110536.77
   ],
   "new_event": [
    1694,
@@ -89,8 +89,8 @@
    14602.63
   ],
   "monthly": [
-   888,
-   13854.05
+   896,
+   13970.54
   ],
   "annual": [
    641,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1602,
+ "new_programs_today": 1611,
  "vanished_today": 7,
  "top_series": [
   [
