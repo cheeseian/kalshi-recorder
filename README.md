@@ -36,3 +36,12 @@ kill rules itself, settles from public /markets, and appends to `data-h146-shado
 `runs.jsonl`, `latest.md`, `summary.json`, `state.json` for the incremental resume). Never touches `pilot/`, no key,
 never orders. Local run: `python3 sim/h146_shadow.py --events <pilot-data>/events --l2 <dir> --out <dir> [--fetch]`;
 tests: `python3 -m pytest -q sim/test_h146_shadow.py`.
+
+BTC/ETH in full (since 2026-12-24): `ws_book.family_markets` discovers every `KXBTC*`/`KXETH*` series from GET /series
+(every 30 min) and subscribes every open market of each, all strikes, whole life: hourly/daily KXBTCD/KXETHD/KXBTC/KXETH
+ladders (hourly listings pre-subscribed before the top of the hour), hourly max/min, daily thresholds, economic-event
+and one-off series (hourly/daily series listed every minute, others every 15 min). `slim_raw.py` keeps every
+KXBTC*/KXETH* message in full, KXBTC15M/KXETH15M every window. Monthly release assets: `crypto15m-l2-YYYYMM` (15M windows)
+and `cryptoshort-l2-YYYYMM` (every other BTC/ETH ticker not in `cryptolong-l2` or `ladder5pm-l2`; the 5pm KXBTCD/KXETHD
+events go to `ladder5pm-l2`, now every strike from the listing ~25 h out). Estimated +4-5M messages/hour on the slimmed
+stream (~1.4 GB 30-day artifact per run), crypto15m ~0.6 GB and cryptoshort ~0.2-0.3 GB per run.

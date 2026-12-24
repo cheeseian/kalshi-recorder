@@ -33,7 +33,7 @@ jobs:
           KALSHI_API_KEY_ID: ${{ secrets.KALSHI_API_KEY_ID }}
           KALSHI_PRIVATE_KEY: ${{ secrets.KALSHI_PRIVATE_KEY }}
         run: python ws_book.py --tail 120 --duration 20400 --out "$RUNNER_TEMP/ws" $SERIES
-      - name: Slim the raw stream (window openings + hourly ladders)
+      - name: Slim the raw stream (window openings + every BTC/ETH market in full)
         if: always()
         run: python slim_raw.py "$RUNNER_TEMP/ws_full" "$RUNNER_TEMP/ws_slim" 180 || true
       - name: Keep the raw order-book stream (30-day artifact, for testing new L2 hypotheses retroactively)
@@ -93,7 +93,31 @@ jobs:
           f="$RUNNER_TEMP/ladder5pm_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="ladder5pm-l2-$(date -u +%Y%m)"
           ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
           zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"KX(BTC|ETH)D-[0-9]{2}[A-Z]{3}[0-9]{2}17-|"type":"seq_gap"' | gzip -9 > "$f" || true
-          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "KXBTCD/KXETHD 17:00 ET ladders (events ending 17, +/-10% of spot from 9 h before the close) websocket order books + trades (and seq_gap markers), one asset per run (H149)" || true
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "KXBTCD/KXETHD 17:00 ET ladders (events ending 17; +/-10% of spot from 9 h before the close until 2026-12-24, every strike from the listing ~25 h out since) websocket order books + trades (and seq_gap markers), one asset per run (H149)" || true
+          gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
+      - name: Keep every KXBTC15M/KXETH15M window's order book durably (all windows in full since 2026-12-24) as a monthly release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/crypto15m_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="crypto15m-l2-$(date -u +%Y%m)"
+          ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
+          zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"KX(BTC|ETH)15M-|"type":"seq_gap"' | gzip -6 > "$f" || true
+          ls -l "$f"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "KXBTC15M/KXETH15M websocket order books + trades (and seq_gap markers), every 15-minute window from its pre-open subscription to settlement, one asset per run" || true
+          gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
+      - name: Keep every other short-dated BTC/ETH market's order book durably (all hourly/daily ladders and ranges, all strikes) as a monthly release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/cryptoshort_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="cryptoshort-l2-$(date -u +%Y%m)"
+          ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
+          # every KXBTC*/KXETH* ticker except the 15M windows (crypto15m-l2), the long-dated ladders (cryptolong-l2) and the 5pm KXBTCD/KXETHD events (ladder5pm-l2)
+          zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"KX(BTC|ETH)[A-Z0-9]*-|"type":"seq_gap"' \
+            | grep -vE '"market_ticker":"(KX(BTC|ETH)15M|KX(BTC|ETH)(MAXMON|MINMON|MAXY|MINY|Y)|KXBTCPRICE|KXBTCMAX100|KXBTCMAX150|KXBTCMAXW)-|"market_ticker":"KX(BTC|ETH)D-[0-9]{2}[A-Z]{3}[0-9]{2}17-' | gzip -6 > "$f" || true
+          ls -l "$f"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "Every KXBTC*/KXETH* websocket order book + trades (and seq_gap markers) not in crypto15m-l2, cryptolong-l2 or ladder5pm-l2: hourly KXBTCD/KXETHD/KXBTC/KXETH ladders (all strikes, whole life), the 5pm KXBTC/KXETH ranges, hourly max/min, daily thresholds, economic-event and other BTC/ETH series; one asset per run" || true
           gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
       - name: Keep the H151 non-crypto ladder series' order books durably (H151 prospective dump catcher) as a monthly release asset
         if: always()

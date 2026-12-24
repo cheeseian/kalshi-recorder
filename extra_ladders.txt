@@ -1,7 +1,9 @@
 # ladder_series  reference_15m_series  [band, fraction of spot; default 0.015]  [horizon s; default 4200]  [event suffix]   (read by ws_book.py)
-KXBTCD KXBTC15M 0.04
-KXETHD KXETH15M 0.04
-KXBTC KXBTC15M 0.04
-KXETH KXETH15M 0.04
-KXBTCD KXBTC15M 0.10 32400 17
-KXETHD KXETH15M 0.10 32400 17
+# 2026-12-24: KXBTCD/KXETHD/KXBTC/KXETH are now recorded in full (every strike, whole life) by ws_book.family_markets, a
+# superset of the bands that were here (+/-4% in the last 70 min; the 5pm events +/-10% from 9 h out), so those lines are off:
+# KXBTCD KXBTC15M 0.04
+# KXETHD KXETH15M 0.04
+# KXBTC KXBTC15M 0.04
+# KXETH KXETH15M 0.04
+# KXBTCD KXBTC15M 0.10 32400 17
+# KXETHD KXETH15M 0.10 32400 17

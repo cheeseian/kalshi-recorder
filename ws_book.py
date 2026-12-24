@@ -48,6 +48,40 @@ def open_markets(c, series, throttle=(), fast=()):
         except Exception as e: print("list fail", s, e, flush=True)
     return out
 
+FAMILY = ("KXBTC", "KXETH")        # every open Bitcoin/Ethereum market of every series, all strikes, whole life (slim_raw keeps them in full)
+HOT = {"fifteen_min", "hourly", "daily"}   # listed every minute (5 min while empty), others every 15 min (1 h while empty)
+_fam = {"t": 0.0, "series": {}, "cache": {}}
+def _ts(s): return calendar.timegm(time.strptime(s[:19], "%Y-%m-%dT%H:%M:%S"))
+def family_markets(c, skip=()):
+    """Open markets of every KXBTC*/KXETH* series (discovered from GET /series every 30 min) not in `skip`."""
+    now = time.time()
+    if now - _fam["t"] > 1800:
+        try:
+            rows = c._req("GET", "/series").get("series", [])
+            _fam["series"] = {r["ticker"]: r.get("frequency") for r in rows if r.get("ticker", "").startswith(FAMILY)} or _fam["series"]; _fam["t"] = now
+            print(time.strftime("%H:%M:%S"), "family series", len(_fam["series"]), flush=True)
+        except Exception as e: print("family series list fail", e, flush=True); _fam["t"] = now - 1500   # retry in 5 min
+    out = []
+    for s, fq in sorted(_fam["series"].items()):
+        if s in skip: continue
+        hot = fq in HOT; at, ms = _fam["cache"].get(s, (0.0, []))
+        if now - at < ((55 if ms else 300) if hot else (900 if ms else 3600)): out += ms; continue
+        try:
+            ms, cur = [], None
+            for _ in range(10):
+                p = {"series_ticker": s, "status": "open", "limit": 1000}
+                if cur: p["cursor"] = cur
+                d = c._req("GET", "/markets", params=p); rows = d.get("markets", [])
+                ms += [(m["ticker"], _ts(m["close_time"])) for m in rows]; cur = d.get("cursor")
+                if not cur or not rows: break
+            if hot and now % 3600 > 3390:   # hourly listings open on the hour: pre-subscribe so the opening book is recorded from the first quote
+                for m in c._req("GET", "/markets", params={"series_ticker": s, "status": "unopened", "limit": 1000, "max_close_ts": int(now) + 4500}).get("markets", []):
+                    if _ts(m["open_time"]) - now <= 150: ms.append((m["ticker"], _ts(m["close_time"])))
+            _fam["cache"][s] = (now, ms)
+        except Exception as e: print("family list fail", s, e, flush=True)
+        out += ms
+    return out
+
 def ladder_markets(c, band=0.015, horizon=70 * 60):
     """Near-the-money hourly ladder strikes (extra_ladders.txt) closing within `horizon` seconds (per-line overrides)."""
     fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra_ladders.txt"); out = []
@@ -96,15 +130,17 @@ async def run(series, tail, duration, out):
                         xf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "extra_series.txt")
                         extra = [l.split("#")[0].strip() for l in open(xf) if l.split("#")[0].strip()] if os.path.exists(xf) else []   # inline "# auto ..." comments allowed
                         fast = {x.lstrip("!") for x in extra if x.startswith("!")}; extra = [x.lstrip("!") for x in extra]
-                        xs = [x for x in extra if x not in series]; markets = open_markets(c, list(series) + xs, throttle=set(xs) - fast, fast=fast) + ladder_markets(c); last_list = now
+                        xs = [x for x in extra if x not in series]; markets = open_markets(c, list(series) + xs, throttle=set(xs) - fast, fast=fast) + ladder_markets(c)
+                        markets += family_markets(c, skip=set(series) | set(extra)); markets = list(dict(markets).items()); last_list = now
                     if now - last > (5 if tail else 60):
                         last = now
                         closes.update(dict(markets))
                         tk = [t for t, cl in markets if t not in subscribed and (full or not tail or cl - now <= tail)]
-                        if tk:
+                        for i in range(0, len(tk), 500):   # an hourly BTC+ETH listing is ~1,000 markets at once
                             mid += 1
-                            await ws.send(json.dumps({"id": mid, "cmd": "subscribe", "params": {"channels": ["orderbook_delta", "trade"], "market_tickers": tk}}))
-                            subscribed |= set(tk)
+                            await ws.send(json.dumps({"id": mid, "cmd": "subscribe", "params": {"channels": ["orderbook_delta", "trade"], "market_tickers": tk[i:i + 500]}}))
+                            subscribed |= set(tk[i:i + 500])
+                        if tk:
                             print(time.strftime("%H:%M:%S"), "subscribed", len(tk), "total", len(subscribed), flush=True)
                     try: raw = await asyncio.wait_for(ws.recv(), timeout=5); quiet = 0
                     except asyncio.TimeoutError:
