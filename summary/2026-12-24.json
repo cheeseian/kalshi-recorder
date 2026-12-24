@@ -1,0 +1,55 @@
+{
+ "date_et": "2026-12-24",
+ "updated": "2026-12-24T05:00:55Z",
+ "mode": "dry",
+ "creds": false,
+ "stopped": false,
+ "h149": {
+  "kill": null,
+  "realized": 0,
+  "losing_fills": 0,
+  "filled_orders": 0,
+  "at_risk": 0,
+  "cap": 3.96,
+  "duration_over": null,
+  "live_start": null,
+  "rules": {
+   "realized<=-3.00": false,
+   "losing_fills>=3": false,
+   "fill_after_cancel_level": false
+  },
+  "decisions_today": [],
+  "level_hits_today": [],
+  "fills_today": [],
+  "settles_today": [],
+  "orders_today": []
+ },
+ "h146": {
+  "kill": null,
+  "realized": 0,
+  "worst_event": [
+   null,
+   0.0
+  ],
+  "fills": 0,
+  "closed_contracts": 0,
+  "mean_realized_per_ct": null,
+  "printthroughs": 0,
+  "printthroughs_filled": 0,
+  "at_risk": 4.9,
+  "cap": 5.0,
+  "open_positions": {},
+  "duration_over": null,
+  "live_start": null,
+  "rules": {
+   "realized<=-2.50": false,
+   "event<-1.50": false,
+   "mean<-5c_after_15": false,
+   "printthrough_fill_rate<30%": false
+  },
+  "fills_today": [],
+  "orders_placed_today": 0,
+  "cancels_today": 0,
+  "last_quote": null
+ }
+}
