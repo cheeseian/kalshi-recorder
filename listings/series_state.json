@@ -221,7 +221,7 @@ null
 "baseline"
 ],
 "KXBTCMINH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -371,7 +371,7 @@ null
 "baseline"
 ],
 "KXETHMINH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -431,7 +431,7 @@ null
 "baseline"
 ],
 "KXGOLDH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -476,7 +476,7 @@ null,
 null
 ],
 "KXINX15M":[
-1,
+0,
 "2026-12-24",
 "2026-12-23T15:06:08Z"
 ],
@@ -486,7 +486,7 @@ null,
 null
 ],
 "KXINXU":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -571,7 +571,7 @@ null,
 null
 ],
 "KXNASDAQ100U":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -666,7 +666,7 @@ null
 "baseline"
 ],
 "KXPALLADIUMH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -676,7 +676,7 @@ null
 "baseline"
 ],
 "KXPLATINUMH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -716,7 +716,7 @@ null
 "baseline"
 ],
 "KXSILVERH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -901,6 +901,11 @@ null,
 null
 ],
 "KXTRGDPQOQ":[
+0,
+null,
+null
+],
+"KXTRHOMES":[
 0,
 null,
 null
@@ -1146,7 +1151,7 @@ null
 "baseline"
 ],
 "KXWTIH":[
-1,
+0,
 "2026-12-24",
 "baseline"
 ],
@@ -94167,6 +94172,12 @@ null
 "quarterly",
 "2026-12-24T16:40:17Z",
 "Turkey GDP growth (QoQ)"
+],
+"KXTRHOMES":[
+"Economics",
+"monthly",
+"2026-12-24T18:40:47Z",
+"Turkey home sales"
 ],
 "KXTRIFOLD":[
 "Science and Technology",
