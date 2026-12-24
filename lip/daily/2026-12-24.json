@@ -1,22 +1,22 @@
 {
  "day": "2026-12-24",
- "runs": 28,
- "last_run": "2026-12-24T21:44:49Z",
- "active_max": 7661,
- "active_last": 7661,
- "usd_per_day_active_last": 158292.78,
+ "runs": 29,
+ "last_run": "2026-12-24T22:15:08Z",
+ "active_max": 7682,
+ "active_last": 7682,
+ "usd_per_day_active_last": 159206.58,
  "by_class": {
   "thin_ladder": [
-   3611,
-   75357.71
+   3616,
+   75779.06
   ],
   "other": [
-   3542,
-   60762.87
+   3557,
+   61506.44
   ],
   "ladder": [
-   508,
-   22172.2
+   509,
+   21921.08
   ]
  },
  "by_category": {
@@ -25,12 +25,12 @@
    37850.98
   ],
   "Financials": [
-   1713,
-   28121.33
+   1716,
+   28288.77
   ],
   "Politics": [
-   528,
-   21986.45
+   546,
+   22732.81
   ],
   "Economics": [
    1078,
@@ -63,12 +63,12 @@
  },
  "by_description": {
   "series_lip": [
-   5826,
-   111692.92
+   5825,
+   111685.78
   ],
   "new_event": [
-   1827,
-   46250.08
+   1849,
+   47171.02
   ],
   "": [
    8,
@@ -77,12 +77,12 @@
  },
  "by_frequency": {
   "one_off": [
-   3898,
-   60047.49
+   3916,
+   60793.85
   ],
   "custom": [
-   1379,
-   43476.09
+   1382,
+   43643.53
   ],
   "monthly": [
    972,
@@ -108,8 +108,8 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1810,
- "vanished_today": 7,
+ "new_programs_today": 1879,
+ "vanished_today": 8,
  "top_series": [
   [
    "KXRT",
