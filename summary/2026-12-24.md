@@ -1,6 +1,6 @@
 # Pilot daily summary 2026-12-24 (ET)
 
-Updated 2026-12-24T18:00:45Z. Mode: **DRY**.
+Updated 2026-12-24T18:10:48Z. Mode: **DRY**.
 
 ## H149 far-OTM 5pm maker NO
 
@@ -14,30 +14,30 @@ Updated 2026-12-24T18:00:45Z. Mode: **DRY**.
 
 - Kill: not triggered; rules {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}
 - Realized P&L (cumulative): $+0.00; worst event (None, 0.0); fills 0/40; mean/ct None; print-throughs filled 0/0
-- At risk now: $4.64 of $5.00; open positions 0; live since None; duration over: None
-- Today: 12 bids placed, 13 cancels
-- Last quote 2026-12-24T17:00:00Z: universe 139, skipped {'shard': 68, 'days': 0, 'book': 43, 'mids': 4, 'conflict': 0}, eligible 24, candidates 26, kept 14, placed 0, not placed (cap) 12, at risk 4.645
-  - KXBTCMINY-27JAN01-30000.00 fair 0.015 (7.48 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000)'}
-  - KXBTCMINY-27JAN01-35000.00 fair 0.0225 (7.48 d) model 0.0004: {'yes': 'below 10c', 'no': '0.72 (model 1.000)'}
-  - KXBTCMINY-27JAN01-40000.00 fair 0.0525 (7.48 d) model 0.0281: {'yes': 'below 10c', 'no': '0.69 (model 0.972)'}
-  - KXETHMINY-27JAN01-1250 fair 0.0475 (7.48 d) model 0.0221: {'yes': 'below 10c', 'no': '0.70 (model 0.978)'}
-  - KXETHMINY-27JAN01-1000 fair 0.025 (7.48 d) model 0.0: {'yes': 'below 10c', 'no': '0.72 (model 1.000)'}
-  - KXBTCY-27JAN0100-T20000.00 fair 0.0015 (7.48 d) model 0.0: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
-  - KXBTCY-27JAN0100-B72500 fair 0.0015 (7.48 d) model 0.0002: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
-  - KXBTCY-27JAN0100-B67500 fair 0.0065 (7.48 d) model 0.0023: {'yes': 'below 10c', 'no': '0.74 (model 0.998)'}
-  - KXBTCY-27JAN0100-B62500 fair 0.023 (7.48 d) model 0.0209: {'yes': 'below 10c', 'no': '0.72 (model 0.979)'}
-  - KXBTCY-27JAN0100-B57500 fair 0.0757 (7.48 d) model 0.114: {'yes': 'below 10c', 'no': '0.67 (model 0.886)'}
-  - KXBTCY-27JAN0100-B52500 fair 0.2913 (7.48 d) model 0.3188: {'yes': 'below 10c', 'no': '0.45 (model 0.681)'}
-  - KXBTCY-27JAN0100-B47500 fair 0.4065 (7.48 d) model 0.3792: {'yes': '0.15 (model 0.379)', 'no': '0.34 (model 0.621)'}
-  - KXBTCY-27JAN0100-B42500 fair 0.1265 (7.48 d) model 0.1504: {'yes': 'below 10c', 'no': '0.62 (model 0.850)'}
-  - KXBTCY-27JAN0100-B37500 fair 0.025 (7.48 d) model 0.0141: {'yes': 'below 10c', 'no': '0.72 (model 0.986)'}
-  - KXBTCY-27JAN0100-B32500 fair 0.007 (7.48 d) model 0.0002: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
-  - KXBTCY-27JAN0100-B27500 fair 0.0025 (7.48 d) model 0.0: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
-  - KXBTCY-27JAN0100-B22500 fair 0.002 (7.48 d) model 0.0: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
-  - KXETHY-27JAN0100-T1000.00 fair 0.0178 (7.48 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000)'}
-  - KXETHY-27JAN0100-B2375 fair 0.0045 (7.48 d) model 0.0004: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
-  - KXETHY-27JAN0100-B2125 fair 0.0092 (7.48 d) model 0.0119: {'yes': 'below 10c', 'no': '0.74 (model 0.988)'}
-  - KXETHY-27JAN0100-B1875 fair 0.072 (7.48 d) model 0.1458: {'yes': 'below 10c', 'no': '0.67 (model 0.854)'}
-  - KXETHY-27JAN0100-B1625 fair 0.5745 (7.48 d) model 0.5104: {'yes': '0.32 (model 0.510)', 'no': '0.17 (model 0.490)'}
-  - KXETHY-27JAN0100-B1375 fair 0.2625 (7.48 d) model 0.3152: {'yes': 'below 10c', 'no': '0.48 (model 0.685)'}
-  - KXETHY-27JAN0100-B1125 fair 0.0222 (7.48 d) model 0.0163: {'yes': 'below 10c', 'no': '0.72 (model 0.984)'}
+- At risk now: $4.96 of $5.00; open positions 0; live since None; duration over: None
+- Today: 14 bids placed, 14 cancels
+- Last quote 2026-12-24T18:00:00Z: universe 139, skipped {'shard': 68, 'days': 0, 'book': 43, 'mids': 4, 'conflict': 0}, eligible 24, candidates 26, kept 13, placed 2, not placed (cap) 11, at risk 4.955
+  - KXBTCMINY-27JAN01-30000.00 fair 0.015 (7.46 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000)'}
+  - KXBTCMINY-27JAN01-35000.00 fair 0.0225 (7.46 d) model 0.0005: {'yes': 'below 10c', 'no': '0.72 (model 1.000)'}
+  - KXBTCMINY-27JAN01-40000.00 fair 0.04 (7.46 d) model 0.0321: {'yes': 'below 10c', 'no': '0.71 (model 0.968)'}
+  - KXETHMINY-27JAN01-1250 fair 0.0475 (7.46 d) model 0.0297: {'yes': 'below 10c', 'no': '0.70 (model 0.970)'}
+  - KXETHMINY-27JAN01-1000 fair 0.025 (7.46 d) model 0.0: {'yes': 'below 10c', 'no': '0.72 (model 1.000)'}
+  - KXBTCY-27JAN0100-T20000.00 fair 0.0015 (7.46 d) model 0.0: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
+  - KXBTCY-27JAN0100-B72500 fair 0.0015 (7.46 d) model 0.0002: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
+  - KXBTCY-27JAN0100-B67500 fair 0.0072 (7.46 d) model 0.0022: {'yes': 'below 10c', 'no': '0.74 (model 0.998)'}
+  - KXBTCY-27JAN0100-B62500 fair 0.0253 (7.46 d) model 0.0198: {'yes': 'below 10c', 'no': '0.72 (model 0.980)'}
+  - KXBTCY-27JAN0100-B57500 fair 0.0757 (7.46 d) model 0.1088: {'yes': 'below 10c', 'no': '0.67 (model 0.891)'}
+  - KXBTCY-27JAN0100-B52500 fair 0.2993 (7.46 d) model 0.3106: {'yes': 'below 10c', 'no': '0.45 (model 0.689)'}
+  - KXBTCY-27JAN0100-B47500 fair 0.3902 (7.46 d) model 0.3825: {'yes': '0.14 (model 0.383)', 'no': '0.35 (model 0.617)'}
+  - KXBTCY-27JAN0100-B42500 fair 0.1207 (7.46 d) model 0.1596: {'yes': 'below 10c', 'no': '0.62 (model 0.840)'}
+  - KXBTCY-27JAN0100-B37500 fair 0.025 (7.46 d) model 0.0161: {'yes': 'below 10c', 'no': '0.72 (model 0.984)'}
+  - KXBTCY-27JAN0100-B32500 fair 0.0095 (7.46 d) model 0.0002: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
+  - KXBTCY-27JAN0100-B27500 fair 0.0025 (7.46 d) model 0.0: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
+  - KXBTCY-27JAN0100-B22500 fair 0.002 (7.46 d) model 0.0: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
+  - KXETHY-27JAN0100-T1000.00 fair 0.0158 (7.46 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000)'}
+  - KXETHY-27JAN0100-B2375 fair 0.0045 (7.46 d) model 0.0004: {'yes': 'below 10c', 'no': '0.74 (model 1.000)'}
+  - KXETHY-27JAN0100-B2125 fair 0.0115 (7.46 d) model 0.0112: {'yes': 'below 10c', 'no': '0.73 (model 0.989)'}
+  - KXETHY-27JAN0100-B1875 fair 0.0805 (7.46 d) model 0.1356: {'yes': 'below 10c', 'no': '0.66 (model 0.864)'}
+  - KXETHY-27JAN0100-B1625 fair 0.5942 (7.46 d) model 0.4939: {'yes': '0.34 (model 0.494)', 'no': '0.15 (model 0.506)'}
+  - KXETHY-27JAN0100-B1375 fair 0.2502 (7.46 d) model 0.3377: {'yes': 'below 10c', 'no': '0.49 (model 0.662)'}
+  - KXETHY-27JAN0100-B1125 fair 0.0202 (7.46 d) model 0.0212: {'yes': 'below 10c', 'no': '0.72 (model 0.979)'}
