@@ -387,9 +387,10 @@ def test_h146_conflict_with_trader_position(tmp_path):
     assert k.created == []
 
 
-def test_h146_fill_cancels_event_and_rests_exit(tmp_path):
+def test_h146_fill_cancels_event_and_rests_exit(tmp_path, monkeypatch):
     k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
     now = T13 + 120
+    monkeypatch.setattr(H6, "now_ts", lambda: now + 60)   # on_fill reads the clock; pin it so the 24 h exit rule can't fire
     H = int(now // 3600) * 3600
     k.series_markets["KXBTCMAXMON"] = [h146_market("E1-A", "E1", 0.42, 0.46), h146_market("E1-B", "E1", 0.62, 0.66)]
     k.candles_by = {"E1-A": candles_const(H, 0.42, 0.46), "E1-B": candles_const(H, 0.62, 0.66)}
