@@ -1,22 +1,22 @@
 {
  "day": "2026-12-25",
- "runs": 26,
- "last_run": "2026-12-25T20:18:30Z",
- "active_max": 8028,
- "active_last": 8028,
- "usd_per_day_active_last": 163147.24,
+ "runs": 27,
+ "last_run": "2026-12-25T21:18:50Z",
+ "active_max": 8029,
+ "active_last": 8029,
+ "usd_per_day_active_last": 163161.47,
  "by_class": {
   "thin_ladder": [
-   3972,
-   81052.66
+   3991,
+   81762.62
   ],
   "other": [
-   3579,
-   61130.49
+   3580,
+   61144.72
   ],
   "ladder": [
-   477,
-   20964.09
+   458,
+   20254.14
   ]
  },
  "by_category": {
@@ -29,8 +29,8 @@
    31314.54
   ],
   "Economics": [
-   1131,
-   20480.76
+   1132,
+   20494.99
   ],
   "Politics": [
    524,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5899,
-   111271.84
+   5900,
+   111286.07
   ],
   "new_event": [
    2123,
@@ -89,8 +89,8 @@
    15991.19
   ],
   "annual": [
-   710,
-   14535.11
+   711,
+   14549.34
   ],
   "weekly": [
    308,
@@ -112,7 +112,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1349,
+ "new_programs_today": 1360,
  "vanished_today": 0,
  "top_series": [
   [
