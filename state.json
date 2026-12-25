@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T21:31:45Z",
+ "updated": "2026-12-25T21:41:46Z",
  "mode": "dry",
  "h149": {
   "kill": null,
   "realized": 0,
   "losing_fills": 0,
   "filled_orders": 0,
-  "at_risk": 3.92,
+  "at_risk": 1.98,
   "cap": 3.96,
   "duration_over": null,
   "live_start": null,
