@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T22:10:01Z",
+ "updated": "2026-12-25T22:10:24Z",
  "mode": "dry",
  "h149": {
   "kill": null,
   "realized": 0,
   "losing_fills": 0,
   "filled_orders": 0,
-  "at_risk": 1.98,
+  "at_risk": 0,
   "cap": 3.96,
   "duration_over": null,
   "live_start": null,
@@ -28,7 +28,7 @@
   "mean_realized_per_ct": null,
   "printthroughs": 0,
   "printthroughs_filled": 0,
-  "at_risk": 4.805,
+  "at_risk": 4.715,
   "cap": 5.0,
   "open_positions": {},
   "duration_over": null,
