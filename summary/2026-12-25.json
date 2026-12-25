@@ -1,6 +1,6 @@
 {
  "date_et": "2026-12-25",
- "updated": "2026-12-25T22:01:47Z",
+ "updated": "2026-12-25T22:10:01Z",
  "mode": "dry",
  "creds": false,
  "stopped": false,
@@ -94,7 +94,34 @@
    }
   ],
   "fills_today": [],
-  "settles_today": [],
+  "settles_today": [
+   {
+    "ts": "2026-12-25T22:02:04Z",
+    "t": 1798236124.069,
+    "kind": "settle",
+    "mode": "dry",
+    "pilot": "h149",
+    "ticker": "KXBTCD-26DEC2517-T50499.99",
+    "event": "KXBTCD-26DEC2517",
+    "result": "no",
+    "value": 0.0,
+    "pnl_ticker": 0.0,
+    "realized_total": 0
+   },
+   {
+    "ts": "2026-12-25T22:02:04Z",
+    "t": 1798236124.317,
+    "kind": "settle",
+    "mode": "dry",
+    "pilot": "h149",
+    "ticker": "KXETHD-26DEC2517-T1639.99",
+    "event": "KXETHD-26DEC2517",
+    "result": "no",
+    "value": 0.0,
+    "pnl_ticker": 0.0,
+    "realized_total": 0
+   }
+  ],
   "orders_today": [
    {
     "ts": "2026-12-25T18:00:06Z",
