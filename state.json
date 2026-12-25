@@ -1,22 +1,22 @@
 {
  "global_daily": {
-  "chart_date": "2026/12/22",
-  "first_seen_ts": 1798061834.673,
-  "hash": "63fb6b42bbd2fede"
+  "chart_date": "2026/12/24",
+  "first_seen_ts": 1798240492.103,
+  "hash": "8a53b28feae05fbb"
  },
  "global_weekly": {
-  "chart_date": "2026/12/17",
-  "first_seen_ts": 1797918127.238,
-  "hash": "b5f263dce8c079ad"
+  "chart_date": "2026/12/24",
+  "first_seen_ts": 1798240497.507,
+  "hash": "44732be04211b9e9"
  },
  "us_daily": {
-  "chart_date": "2026/12/22",
-  "first_seen_ts": 1798070871.039,
-  "hash": "3819dad5b2e985b7"
+  "chart_date": "2026/12/24",
+  "first_seen_ts": 1798240489.38,
+  "hash": "08d55e438893ec05"
  },
  "us_weekly": {
-  "chart_date": "2026/12/17",
-  "first_seen_ts": 1797918124.602,
-  "hash": "84b877e2a4e71d24"
+  "chart_date": "2026/12/24",
+  "first_seen_ts": 1798240494.804,
+  "hash": "0a8f3e1588367f9c"
  }
 }
