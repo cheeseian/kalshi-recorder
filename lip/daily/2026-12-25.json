@@ -1,28 +1,28 @@
 {
  "day": "2026-12-25",
- "runs": 6,
- "last_run": "2026-12-25T03:46:00Z",
- "active_max": 7851,
- "active_last": 7851,
- "usd_per_day_active_last": 162715.54,
+ "runs": 7,
+ "last_run": "2026-12-25T04:46:05Z",
+ "active_max": 7858,
+ "active_last": 7858,
+ "usd_per_day_active_last": 162826.07,
  "by_class": {
   "thin_ladder": [
-   3782,
-   79366.14
+   3800,
+   80416.24
   ],
   "other": [
    3578,
    62108.88
   ],
   "ladder": [
-   491,
-   21240.52
+   480,
+   20300.94
   ]
  },
  "by_category": {
   "Entertainment": [
-   1212,
-   37904.66
+   1215,
+   37958.84
   ],
   "Financials": [
    1845,
@@ -33,8 +33,8 @@
    22988.65
   ],
   "Economics": [
-   1085,
-   19553.04
+   1089,
+   19609.4
   ],
   "Elections": [
    1729,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5859,
-   112487.06
+   5866,
+   112597.59
   ],
   "new_event": [
    1984,
@@ -89,12 +89,12 @@
    15489.95
   ],
   "weekly": [
-   303,
-   14728.84
+   306,
+   14783.02
   ],
   "annual": [
-   706,
-   14401.19
+   710,
+   14457.55
   ],
   "quarterly": [
    539,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 769,
+ "new_programs_today": 772,
  "vanished_today": 0,
  "top_series": [
   [
@@ -169,8 +169,8 @@
   ],
   [
    "KXYTVIEWSW",
-   145,
-   1934.24,
+   148,
+   1988.42,
    "Entertainment",
    "thin_ladder"
   ],
