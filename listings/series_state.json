@@ -265,6 +265,11 @@ null
 null,
 null
 ],
+"KXCDDCUB":[
+0,
+null,
+null
+],
 "KXCHAICUTSY":[
 0,
 null,
@@ -441,6 +446,11 @@ null,
 null
 ],
 "KXH5N1MEX":[
+0,
+null,
+null
+],
+"KXHDDCUB":[
 0,
 null,
 null
@@ -1151,7 +1161,7 @@ null
 "baseline"
 ],
 "KXWTIH":[
-1,
+0,
 "2026-12-25",
 "baseline"
 ],
@@ -19622,6 +19632,12 @@ null
 "custom",
 "baseline",
 "Burbank cooling degree days"
+],
+"KXCDDCUB":[
+"Climate and Weather",
+"monthly",
+"2026-12-25T05:42:09Z",
+"Columbia, SC cooling degree days"
 ],
 "KXCDDCVG":[
 "Climate and Weather",
@@ -41342,6 +41358,12 @@ null
 "custom",
 "baseline",
 "Burbank heating degree days"
+],
+"KXHDDCUB":[
+"Climate and Weather",
+"monthly",
+"2026-12-25T05:42:09Z",
+"Columbia, SC heating degree days"
 ],
 "KXHDDCVG":[
 "Climate and Weather",
