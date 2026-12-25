@@ -266,10 +266,12 @@ def test_runway_and_daily_upsert(tmp_path):
     ms = {"KXBTCY": [{"close_time": P.iso(now + 8 * 86400), "exchange_index": 0},
                      {"close_time": P.iso(now + 1 * 86400), "exchange_index": 0}],
           "KXBTCMAXMON": [{"close_time": P.iso(now + 30 * 86400), "exchange_index": 1}],
-          "KXBTCMAX100": [{"close_time": P.iso(now + 300 * 86400), "exchange_index": 0}]}
+          "KXBTCMAX100": [{"close_time": P.iso(now + 300 * 86400), "exchange_index": 0}],
+          "KXBTCMAXW": [{"close_time": P.iso(now + 10 * 86400), "exchange_index": 2}]}
     rw = P.h146_runway(now, fetch=lambda s: ms.get(s, []))
-    assert rw["eligible_shard0"] == 1 and rw["eligible_other_shards"] == 1 and rw["eligible_not_in_pilot_series"] == 1
-    assert rw["last_shard0_eligible"] == P.iso(now + 5 * 86400)
+    # KXBTCMAX100/150/MAXW are pilot series since 2026-12-25: none is spec-only any more
+    assert rw["eligible_shard0"] == 2 and rw["eligible_other_shards"] == 2 and rw["eligible_not_in_pilot_series"] == 0
+    assert rw["last_shard0_eligible"] == P.iso(now + 297 * 86400)
     p = str(tmp_path / "daily.jsonl")
     P.upsert_daily(p, {"day": "2026-12-24", "x": 1})
     P.upsert_daily(p, {"day": "2026-12-25", "x": 1})

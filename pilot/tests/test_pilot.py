@@ -15,6 +15,17 @@ from core import Ledger, Store, Trader, et_at  # noqa: E402
 
 D = __import__("datetime").date(2026, 12, 23)
 T13 = et_at(D, 13)
+CLOCK = T13 + 180
+
+
+@pytest.fixture(autouse=True)
+def pinned_clock(monkeypatch):
+    """Every test runs at a fixed wall clock near its fixed test dates (Dec 23 2026 13:03 ET). Code that reads now_ts()
+    (order placed/cancel times, on_fill's exit check, dry-order expiry, duration rules) would otherwise compare the real
+    clock against those dates and break once enough real time has passed (the 24 h exit rule did on Dec 24). A test
+    that needs another time patches its module's now_ts itself."""
+    for mod in (core, H6, H9, R):
+        monkeypatch.setattr(mod, "now_ts", lambda: CLOCK)
 
 
 # ------------------------------------------------------------------ fakes
@@ -504,3 +515,99 @@ def test_flat_create_response_without_counts_keeps_order_open(tmp_path):
     k.create_order = lambda *a, **kw: {"order_id": "flat1"}                 # V2 create response without counts
     o = tr.place("h146", "entry", "E1-A", "E1", "yes", "buy", 0.30, 1)
     assert o["order_id"] == "flat1" and lg.orders["flat1"]["remaining"] == 1 and lg.at_risk("h146") == pytest.approx(0.30)
+
+
+# ------------------------------------------------------------------ H146 vs prospective_spec.md (drift items 2, 4, 7)
+SPEC_SERIES = ["KXBTCMAXMON", "KXBTCMINMON", "KXETHMAXMON", "KXETHMINMON", "KXBTCMAXY", "KXBTCMINY", "KXETHMAXY",
+               "KXETHMINY", "KXBTCY", "KXETHY", "KXBTCPRICE", "KXBTCMAX100", "KXBTCMAX150", "KXBTCMAXW"]
+
+
+def test_h146_requote_reprices_every_hour_on_small_moves(tmp_path):
+    """Drift #2: a 2c fair move (< the old 5c threshold) re-prices the bid at the next hour; an unchanged spec price
+    and size keeps the order (queue place)."""
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    now = T13 + 120
+    H = int(now // 3600) * 3600
+    k.series_markets["KXBTCMAXMON"] = [h146_market("E1-A", "E1", 0.42, 0.46)]
+    k.candles_by = {"E1-A": candles_const(H, 0.42, 0.46)}
+    h.requote(now, H)
+    first = {(c["book_side"], c["yes_price_dollars"]) for c in k.created}
+    assert first == {("bid", "0.1900"), ("ask", "0.6900")}                  # fair 44c: YES 19c, NO 31c
+    k.series_markets["KXBTCMAXMON"] = [h146_market("E1-A", "E1", 0.44, 0.48)]
+    k.candles_by = {"E1-A": candles_const(H + 3600, 0.44, 0.48)}
+    h.requote(now + 3600, H + 3600)                                     # fair 46c (moved 2c): both re-priced
+    assert len(k.cancelled) == 2
+    resting = sorted((o["side"], o["price"]) for o in lg.open_orders("h146", "entry"))
+    assert resting == [("no", 0.29), ("yes", 0.21)]
+    n = len(k.created)
+    h.requote(now + 7200, H + 7200)                                     # same spec price and size: kept
+    assert len(k.created) == n and len(k.cancelled) == 2
+    cancels = [e for e in st.events() if e["kind"] == "cancel"]
+    assert all("hourly re-quote" in e["reason"] for e in cancels)
+
+
+def test_h146_reconcile_size_change_and_duplicates(tmp_path):
+    """Drift #2: identical price but another size is re-quoted; a second bid on the same market side is cancelled."""
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    add_order(lg, "a", "h146", "E1-A", "yes", 0.19, 0.5, event="E1", ts=T13)
+    add_order(lg, "b", "h146", "E1-A", "no", 0.31, 1, event="E1", ts=T13)
+    add_order(lg, "c", "h146", "E1-A", "no", 0.31, 1, event="E1", ts=T13 + 1)
+    cands = [dict(ticker="E1-A", event="E1", side="yes", price=0.19, fair=0.44, days=30, shard=0, size=1.0),
+             dict(ticker="E1-A", event="E1", side="no", price=0.31, fair=0.44, days=30, shard=0, size=1.0)]
+    kept = h.reconcile(cands, {"E1-A": 0.44}, None)
+    assert kept == {("E1-A", "no")}
+    assert lg.orders["a"]["status"] == "canceled" and lg.orders["b"]["status"] == "resting"
+    assert lg.orders["c"]["status"] == "canceled"
+
+
+def test_h146_event_rule_matches_spec(tmp_path):
+    """Drift #4: prospective_spec.md quotes both sides of every eligible market (several markets of one event may hold
+    bids), and once a market of an event holds a position no bid stays or goes up anywhere in that event."""
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    now = T13 + 120
+    H = int(now // 3600) * 3600
+    ms = [h146_market(f"E1-{x}", "E1", 0.42, 0.46) for x in "ABC"] + [h146_market("E2-A", "E2", 0.42, 0.46)]
+    k.series_markets["KXBTCMAXMON"] = ms
+    k.candles_by = {m["ticker"]: candles_const(H, 0.42, 0.46) for m in ms}
+    h.requote(now, H)
+    assert sum(1 for o in lg.open_orders("h146", "entry") if o["event"] == "E1") == 6    # 3 markets x 2 sides
+    # a position in E1-B (e.g. filled in an earlier run): next hour every E1 bid goes, E2 keeps its bids
+    add_order(lg, "p", "h146", "E1-B", "yes", 0.19, 1, event="E1", status="filled")
+    lg.orders["p"]["remaining"] = 0
+    fill(lg, "p", now - 2 * 86400, 1, 0.19, "bid", "fp")                # > 24 h ago: only the event rule blocks
+    h.requote(now + 3600, H + 3600)
+    left = lg.open_orders("h146", "entry")
+    assert not any(o["event"] == "E1" for o in left) and sum(1 for o in left if o["event"] == "E2") == 2
+    q = [e for e in st.events() if e["kind"] == "h146_quote"][-1]
+    assert all("open position in event" in v for r in q["markets"] if r["event"] == "E1" for v in r["bids"].values())
+
+
+def test_h146_series_match_spec_and_shards_configurable(tmp_path, monkeypatch):
+    """Drift #7: the runner's series list is the spec's; shards stay {0} by default; allowing shard 2 is one setting,
+    and free cash is then checked on each order's own shard."""
+    assert sorted(H6.SERIES) == sorted(SPEC_SERIES)
+    if not os.environ.get("PILOT_H146_SHARDS"):
+        assert H6.ALLOWED_SHARDS == frozenset({0})
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    now = T13 + 120
+    H = int(now // 3600) * 3600
+    k.series_markets["KXBTCMAX100"] = [h146_market("KXBTCMAX100-26-T1", "KXBTCMAX100-26", 0.42, 0.46, series="KXBTCMAX100")]
+    k.series_markets["KXBTCMAXW"] = [h146_market("KXBTCMAXW-27JAN08-T1", "KXBTCMAXW-27JAN08", 0.42, 0.46, shard=2,
+                                                 series="KXBTCMAXW")]
+    k.candles_by = {t: candles_const(H, 0.42, 0.46) for t in ("KXBTCMAX100-26-T1", "KXBTCMAXW-27JAN08-T1")}
+    monkeypatch.setattr(H6, "ALLOWED_SHARDS", frozenset({0}))
+    h.requote(now, H)
+    assert {c["ticker"] for c in k.created} == {"KXBTCMAX100-26-T1"}       # shard-2 market skipped
+    q = [e for e in st.events() if e["kind"] == "h146_quote"][-1]
+    assert q["skipped"]["shard"] == 1
+    k2, st2, lg2, tr2, sp2, h2 = h146_env(tmp_path / "s2", live=True)
+    k2.series_markets, k2.candles_by = k.series_markets, k.candles_by
+    k2.cash = {0: 10.0, 2: 0.10}                                          # shard 2 nearly empty
+    monkeypatch.setattr(H6, "ALLOWED_SHARDS", frozenset({0, 2}))
+    h2.requote(now, H)
+    assert {c["ticker"] for c in k2.created} == {"KXBTCMAX100-26-T1"}
+    ref = [e for e in st2.events() if e["kind"] == "refused" and e.get("ticker") == "KXBTCMAXW-27JAN08-T1"]
+    assert len(ref) == 2 and all("shard 2 free cash" in e["reason"] for e in ref)
+    k2.cash = {0: 10.0, 2: 10.0}
+    h2.requote(now + 3600, H + 3600)
+    assert any(c["ticker"] == "KXBTCMAXW-27JAN08-T1" for c in k2.created)

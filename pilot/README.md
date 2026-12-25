@@ -24,7 +24,7 @@ Approved by the owner on 2026-12-23. Rules: kalshi-edge `strategies/H149_far_otm
 | kill | realized <= -$3.00; 3 losing fills; any fill after the cancel level was seen | realized <= -$2.50; one event < -$1.50; mean < -5c/ct after 15 fills; < 30% of strict print-throughs filled us (from 5 print-throughs on) |
 | on kill | cancel all H149 orders; fills settle | cancel H146 entry bids; exits keep unwinding positions |
 | duration | 3 weeks from the first live order or 40 filled orders | 3 weeks or 40 entry fills |
-| shard | market's shard (2 for KXBTCD/KXETHD); size cut to shard cash | shard 0 only (`PILOT_H146_SHARDS`) |
+| shard | market's shard (2 for KXBTCD/KXETHD); size cut to shard cash | shard 0 only (`h146.ALLOWED_SHARDS`, default "0" or env `PILOT_H146_SHARDS`; free cash checked per shard) |
 
 ## Implementation notes
 - **H149 timing.** The decision is made at 13:00 ET, with a 5 min grace; a run that starts later skips the day.
@@ -35,8 +35,11 @@ Approved by the owner on 2026-12-23. Rules: kalshi-edge `strategies/H149_far_otm
 - **H146 fair.** Fair is the median of the as-of hourly candle mids at H-5h..H-1h plus the live book at H. A mid is
   valid when the spread is <= 30c, and the median needs at least 3 valid mids.
 - **H146 bids.**
-  - A bid is kept when fair has moved < 5c since it was placed; otherwise it is cancelled and re-placed at the new
-    price.
+  - Series: the 14 of prospective_spec.md (KXBTCMAX100, KXBTCMAX150 and KXBTCMAXW added 2026-12-25).
+  - Every whole hour each resting bid is re-priced to that hour's fair (prospective_spec.md): it is kept, with its
+    queue place, only when the new price and size are identical; otherwise it is cancelled and re-placed.
+  - Both sides of every eligible market are quoted, several markets of one event included; once a market of an event
+    holds a position, every bid in the event is cancelled and none goes up until the position is closed.
   - Candidates are taken longest-dated first while the $5 cap allows.
   - The DVOL veto uses Deribit and Binance. If they fail, the veto is skipped and that is logged.
 - **Restart safety.** On start the runner rebuilds orders from the `pilot-data` log, refreshed from Kalshi. It then:

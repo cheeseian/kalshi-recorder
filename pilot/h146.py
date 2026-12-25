@@ -1,11 +1,14 @@
 """H146 live pilot: deep resting bids that catch dumps on long-dated BTC/ETH contracts (approved 2026-12-23).
 
-Universe: open markets in the series below on exchange shard 0, >= 3 days to close, two-sided book with spread <= 30c,
+Universe: open markets in the series below (prospective_spec.md's list) on the allowed exchange shards (ALLOWED_SHARDS,
+shard 0 only until shard 2 is funded), >= 3 days to close, two-sided book with spread <= 30c,
 >= 3 valid hourly mids in the last 6 h. Fair = median of the as-of hourly mids (spread <= 30c) at the 6 whole hours in
 (H - 6 h, H]. Post-only YES bid at fair - 25c and NO bid at (1 - fair) - 25c (cents, rounded down), only when >= 10c;
 DVOL lognormal / barrier veto (skip a side when the model's fair < bid + 5c; no veto when the model cannot run).
-Re-quote hourly; cancel when fair moves >= 5c from the fair the bid was placed at, or the market goes inside 3 days.
-At most one entry fill per market per 24 h, one open position per event. Exit: post-only sell at
+Re-quote every whole hour at the hour's fresh fair (prospective_spec.md): a resting bid is kept, with its queue place,
+only when the new price and size are identical; otherwise it is cancelled and replaced. Pulled inside 3 days.
+At most one entry fill per market per 24 h, one open position per event (once a market of an event holds a position,
+no bids stay or go up anywhere in the event until it is closed; bids on several markets of an event are allowed). Exit: post-only sell at
 max(fair_now - 5c, entry + 3c), sold at the bid after 24 h. Size 1 (0.5 when price > 60c). Cap $5 at risk.
 Kill: realized <= -$2.50, one event < -$1.50, mean realized < -5c/ct after 15 fills, or < 30% of strict
 print-throughs at our price filled us (evaluated from PT_MIN events on). Duration: 3 weeks or 40 fills.
@@ -22,10 +25,13 @@ from spot import YEAR, p_above, p_touch
 
 P = "h146"
 SERIES = ["KXBTCMAXY", "KXBTCMINY", "KXETHMAXY", "KXETHMINY", "KXBTCMAXMON", "KXBTCMINMON", "KXETHMAXMON",
-          "KXETHMINMON", "KXBTCY", "KXETHY", "KXBTCPRICE"]
+          "KXETHMINMON", "KXBTCY", "KXETHY", "KXBTCPRICE", "KXBTCMAX100", "KXBTCMAX150", "KXBTCMAXW"]
 TERMINAL = {"KXBTCY", "KXETHY"}
-SHARDS = {int(x) for x in os.environ.get("PILOT_H146_SHARDS", "0").split(",") if x.strip()}
-MIN_DAYS, MAX_SPREAD, OFFSET, MIN_PRICE, MOVE, VETO = 3.0, 0.30, 0.25, 0.10, 0.05, 0.05
+# Exchange shards H146 may trade (collateral is per shard: an unfunded shard rejects orders). Shard 0 only; to add
+# shard 2 once it is funded, change the default to "0,2" (or set the env var PILOT_H146_SHARDS=0,2).
+ALLOWED_SHARDS = frozenset(int(x) for x in os.environ.get("PILOT_H146_SHARDS", "0").split(",") if x.strip())
+SHARDS = ALLOWED_SHARDS                      # old name
+MIN_DAYS, MAX_SPREAD, OFFSET, MIN_PRICE, VETO = 3.0, 0.30, 0.25, 0.10, 0.05
 EXIT_DISC, EXIT_MIN, EXIT_AFTER_S = 0.05, 0.03, 86400
 KILL_LOSS, KILL_EVENT, KILL_MEAN, KILL_MEAN_AFTER, PT_RATE, PT_MIN = -2.50, -1.50, -0.05, 15, 0.30, 5
 MAX_FILLS, MAX_DAYS = 40, 21
@@ -227,12 +233,15 @@ class H146:
     def requote(self, now, hour):
         ms = self.universe()
         conflict, resting = self.conflicts()
-        cash0, reserved = None, 0.0
+        free = None                       # shard -> free cash (cash minus all resting buys on it), live reads only
         if self.live_reads:
-            cash0 = self.k.shard_balances().get(0, 0.0)
-            reserved = sum(num(o, "remaining_count") * float(o.get("yes_price_dollars" if o.get("book_side") == "bid"
+            bal = self.k.shard_balances()
+            free = {s: bal.get(s, 0.0) for s in ALLOWED_SHARDS}
+            for o in resting:
+                s = o.get("exchange_index") or 0
+                if s in free:
+                    free[s] -= num(o, "remaining_count") * float(o.get("yes_price_dollars" if o.get("book_side") == "bid"
                                                                      else "no_price_dollars") or 0)
-                           for o in resting if o.get("exchange_index") in (0, None))
         coin_in = {}
         try:
             coin_in = {c: (self.spot.last_close(c + "USDT"), self.spot.dvol(c)) for c in ("BTC", "ETH")}
@@ -249,7 +258,7 @@ class H146:
             self.markets[tk] = m
             self.ledger.meta.setdefault(tk, {})["event"] = m["event_ticker"]
             days = (parse_ts(m["close_time"]) - now) / 86400
-            if m.get("exchange_index") not in SHARDS:
+            if m.get("exchange_index") not in ALLOWED_SHARDS:
                 skipped["shard"] += 1; continue
             if days < MIN_DAYS:
                 skipped["days"] += 1; continue
@@ -297,37 +306,18 @@ class H146:
                 cands.append(dict(ticker=tk, event=m["event_ticker"], side=side, price=price, fair=f, days=days,
                                   shard=m.get("exchange_index"), size=size_for(price)))
             rows.append(row)
-        # existing entry bids: keep when still a candidate and fair moved < 5c, else cancel
-        want = {(c["ticker"], c["side"]): c for c in cands}
-        kept = set()
-        for o in self.ledger.open_orders(P, "entry"):
-            key = (o["ticker"], o["side"])
-            f0 = (o.get("meta") or {}).get("fair")
-            c = want.get(key)
-            reason = None
-            if stop_new:
-                reason = f"no new entries: {stop_new}"
-            elif o["ticker"] not in eligible:
-                reason = "market no longer eligible (inside 3 days / book / mids / conflict)"
-            elif c is None:
-                reason = "side no longer quotable (veto / < 10c / blocked)"
-            elif f0 is None or abs(eligible[o["ticker"]] - f0) >= MOVE - 1e-9:
-                reason = f"fair moved {f0} -> {eligible[o['ticker']]:.4f}"
-            if reason:
-                self.tr.cancel(o["order_id"], reason)
-            else:
-                kept.add(key)
+        # existing entry bids, every hour: keep (queue place) only when this hour's spec price and size are identical
+        kept = self.reconcile(cands, eligible, stop_new)
         placed = []
         if not stop_new:
             cands.sort(key=lambda c: (-c["days"], c["price"]))      # longest-dated first (14+ d earned most), then cheaper
-            free = None if cash0 is None else cash0 - reserved
             for c in cands:
                 if (c["ticker"], c["side"]) in kept:
                     continue
                 cost = c["price"] * c["size"]
-                if free is not None and cost > free + 1e-9:
+                if free is not None and cost > free.get(c["shard"], 0.0) + 1e-9:
                     self.store.log("refused", pilot=P, ticker=c["ticker"], side=c["side"], price=c["price"],
-                                   reason=f"shard 0 free cash {free:.2f} < {cost:.2f}")
+                                   reason=f"shard {c['shard']} free cash {free.get(c['shard'], 0.0):.2f} < {cost:.2f}")
                     continue
                 if self.ledger.at_risk(P) + cost > CAP[P] + 1e-9:
                     continue                                       # cap reached: logged once below
@@ -336,12 +326,40 @@ class H146:
                 if o:
                     placed.append(o["order_id"])
                     if free is not None:
-                        free -= cost
+                        free[c["shard"]] -= cost
         n_cap = sum(1 for c in cands if (c["ticker"], c["side"]) not in kept and
                     not any(self.ledger.orders[x]["ticker"] == c["ticker"] and self.ledger.orders[x]["side"] == c["side"] for x in placed))
         self.store.log("h146_quote", pilot=P, hour=iso(hour), n_universe=len(ms), skipped=skipped, n_eligible=len(eligible),
                        n_candidates=len(cands), kept=len(kept), placed=len(placed), not_placed_cap=n_cap if not stop_new else 0,
                        at_risk=round(self.ledger.at_risk(P), 4), cap=CAP[P], stop_new=stop_new, spot_dvol=coin_in, markets=rows)
+
+    def reconcile(self, cands, eligible, stop_new):
+        """Hourly re-quote of the resting entry bids (prospective_spec.md: "cancelled and replaced at the new price, or
+        kept with their queue place if the price is unchanged"). A bid is kept only when this hour's candidate for its
+        (ticker, side) has the identical price and size, and at most one bid per (ticker, side) is kept; every other
+        resting entry bid is cancelled. Returns the kept (ticker, side) keys."""
+        want = {(c["ticker"], c["side"]): c for c in cands}
+        kept = set()
+        for o in sorted(self.ledger.open_orders(P, "entry"), key=lambda o: o.get("placed_ts") or 0):
+            key = (o["ticker"], o["side"])
+            c = want.get(key)
+            reason = None
+            if stop_new:
+                reason = f"no new entries: {stop_new}"
+            elif o["ticker"] not in eligible:
+                reason = "market no longer eligible (inside 3 days / book / mids / conflict)"
+            elif c is None:
+                reason = "side no longer quotable (veto / < 10c / cross / blocked)"
+            elif key in kept:
+                reason = "duplicate bid on the same market side"
+            elif abs(o["price"] - c["price"]) > 1e-9 or abs(o.get("remaining", o["count"]) - c["size"]) > 1e-9:
+                reason = (f"hourly re-quote: {o['price']:.2f} x {o.get('remaining', o['count']):g} -> "
+                          f"{c['price']:.2f} x {c['size']:g} (fair {c['fair']:.4f})")
+            if reason:
+                self.tr.cancel(o["order_id"], reason)
+            else:
+                kept.add(key)
+        return kept
 
     # ---------------- fills and exits
     def on_fill(self, f):
