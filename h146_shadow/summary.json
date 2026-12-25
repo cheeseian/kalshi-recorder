@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T16:36:43Z",
- "processed_through": "2026-12-24T14:07:20Z",
- "assets": 4,
+ "updated": "2026-12-25T09:43:02Z",
+ "processed_through": "2026-12-25T07:16:40Z",
+ "assets": 7,
  "fills": 0,
  "contracts": 0,
  "trips": 0,
@@ -12,7 +12,7 @@
  "hold_to_settlement_c": null,
  "n_settled_fills": 0,
  "open_positions": {},
- "resting": 14,
+ "resting": 15,
  "kill": null,
  "queue": {
   "at_price_prints": 0,
@@ -32,15 +32,26 @@
    "coverage": 0.258
   },
   "2026-12-24": {
-   "quotes": 15,
-   "eligible_min": 25,
-   "eligible_max": 27,
+   "quotes": 24,
+   "eligible_min": 24,
+   "eligible_max": 28,
    "universe": 140,
    "fills": 0,
    "trips_closed": 0,
-   "max_at_risk": 4.9,
+   "max_at_risk": 4.955,
    "skipped": {},
-   "coverage": 0.528
+   "coverage": 0.864
+  },
+  "2026-12-25": {
+   "quotes": 8,
+   "eligible_min": 24,
+   "eligible_max": 27,
+   "universe": 139,
+   "fills": 0,
+   "trips_closed": 0,
+   "max_at_risk": 4.905,
+   "skipped": {},
+   "coverage": 0.257
   }
  },
  "bar": "H146-prosp: >= 40 fills with completed exit; mean > 0 with event-clustered 90% CI > 0 (read descriptively, spec shadow/spec.md)"

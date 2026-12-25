@@ -38,3 +38,14 @@
 {"kind":"place","t":1798117270.609,"ts":"2026-12-24T13:01:10Z","id":"dry-2a895e9db00d456b","ticker":"KXETHY-27JAN0100-B1625","side":"yes","price":0.31,"size":1.0,"why":"dry place","ahead":0.0,"joined":true}
 {"kind":"cancel","t":1798120871.996,"ts":"2026-12-24T14:01:11Z","id":"dry-027ed3e76afd4a8d","ticker":"KXETHY-27JAN0100-B1375","order_kind":"entry","reason":"dry cancel: fair moved 0.344 -> 0.2920","rem":1.0}
 {"kind":"place","t":1798120871.996,"ts":"2026-12-24T14:01:11Z","id":"dry-045819e7635b4cf8","ticker":"KXETHY-27JAN0100-B1375","side":"no","price":0.45,"size":1.0,"why":"dry place","ahead":4.0,"joined":true}
+{"kind":"cancel","t":1798128071.639,"ts":"2026-12-24T16:01:11Z","id":"dry-a44e6ad50f8747bf","ticker":"KXBTCY-27JAN0100-B42500","order_kind":"entry","reason":"dry cancel: fair moved 0.192 -> 0.1323","rem":1.0}
+{"kind":"place","t":1798128071.639,"ts":"2026-12-24T16:01:11Z","id":"dry-6e1fd80ad75a48b9","ticker":"KXBTCY-27JAN0100-B42500","side":"no","price":0.61,"size":0.5,"why":"dry place","ahead":2.88,"joined":true}
+{"kind":"cancel","t":1798131673.565,"ts":"2026-12-24T17:01:13Z","id":"dry-72698b2d835f432e","ticker":"KXBTCY-27JAN0100-B47500","order_kind":"entry","reason":"dry cancel: fair moved 0.46175 -> 0.4065","rem":1.0}
+{"kind":"cancel","t":1798131673.565,"ts":"2026-12-24T17:01:13Z","id":"dry-b588ac958e6544ee","ticker":"KXBTCY-27JAN0100-B47500","order_kind":"entry","reason":"dry cancel: fair moved 0.46175 -> 0.4065","rem":1.0}
+{"kind":"place","t":1798131673.565,"ts":"2026-12-24T17:01:13Z","id":"dry-63f0bfb698de4f8b","ticker":"KXBTCY-27JAN0100-B47500","side":"yes","price":0.15,"size":1.0,"why":"dry place","ahead":25.0,"joined":true}
+{"kind":"place","t":1798131673.565,"ts":"2026-12-24T17:01:13Z","id":"dry-e50a5f342ced425e","ticker":"KXBTCY-27JAN0100-B47500","side":"no","price":0.34,"size":1.0,"why":"dry place","ahead":160.1,"joined":true}
+{"kind":"cancel","t":1798135288.17,"ts":"2026-12-24T18:01:28Z","id":"dry-66b56338d3b04361","ticker":"KXBTCY-27JAN0100-B52500","order_kind":"entry","reason":"dry cancel: fair moved 0.242 -> 0.2993","rem":1.0}
+{"kind":"place","t":1798135288.17,"ts":"2026-12-24T18:01:28Z","id":"dry-886ebd2b50b1438c","ticker":"KXBTCY-27JAN0100-B52500","side":"no","price":0.45,"size":1.0,"why":"dry place","ahead":289.8899999999994,"joined":true}
+{"kind":"place","t":1798135288.17,"ts":"2026-12-24T18:01:28Z","id":"dry-f999d5f395fe48ae","ticker":"KXETHMINY-27JAN01-1000","side":"no","price":0.72,"size":0.5,"why":"dry place","ahead":0.0,"joined":true}
+{"kind":"cancel","t":1798169438.778,"ts":"2026-12-25T03:30:38Z","id":"dry-886ebd2b50b1438c","ticker":"KXBTCY-27JAN0100-B52500","order_kind":"entry","reason":"dry cancel: fair moved 0.29925 -> 0.3495","rem":1.0}
+{"kind":"place","t":1798169438.778,"ts":"2026-12-25T03:30:38Z","id":"dry-ef2992f9430b454a","ticker":"KXBTCY-27JAN0100-B52500","side":"no","price":0.4,"size":1.0,"why":"dry place","ahead":175.48,"joined":true}
