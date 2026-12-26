@@ -1,56 +1,56 @@
 {
  "day": "2026-12-26",
- "runs": 7,
- "last_run": "2026-12-26T04:49:40Z",
+ "runs": 8,
+ "last_run": "2026-12-26T05:49:45Z",
  "active_max": 8105,
- "active_last": 8105,
- "usd_per_day_active_last": 164452.88,
+ "active_last": 7902,
+ "usd_per_day_active_last": 160894.7,
  "by_class": {
   "thin_ladder": [
-   4056,
-   84289.78
+   3972,
+   82665.73
   ],
   "other": [
-   3565,
-   60716.24
+   3454,
+   59303.75
   ],
   "ladder": [
-   484,
-   19446.86
+   476,
+   18925.22
   ]
  },
  "by_category": {
   "Entertainment": [
-   1221,
-   38147.37
+   1179,
+   37888.09
   ],
   "Financials": [
-   1877,
-   31314.54
+   1876,
+   31305.26
   ],
   "Economics": [
-   1148,
-   20754.03
+   1141,
+   20591.31
   ],
   "Politics": [
-   524,
-   20165.68
+   480,
+   19509.34
   ],
   "Elections": [
-   1729,
-   18882.3
+   1712,
+   18638.49
   ],
   "Science and Technology": [
-   633,
-   13686.82
+   601,
+   12635.14
   ],
   "Climate and Weather": [
-   473,
-   10826.51
+   414,
+   9670.79
   ],
   "Sports": [
-   378,
-   6430.33
+   377,
+   6411.21
   ],
   "Companies": [
    104,
@@ -58,47 +58,47 @@
   ],
   "Crypto": [
    18,
-   257.03
+   256.79
   ]
  },
  "by_description": {
   "series_lip": [
-   5904,
-   111419.98
+   5703,
+   107977.56
   ],
   "new_event": [
    2195,
    52771.68
   ],
   "": [
-   6,
-   261.22
+   4,
+   145.47
   ]
  },
  "by_frequency": {
   "one_off": [
-   3955,
-   60997.85
+   3903,
+   59578.99
   ],
   "custom": [
-   1562,
-   46166.07
+   1469,
+   44845.81
   ],
   "monthly": [
    997,
-   16151.29
+   16138.07
   ],
   "annual": [
-   729,
-   14824.39
+   668,
+   13915.16
   ],
   "weekly": [
-   314,
-   13307.09
+   317,
+   13411.54
   ],
   "quarterly": [
    539,
-   12823.99
+   12822.92
   ],
   "daily": [
    9,
@@ -108,17 +108,17 @@
  "crypto": {
   "one_off": [
    18,
-   257.03
+   256.79
   ]
  },
  "fast_programs": [],
- "new_programs_today": 861,
+ "new_programs_today": 1140,
  "vanished_today": 0,
  "top_series": [
   [
    "KXRT",
    228,
-   22804.23,
+   22800.0,
    "Entertainment",
    "thin_ladder"
   ],
@@ -132,9 +132,9 @@
   [
    "KXCPIYOY",
    186,
-   2657.14,
+   2637.51,
    "Economics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXGRAMMY",
@@ -146,7 +146,7 @@
   [
    "KXCPI",
    178,
-   2542.85,
+   2541.55,
    "Economics",
    "thin_ladder"
   ],
@@ -173,8 +173,8 @@
   ],
   [
    "KXYTVIEWSW",
-   154,
-   2117.96,
+   157,
+   2184.36,
    "Entertainment",
    "thin_ladder"
   ],
@@ -228,18 +228,18 @@
    "ladder"
   ],
   [
-   "KXSUEZWEEKLY",
+   "KXPANAMAWEEKLY",
    11,
    1100.0,
    "Politics",
    "thin_ladder"
   ],
   [
-   "KXPANAMAWEEKLY",
+   "KXSUEZWEEKLY",
    11,
    1100.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXLOCALELECTION",
@@ -251,7 +251,7 @@
   [
    "KXYTVIEWSHIGH",
    132,
-   1061.67,
+   1069.4,
    "Entertainment",
    "thin_ladder"
   ],
@@ -284,11 +284,11 @@
    "thin_ladder"
   ],
   [
-   "KXRAINCHRISTMAS",
+   "KXRAINNYE",
    51,
-   729.11,
+   728.57,
    "Climate and Weather",
-   "thin_ladder"
+   "ladder"
   ]
  ],
  "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
