@@ -95,6 +95,17 @@ jobs:
           zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"KX(BTC|ETH)D-[0-9]{2}[A-Z]{3}[0-9]{2}17-|"type":"seq_gap"' | gzip -9 > "$f" || true
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "KXBTCD/KXETHD 17:00 ET ladders (events ending 17; +/-10% of spot from 9 h before the close until 2026-12-24, every strike from the listing ~25 h out since) websocket order books + trades (and seq_gap markers), one asset per run (H149)" || true
           gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
+      - name: Keep the SOL/XRP/DOGE daily ladders' order books durably (H153/H172) as a monthly release asset
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/altladder_l2_$(date -u +%Y%m%dT%H%M)_${{ github.run_id }}.jsonl.gz"; tag="altladder-l2-$(date -u +%Y%m)"
+          ls "$RUNNER_TEMP"/ws_slim/*.jsonl.gz >/dev/null 2>&1 || exit 0
+          zcat "$RUNNER_TEMP"/ws_slim/*.jsonl.gz | grep -E '"market_ticker":"KX(SOL|XRP|DOGE)D-|"type":"seq_gap"' | gzip -6 > "$f" || true
+          ls -l "$f"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target main --latest=false --title "$tag" --notes "KXSOLD/KXXRPD/KXDOGED (daily 17:00 ET and hourly events, all strikes) websocket order books + trades (and seq_gap markers), one asset per run (H153/H172)" || true
+          gh release upload "$tag" "$f" --repo "$GITHUB_REPOSITORY" --clobber || true
       - name: Keep every KXBTC15M/KXETH15M window's order book durably (all windows in full since 2026-12-24) as a monthly release asset
         if: always()
         env:

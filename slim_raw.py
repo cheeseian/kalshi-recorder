@@ -14,6 +14,7 @@ def auto_series(days=60):
             body, _, com = ln.partition("#"); s = body.strip().lstrip("!"); m = re.match(r"\s*auto (\d{4}-\d{2}-\d{2})", com)
             if s and m and (datetime.datetime.now(datetime.timezone.utc).date() - datetime.date.fromisoformat(m.group(1))).days < days: out.append(s)
     return out
+LADDERS += ("KXSOLD-", "KXXRPD-", "KXDOGED-")   # H153/H172: SOL/XRP/DOGE daily+hourly ladders, kept in full (altladder-l2 asset)
 LADDERS += ("KXBTC", "KXETH")   # every KXBTC*/KXETH* market ws_book subscribes (family_markets: all strikes, whole life; KXBTC15M/KXETH15M every window), in full
 H150_PRELISTED = ["KXTON15M", "KXADA15M", "KXBCH15M"]   # pre-listed crypto 15M series (no markets yet): full windows when they list
 if len(sys.argv) > 1 and sys.argv[1] == "--auto-regex": print("|".join(H150_PRELISTED + auto_series())); sys.exit(0)   # release-asset step
