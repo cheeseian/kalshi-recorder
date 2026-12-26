@@ -1,22 +1,22 @@
 {
  "day": "2026-12-26",
- "runs": 22,
- "last_run": "2026-12-26T16:51:29Z",
- "active_max": 8197,
- "active_last": 8197,
- "usd_per_day_active_last": 170996.88,
+ "runs": 23,
+ "last_run": "2026-12-26T17:51:34Z",
+ "active_max": 8205,
+ "active_last": 8205,
+ "usd_per_day_active_last": 171803.0,
  "by_class": {
   "thin_ladder": [
-   4213,
-   89997.23
+   4182,
+   88872.13
   ],
   "other": [
-   3449,
-   59817.26
+   3457,
+   60623.37
   ],
   "ladder": [
-   535,
-   21182.4
+   566,
+   22307.49
   ]
  },
  "by_category": {
@@ -29,8 +29,8 @@
    31305.26
   ],
   "Politics": [
-   578,
-   28624.39
+   586,
+   29430.51
   ],
   "Economics": [
    1142,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   6016,
-   118507.46
+   6024,
+   119313.58
   ],
   "new_event": [
    2177,
@@ -85,8 +85,8 @@
    44419.26
   ],
   "weekly": [
-   417,
-   22618.75
+   425,
+   23424.87
   ],
   "monthly": [
    1241,
@@ -112,7 +112,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1180,
+ "new_programs_today": 1278,
  "vanished_today": 0,
  "top_series": [
   [
@@ -148,7 +148,7 @@
    186,
    2637.51,
    "Economics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXGRAMMY",
