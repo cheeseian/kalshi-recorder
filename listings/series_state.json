@@ -645,6 +645,16 @@ null
 null,
 null
 ],
+"KXNGCPIYOY":[
+0,
+null,
+null
+],
+"KXNGPMI":[
+0,
+null,
+null
+],
 "KXNISSANMXPROD":[
 0,
 null,
@@ -69175,6 +69185,12 @@ null
 "baseline",
 "Natural gas price max and min weekly"
 ],
+"KXNGCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-26T18:17:50Z",
+"Nigeria inflation rate YoY"
+],
 "KXNGDP":[
 "Economics",
 "annual",
@@ -69192,6 +69208,12 @@ null
 "custom",
 "baseline",
 "Tax exempt status for terror-supporting organizations"
+],
+"KXNGPMI":[
+"Economics",
+"monthly",
+"2026-12-26T18:17:50Z",
+"Nigeria private sector PMI"
 ],
 "KXNGPRES1R2ND":[
 "Elections",
