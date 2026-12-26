@@ -260,6 +260,11 @@ null
 null,
 null
 ],
+"KXCBDNIGERIA":[
+0,
+null,
+null
+],
 "KXCDCTRAVELRMSF":[
 0,
 null,
@@ -646,6 +651,16 @@ null,
 null
 ],
 "KXNGCPIYOY":[
+0,
+null,
+null
+],
+"KXNGFOODCPIYOY":[
+0,
+null,
+null
+],
+"KXNGGDPYOY":[
 0,
 null,
 null
@@ -19408,6 +19423,12 @@ null
 "custom",
 "baseline",
 "Bank of Israel interest rate decision"
+],
+"KXCBDNIGERIA":[
+"Economics",
+"custom",
+"2026-12-26T19:17:57Z",
+"Central Bank of Nigeria rate decision"
 ],
 "KXCBDNORWAY":[
 "Economics",
@@ -69202,6 +69223,18 @@ null
 "custom",
 "baseline",
 "Quarterly NGDP growth"
+],
+"KXNGFOODCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-26T19:17:57Z",
+"Nigeria food inflation YoY"
+],
+"KXNGGDPYOY":[
+"Economics",
+"quarterly",
+"2026-12-26T19:17:57Z",
+"Nigeria real GDP growth YoY"
 ],
 "KXNGOTAX":[
 "Politics",
