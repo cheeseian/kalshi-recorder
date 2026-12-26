@@ -1,11 +1,11 @@
 # H146 paper shadow (monitoring, not a trial)
 
-Updated 2026-12-25T16:39:50Z; L2 processed through 2026-12-25T12:38:06Z (8 assets).
+Updated 2026-12-26T09:46:27Z; L2 processed through 2026-12-26T05:24:52Z (11 assets).
 
 - Entry fills: **0** (0 contracts); closed round trips 0 over 0 events; realized $+0.0000; mean None c/ct, 90% CI None
 - Hold-to-settlement markout None c/ct over 0 settled fills
 - Open positions 0: {}
-- Resting shadow entry bids 15; paper kill None
+- Resting shadow entry bids 14; paper kill None
 - Queue: {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
 - Bar: H146-prosp: >= 40 fills with completed exit; mean > 0 with event-clustered 90% CI > 0 (read descriptively, spec shadow/spec.md)
 
@@ -13,4 +13,5 @@ Updated 2026-12-25T16:39:50Z; L2 processed through 2026-12-25T12:38:06Z (8 asset
 |---|---|---|---|---|---|---|---|
 | 2026-12-23 | 7 | 25-27 | 0 | 0 | 4.9 | 0.258 | {} |
 | 2026-12-24 | 24 | 24-28 | 0 | 0 | 4.955 | 0.864 | {} |
-| 2026-12-25 | 13 | 24-28 | 0 | 0 | 4.94 | 0.455 | {} |
+| 2026-12-25 | 24 | 21-28 | 0 | 0 | 4.94 | 0.85 | {} |
+| 2026-12-26 | 6 | 22-22 | 0 | 0 | 4.82 | 0.198 | {} |
