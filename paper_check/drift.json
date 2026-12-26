@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:16:23Z",
+ "updated": "2026-12-26T15:55:43Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -88,21 +88,21 @@
  ],
  "h146": {
   "counts": {
-   "quotes": 77,
+   "quotes": 82,
    "fair_mismatch": 0,
    "few_mids": 0,
-   "spec_bids": 2077,
-   "missing_cap": 951,
+   "spec_bids": 2183,
+   "missing_cap": 992,
    "missing_veto": 0,
    "missing_cross": 0,
    "missing_other": 0,
    "stale_price": 691,
    "extra": 0,
-   "size_not_1": 37,
+   "size_not_1": 46,
    "inside_3d": 0,
    "max_bids_per_event": 8,
    "skipped_shard_max": 77,
-   "skipped_book_max": 52,
+   "skipped_book_max": 53,
    "not_placed_cap_max": 15,
    "late_quotes": 13,
    "missing_hours": 0,

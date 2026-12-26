@@ -1,6 +1,6 @@
 # Daily paper check (2026-12-26 UTC; monitoring, not a trial)
 
-Updated 2026-12-26T10:16:23Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
+Updated 2026-12-26T15:55:43Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
 
 ## H149 far-OTM 5pm maker NO (frozen prospective rule, 10 ct)
 
@@ -33,31 +33,31 @@ Updated 2026-12-26T10:16:23Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 
 ## H146 dump catcher
 
-- Paper shadow (data-h146-shadow, updated 2026-12-26T09:46:27Z, L2 through 2026-12-26T05:24:52Z): fills 0, closed trips 0 / 40, realized $0, None c/ct (90% CI None), open 0, resting 14, max at risk $4.955, paper kill None, queue {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
-- L2 coverage by day: {'2026-12-23': 0.258, '2026-12-24': 0.864, '2026-12-25': 0.85, '2026-12-26': 0.198}
-- Dry runner: {'kill': None, 'at_risk': 4.66, 'cap': 5.0, 'fills': 0, 'rules': {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}, 'live_start': None}
+- Paper shadow (data-h146-shadow, updated 2026-12-26T15:45:30Z, L2 through 2026-12-26T10:51:07Z): fills 0, closed trips 0 / 40, realized $0, None c/ct (90% CI None), open 0, resting 13, max at risk $4.99, paper kill None, queue {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
+- L2 coverage by day: {'2026-12-23': 0.258, '2026-12-24': 0.864, '2026-12-25': 0.85, '2026-12-26': 0.396}
+- Dry runner: {'kill': None, 'at_risk': 4.72, 'cap': 5.0, 'fills': 0, 'rules': {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}, 'live_start': None}
 - Eligible universe (public /markets, >= 3 d to close): shard 0 in the runner's series 73, other shards 74, spec-only series 0; last shard-0 market eligible until **2026-12-29T05:00:00Z**
-- Runner's last quote: universe 150, eligible 21, skipped {'shard': 77, 'days': 0, 'book': 50, 'mids': 2, 'conflict': 0}
+- Runner's last quote: universe 150, eligible 20, skipped {'shard': 77, 'days': 0, 'book': 53, 'mids': 0, 'conflict': 0}
 
 ### H146 rule drift (prospective_spec vs dry runner, cumulative over hourly quotes)
 
 | item | count |
 |---|---|
-| quotes | 77 |
+| quotes | 82 |
 | fair_mismatch | 0 |
 | few_mids | 0 |
-| spec_bids | 2077 |
-| missing_cap | 951 |
+| spec_bids | 2183 |
+| missing_cap | 992 |
 | missing_veto | 0 |
 | missing_cross | 0 |
 | missing_other | 0 |
 | stale_price | 691 |
 | extra | 0 |
-| size_not_1 | 37 |
+| size_not_1 | 46 |
 | inside_3d | 0 |
 | max_bids_per_event | 8 |
 | skipped_shard_max | 77 |
-| skipped_book_max | 52 |
+| skipped_book_max | 53 |
 | not_placed_cap_max | 15 |
 | late_quotes | 13 |
 | missing_hours | 0 |
