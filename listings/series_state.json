@@ -755,6 +755,11 @@ null
 "2026-12-24",
 "baseline"
 ],
+"KXSIXKINGS":[
+0,
+null,
+null
+],
 "KXSNAPELECTIONGRC":[
 0,
 null,
@@ -961,6 +966,26 @@ null,
 null
 ],
 "KXTRUNEMP":[
+0,
+null,
+null
+],
+"KXUKBEVSHARE":[
+0,
+null,
+null
+],
+"KXUKMORTAPP":[
+0,
+null,
+null
+],
+"KXUKPAYGROWTH":[
+0,
+null,
+null
+],
+"KXUKSERVCPI":[
 0,
 null,
 null
@@ -85034,6 +85059,12 @@ null
 "baseline",
 "Sioux Falls mayoral election"
 ],
+"KXSIXKINGS":[
+"Sports",
+"custom",
+"2026-12-26T20:18:01Z",
+"Six Kings Slam Champion"
+],
 "KXSIXKINGSMATCH":[
 "Sports",
 "custom",
@@ -98210,6 +98241,12 @@ null
 "baseline",
 "Will the UK ban Grok?"
 ],
+"KXUKBEVSHARE":[
+"Economics",
+"monthly",
+"2026-12-26T20:18:01Z",
+"UK electric car market share"
+],
 "KXUKBUDGETTAX":[
 "Politics",
 "one_off",
@@ -98324,6 +98361,12 @@ null
 "baseline",
 "UK labour deputy election"
 ],
+"KXUKMORTAPP":[
+"Economics",
+"monthly",
+"2026-12-26T20:18:01Z",
+"UK mortgage approvals for house purchases"
+],
 "KXUKPARTY":[
 "Elections",
 "custom",
@@ -98335,6 +98378,12 @@ null
 "one_off",
 "baseline",
 "UKPARTYPOLLS"
+],
+"KXUKPAYGROWTH":[
+"Economics",
+"monthly",
+"2026-12-26T20:18:01Z",
+"UK regular pay growth"
 ],
 "KXUKPMLEAVE":[
 "Politics",
@@ -98413,6 +98462,12 @@ null
 "custom",
 "baseline",
 "Total"
+],
+"KXUKSERVCPI":[
+"Economics",
+"monthly",
+"2026-12-26T20:18:01Z",
+"UK services inflation"
 ],
 "KXUKSOCIALBAN":[
 "Politics",
