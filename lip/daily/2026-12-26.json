@@ -1,22 +1,22 @@
 {
  "day": "2026-12-26",
- "runs": 5,
- "last_run": "2026-12-26T02:49:38Z",
+ "runs": 6,
+ "last_run": "2026-12-26T03:49:33Z",
  "active_max": 8099,
  "active_last": 8099,
  "usd_per_day_active_last": 164368.35,
  "by_class": {
   "thin_ladder": [
-   4040,
-   83435.26
+   4049,
+   83851.28
   ],
   "other": [
-   3580,
-   61188.5
+   3565,
+   60716.24
   ],
   "ladder": [
-   479,
-   19744.59
+   485,
+   19800.84
   ]
  },
  "by_category": {
@@ -112,7 +112,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 30,
+ "new_programs_today": 861,
  "vanished_today": 0,
  "top_series": [
   [
@@ -148,7 +148,7 @@
    178,
    2542.85,
    "Economics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXPRESSTATEPERSON",
@@ -232,14 +232,14 @@
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXPANAMAWEEKLY",
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXLOCALELECTION",
