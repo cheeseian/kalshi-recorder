@@ -1,28 +1,28 @@
 {
  "day": "2026-12-26",
- "runs": 26,
- "last_run": "2026-12-26T20:22:03Z",
- "active_max": 8386,
- "active_last": 8386,
- "usd_per_day_active_last": 176866.8,
+ "runs": 27,
+ "last_run": "2026-12-26T20:30:28Z",
+ "active_max": 8389,
+ "active_last": 8389,
+ "usd_per_day_active_last": 176947.92,
  "by_class": {
   "thin_ladder": [
-   4356,
-   94026.04
+   4358,
+   94066.92
   ],
   "other": [
    3458,
    60659.22
   ],
   "ladder": [
-   572,
-   22181.54
+   573,
+   22221.79
   ]
  },
  "by_category": {
   "Entertainment": [
-   1426,
-   39601.28
+   1429,
+   39682.41
   ],
   "Financials": [
    1876,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   6046,
-   119654.35
+   6049,
+   119735.47
   ],
   "new_event": [
    2336,
@@ -85,8 +85,8 @@
    44419.26
   ],
   "weekly": [
-   428,
-   23505.71
+   431,
+   23586.84
   ],
   "monthly": [
    1401,
@@ -151,6 +151,13 @@
    "thin_ladder"
   ],
   [
+   "KXYTVIEWSW",
+   172,
+   2550.22,
+   "Entertainment",
+   "thin_ladder"
+  ],
+  [
    "KXGRAMMY",
    178,
    2542.85,
@@ -170,13 +177,6 @@
    2489.68,
    "Elections",
    "other"
-  ],
-  [
-   "KXYTVIEWSW",
-   169,
-   2469.09,
-   "Entertainment",
-   "thin_ladder"
   ],
   [
    "KXBBSINGLE",
