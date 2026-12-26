@@ -1,22 +1,22 @@
 {
  "day": "2026-12-26",
- "runs": 17,
- "last_run": "2026-12-26T12:50:56Z",
+ "runs": 18,
+ "last_run": "2026-12-26T13:51:02Z",
  "active_max": 8105,
  "active_last": 7880,
  "usd_per_day_active_last": 160657.33,
  "by_class": {
   "thin_ladder": [
-   3932,
-   82502.27
+   3925,
+   82339.02
   ],
   "other": [
    3458,
    59372.72
   ],
   "ladder": [
-   490,
-   18782.35
+   497,
+   18945.6
   ]
  },
  "by_category": {
@@ -232,14 +232,14 @@
    11,
    1100.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXSUEZWEEKLY",
    11,
    1100.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXLOCALELECTION",
