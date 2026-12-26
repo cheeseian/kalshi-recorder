@@ -1,40 +1,40 @@
 {
  "day": "2026-12-26",
- "runs": 21,
- "last_run": "2026-12-26T15:56:09Z",
- "active_max": 8105,
- "active_last": 7859,
- "usd_per_day_active_last": 159912.1,
+ "runs": 22,
+ "last_run": "2026-12-26T16:51:29Z",
+ "active_max": 8197,
+ "active_last": 8197,
+ "usd_per_day_active_last": 170996.88,
  "by_class": {
   "thin_ladder": [
-   3892,
-   81079.21
+   4213,
+   89997.23
   ],
   "other": [
-   3437,
-   58627.35
+   3449,
+   59817.26
   ],
   "ladder": [
-   530,
-   20205.54
+   535,
+   21182.4
   ]
  },
  "by_category": {
   "Entertainment": [
-   1170,
-   37664.39
+   1414,
+   39428.2
   ],
   "Financials": [
    1876,
    31305.26
   ],
+  "Politics": [
+   578,
+   28624.39
+  ],
   "Economics": [
    1142,
    20605.7
-  ],
-  "Politics": [
-   484,
-   19303.42
   ],
   "Elections": [
    1712,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5678,
-   107422.68
+   6016,
+   118507.46
   ],
   "new_event": [
    2177,
@@ -84,17 +84,17 @@
    1440,
    44419.26
   ],
+  "weekly": [
+   417,
+   22618.75
+  ],
   "monthly": [
-   997,
-   16138.21
+   1241,
+   17902.02
   ],
   "annual": [
    658,
    13774.35
-  ],
-  "weekly": [
-   323,
-   13297.78
   ],
   "quarterly": [
    539,
@@ -128,6 +128,20 @@
    5542.89,
    "Elections",
    "other"
+  ],
+  [
+   "KXHORMUZWEEKLY",
+   36,
+   3584.86,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXYTVIEWSHIGH",
+   376,
+   2833.34,
+   "Entertainment",
+   "thin_ladder"
   ],
   [
    "KXCPIYOY",
@@ -165,6 +179,13 @@
    "thin_ladder"
   ],
   [
+   "KXBABELMANDEBWEEKLY",
+   24,
+   2389.88,
+   "Politics",
+   "ladder"
+  ],
+  [
    "KXYTVIEWSW",
    166,
    2388.25,
@@ -179,6 +200,27 @@
    "other"
   ],
   [
+   "KXSUEZWEEKLY",
+   22,
+   2190.78,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXPANAMAWEEKLY",
+   22,
+   2190.77,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXHORMUZPEAK",
+   22,
+   2190.75,
+   "Politics",
+   "ladder"
+  ],
+  [
    "KXLINEUP",
    99,
    1891.2,
@@ -186,16 +228,23 @@
    "other"
   ],
   [
-   "KXHORMUZWEEKLY",
-   18,
-   1800.0,
+   "KXHORMUZMAX",
+   14,
+   1394.11,
    "Politics",
-   "ladder"
+   "other"
   ],
   [
-   "KXBABELMANDEBWEEKLY",
+   "KXEOWEEK",
    12,
-   1200.0,
+   1196.63,
+   "Politics",
+   "thin_ladder"
+  ],
+  [
+   "KXTRUMPPHOTO",
+   12,
+   1194.97,
    "Politics",
    "ladder"
   ],
@@ -221,27 +270,6 @@
    "other"
   ],
   [
-   "KXHORMUZPEAK",
-   11,
-   1100.0,
-   "Politics",
-   "ladder"
-  ],
-  [
-   "KXPANAMAWEEKLY",
-   11,
-   1100.0,
-   "Politics",
-   "ladder"
-  ],
-  [
-   "KXSUEZWEEKLY",
-   11,
-   1100.0,
-   "Politics",
-   "ladder"
-  ],
-  [
    "KXLOCALELECTION",
    40,
    1073.07,
@@ -249,10 +277,10 @@
    "other"
   ],
   [
-   "KXYTVIEWSHIGH",
-   132,
-   1069.53,
-   "Entertainment",
+   "KXTRUMPNOMNUM",
+   10,
+   1025.22,
+   "Politics",
    "thin_ladder"
   ],
   [
@@ -261,34 +289,6 @@
    914.38,
    "Economics",
    "thin_ladder"
-  ],
-  [
-   "KXFRPRES1RDEPTS",
-   44,
-   880.0,
-   "Elections",
-   "other"
-  ],
-  [
-   "KXMLBCBA",
-   15,
-   857.5,
-   "Sports",
-   "other"
-  ],
-  [
-   "KXEOWEEK",
-   8,
-   800.0,
-   "Politics",
-   "thin_ladder"
-  ],
-  [
-   "KXRAINNYE",
-   51,
-   728.57,
-   "Climate and Weather",
-   "ladder"
   ]
  ],
  "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
