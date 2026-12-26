@@ -1205,6 +1205,26 @@ null
 null,
 null
 ],
+"KXWINDSPEEDDAL":[
+0,
+null,
+null
+],
+"KXWINDSPEEDLV":[
+0,
+null,
+null
+],
+"KXWINDSPEEDMIN":[
+0,
+null,
+null
+],
+"KXWINDSPEEDSEA":[
+0,
+null,
+null
+],
 "KXWTI15M":[
 0,
 "2026-12-26",
@@ -104961,11 +104981,35 @@ null
 "baseline",
 "Windspeed in Chicago"
 ],
+"KXWINDSPEEDDAL":[
+"Climate and Weather",
+"weekly",
+"2026-12-26T23:48:38Z",
+"Windspeed in Dallas"
+],
+"KXWINDSPEEDLV":[
+"Climate and Weather",
+"weekly",
+"2026-12-26T23:48:38Z",
+"Windspeed in Las Vegas"
+],
+"KXWINDSPEEDMIN":[
+"Climate and Weather",
+"weekly",
+"2026-12-26T23:48:38Z",
+"Windspeed in Minneapolis"
+],
 "KXWINDSPEEDNYC":[
 "Climate and Weather",
 "weekly",
 "baseline",
 "Windspeed in NYC"
+],
+"KXWINDSPEEDSEA":[
+"Climate and Weather",
+"weekly",
+"2026-12-26T23:48:38Z",
+"Windspeed in Seattle"
 ],
 "KXWINDSPEEDSFO":[
 "Climate and Weather",
