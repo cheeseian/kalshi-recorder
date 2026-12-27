@@ -350,12 +350,22 @@ null
 null,
 null
 ],
+"KXDOJSUENVDA":[
+0,
+null,
+null
+],
 "KXDOT":[
 0,
 null,
 null
 ],
 "KXDOTD":[
+0,
+null,
+null
+],
+"KXEPSTEINCONGRESSSUIT":[
 0,
 null,
 null
@@ -460,6 +470,11 @@ null
 null,
 null
 ],
+"KXHEGSETHSENTESTIFY":[
+0,
+null,
+null
+],
 "KXHIGHNYD":[
 0,
 null,
@@ -511,6 +526,11 @@ null,
 null
 ],
 "KXIXTLI":[
+0,
+null,
+null
+],
+"KXKELLYGALLEGOFIRST":[
 0,
 null,
 null
@@ -705,6 +725,11 @@ null
 "2026-12-24",
 "baseline"
 ],
+"KXPJMBACKSTOP":[
+0,
+null,
+null
+],
 "KXPLATINUM15M":[
 0,
 "2026-12-24",
@@ -714,6 +739,11 @@ null
 0,
 "2026-12-24",
 "baseline"
+],
+"KXPULTEANNOUNCEOUT":[
+0,
+null,
+null
 ],
 "KXRAINMCIM":[
 0,
@@ -806,6 +836,11 @@ null
 "baseline"
 ],
 "KXSPCXLA":[
+0,
+null,
+null
+],
+"KXSTATELEGSPECIALMOV":[
 0,
 null,
 null
@@ -27503,6 +27538,12 @@ null
 "baseline",
 "DOJ lawsuit to block DoorDash's acquisition of Instacart"
 ],
+"KXDOJSUENVDA":[
+"Politics",
+"one_off",
+"2026-12-27T02:48:57Z",
+"DOJ lawsuit to block Nvidia's acquisition of Hugging Face"
+],
 "KXDOJWATERGATE":[
 "Politics",
 "one_off",
@@ -32086,6 +32127,12 @@ null
 "one_off",
 "baseline",
 "Will a court halt the public release of Epstein files?"
+],
+"KXEPSTEINCONGRESSSUIT":[
+"Politics",
+"one_off",
+"2026-12-27T02:48:57Z",
+"Congressional lawsuit over the Epstein files"
 ],
 "KXEPSTEINFILES":[
 "Politics",
@@ -41651,6 +41698,12 @@ null
 "baseline",
 "Hegseth out by...?"
 ],
+"KXHEGSETHSENTESTIFY":[
+"Politics",
+"one_off",
+"2026-12-27T02:48:57Z",
+"Pete Hegseth testimony before the Senate"
+],
 "KXHEGSETHTRIAL":[
 "Politics",
 "one_off",
@@ -47836,6 +47889,12 @@ null
 "custom",
 "baseline",
 "Travis Kelce Retire"
+],
+"KXKELLYGALLEGOFIRST":[
+"Elections",
+"custom",
+"2026-12-27T02:48:57Z",
+"2028 presidential run: Kelly or Gallego first?"
 ],
 "KXKELLYRUN":[
 "Elections",
@@ -75275,6 +75334,12 @@ null
 "baseline",
 "PJM AEP-Dayton Hub weekly power price"
 ],
+"KXPJMBACKSTOP":[
+"Politics",
+"custom",
+"2026-12-27T02:48:57Z",
+"FERC approval of PJM's backstop auction"
+],
 "KXPJMBREAKUP":[
 "Politics",
 "one_off",
@@ -77254,6 +77319,12 @@ null
 "one_off",
 "baseline",
 "Puebla mayoral election winner"
+],
+"KXPULTEANNOUNCEOUT":[
+"Politics",
+"one_off",
+"2026-12-27T02:48:57Z",
+"Bill Pulte out as Federal Housing Finance Agency Director?"
 ],
 "KXPULTEDNI":[
 "Politics",
@@ -88864,6 +88935,12 @@ null
 "one_off",
 "baseline",
 "State Legislative Race Winners?"
+],
+"KXSTATELEGSPECIALMOV":[
+"Elections",
+"one_off",
+"2026-12-27T02:48:57Z",
+"State legislative special election margins of victory"
 ],
 "KXSTATELEGTN":[
 "Elections",
