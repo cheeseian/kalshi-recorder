@@ -1,22 +1,22 @@
 {
  "day": "2026-12-27",
- "runs": 27,
- "last_run": "2026-12-27T21:26:16Z",
+ "runs": 28,
+ "last_run": "2026-12-27T21:56:43Z",
  "active_max": 8090,
  "active_last": 6740,
  "usd_per_day_active_last": 140203.95,
  "by_class": {
   "thin_ladder": [
-   3777,
-   84914.77
+   3785,
+   85480.78
   ],
   "other": [
    2497,
    33715.43
   ],
   "ladder": [
-   466,
-   21573.75
+   458,
+   21007.74
   ]
  },
  "by_category": {
