@@ -1,22 +1,22 @@
 {
  "day": "2026-12-27",
- "runs": 28,
- "last_run": "2026-12-27T21:56:43Z",
+ "runs": 29,
+ "last_run": "2026-12-27T22:56:42Z",
  "active_max": 8090,
- "active_last": 6740,
- "usd_per_day_active_last": 140203.95,
+ "active_last": 6745,
+ "usd_per_day_active_last": 140274.29,
  "by_class": {
   "thin_ladder": [
-   3785,
-   85480.78
+   3772,
+   84531.05
   ],
   "other": [
-   2497,
-   33715.43
+   2498,
+   33729.44
   ],
   "ladder": [
-   458,
-   21007.74
+   475,
+   22013.81
   ]
  },
  "by_category": {
@@ -33,12 +33,12 @@
    20296.17
   ],
   "Economics": [
-   1014,
-   17588.63
+   1018,
+   17644.86
   ],
   "Climate and Weather": [
-   618,
-   17210.71
+   619,
+   17224.82
   ],
   "Elections": [
    1399,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   6180,
-   123771.45
+   6185,
+   123841.79
   ],
   "new_event": [
    557,
@@ -81,16 +81,16 @@
    38775.12
   ],
   "monthly": [
-   1424,
-   23939.56
+   1427,
+   23981.78
   ],
   "weekly": [
    442,
    23818.34
   ],
   "annual": [
-   450,
-   8066.06
+   452,
+   8094.17
   ],
   "quarterly": [
    68,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1157,
+ "new_programs_today": 1164,
  "vanished_today": 0,
  "top_series": [
   [
