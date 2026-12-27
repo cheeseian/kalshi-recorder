@@ -1,22 +1,22 @@
 {
  "day": "2026-12-27",
- "runs": 19,
- "last_run": "2026-12-27T14:55:12Z",
+ "runs": 20,
+ "last_run": "2026-12-27T15:55:20Z",
  "active_max": 8090,
- "active_last": 6631,
- "usd_per_day_active_last": 137575.77,
+ "active_last": 6623,
+ "usd_per_day_active_last": 136746.16,
  "by_class": {
   "thin_ladder": [
-   3631,
-   81471.93
+   3624,
+   79850.01
   ],
   "other": [
-   2499,
-   34008.89
+   2496,
+   33693.43
   ],
   "ladder": [
-   501,
-   22094.95
+   503,
+   23202.72
   ]
  },
  "by_category": {
@@ -25,8 +25,8 @@
    36339.92
   ],
   "Politics": [
-   382,
-   23200.79
+   374,
+   22371.18
   ],
   "Financials": [
    1344,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   6152,
-   122778.83
+   6144,
+   121949.22
   ],
   "new_event": [
    476,
@@ -80,13 +80,13 @@
    3057,
    38643.99
   ],
-  "weekly": [
-   443,
-   23947.96
-  ],
   "monthly": [
    1413,
    23764.38
+  ],
+  "weekly": [
+   435,
+   23118.34
   ],
   "annual": [
    449,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1105,
+ "new_programs_today": 1124,
  "vanished_today": 0,
  "top_series": [
   [
@@ -228,7 +228,7 @@
    12,
    1196.63,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXPRECIPNIGHTSWEEKENDS",
@@ -250,13 +250,6 @@
    1142.86,
    "Climate and Weather",
    "other"
-  ],
-  [
-   "KXTRUMPNOMNUM",
-   10,
-   1025.22,
-   "Politics",
-   "thin_ladder"
   ],
   [
    "KXAAAGASM",
@@ -285,6 +278,13 @@
    728.57,
    "Climate and Weather",
    "thin_ladder"
+  ],
+  [
+   "KXPRESSTATE",
+   100,
+   714.29,
+   "Elections",
+   "other"
   ]
  ],
  "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
