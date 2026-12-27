@@ -1,22 +1,22 @@
 {
  "day": "2026-12-27",
- "runs": 15,
- "last_run": "2026-12-27T11:54:50Z",
+ "runs": 16,
+ "last_run": "2026-12-27T12:54:54Z",
  "active_max": 8090,
- "active_last": 6606,
- "usd_per_day_active_last": 136886.1,
+ "active_last": 6631,
+ "usd_per_day_active_last": 137575.77,
  "by_class": {
   "thin_ladder": [
-   3607,
-   80235.2
+   3622,
+   80879.19
   ],
   "other": [
-   2474,
-   33319.22
+   2499,
+   34008.89
   ],
   "ladder": [
-   525,
-   23331.68
+   510,
+   22687.69
   ]
  },
  "by_category": {
@@ -37,8 +37,8 @@
    17377.24
   ],
   "Climate and Weather": [
-   595,
-   16548.75
+   618,
+   17210.71
   ],
   "Elections": [
    1399,
@@ -49,8 +49,8 @@
    6411.21
   ],
   "Science and Technology": [
-   272,
-   4627.31
+   274,
+   4655.03
   ],
   "Crypto": [
    27,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   6127,
-   122089.16
+   6152,
+   122778.83
   ],
   "new_event": [
    476,
@@ -73,8 +73,8 @@
  },
  "by_frequency": {
   "custom": [
-   1167,
-   41304.77
+   1192,
+   41994.45
   ],
   "one_off": [
    3057,
