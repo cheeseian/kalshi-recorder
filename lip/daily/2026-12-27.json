@@ -1,28 +1,28 @@
 {
  "day": "2026-12-27",
- "runs": 22,
- "last_run": "2026-12-27T17:25:50Z",
+ "runs": 23,
+ "last_run": "2026-12-27T18:26:05Z",
  "active_max": 8090,
- "active_last": 6631,
- "usd_per_day_active_last": 137460.53,
+ "active_last": 6729,
+ "usd_per_day_active_last": 140021.14,
  "by_class": {
   "thin_ladder": [
-   3642,
-   80586.69
+   3748,
+   83400.73
   ],
   "other": [
    2497,
    33707.8
   ],
   "ladder": [
-   492,
-   23166.05
+   484,
+   22912.61
   ]
  },
  "by_category": {
   "Entertainment": [
-   1211,
-   36339.92
+   1219,
+   37133.83
   ],
   "Politics": [
    381,
@@ -49,8 +49,8 @@
    6425.58
   ],
   "Science and Technology": [
-   274,
-   4655.03
+   364,
+   6421.72
   ],
   "Crypto": [
    27,
@@ -59,12 +59,12 @@
  },
  "by_description": {
   "series_lip": [
-   6152,
-   122663.59
+   6169,
+   123588.64
   ],
   "new_event": [
-   476,
-   14673.9
+   557,
+   16309.46
   ],
   "": [
    3,
@@ -73,12 +73,12 @@
  },
  "by_frequency": {
   "custom": [
-   1193,
-   42008.81
+   1282,
+   44438.29
   ],
   "one_off": [
-   3057,
-   38643.99
+   3066,
+   38775.12
   ],
   "weekly": [
    442,
@@ -113,8 +113,8 @@
  "top_series": [
   [
    "KXRT",
-   228,
-   23872.94,
+   236,
+   24666.86,
    "Entertainment",
    "thin_ladder"
   ],
