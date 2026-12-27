@@ -183,3 +183,6 @@ KXCPIYOY  # H164 LIP long-dated (kalshi-edge strategies/H164_lip_resting_quotes/
 KXSOLD  # H153/H172: SOL/XRP/DOGE daily+hourly ladders, all strikes (altladder-l2 asset)
 KXXRPD
 KXDOGED
+!KXUSDHKDAH  # auto 2026-12-27 relisted Financials hourly
+!KXUSDMYRAH  # auto 2026-12-27 relisted Financials hourly
+!KXUSDSGDAH  # auto 2026-12-27 relisted Financials hourly
