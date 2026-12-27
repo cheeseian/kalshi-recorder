@@ -121,8 +121,8 @@ null,
 null
 ],
 "KXAUDUSD15M":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXAUDUSDAH":[
@@ -401,8 +401,8 @@ null
 "baseline"
 ],
 "KXEURUSD15M":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXEURUSDAH":[
@@ -426,8 +426,8 @@ null,
 null
 ],
 "KXGBPUSD15M":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXGBPUSD15MTEST":[
@@ -1086,8 +1086,8 @@ null,
 null
 ],
 "KXUSDCAD15M":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXUSDCADAH":[
@@ -1136,8 +1136,8 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXUSDHUF15M":[
@@ -1171,8 +1171,8 @@ null,
 null
 ],
 "KXUSDJPY15M":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXUSDJPYH":[
@@ -1206,8 +1206,8 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXUSDNOKAH":[
@@ -1241,8 +1241,8 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-0,
-"2026-12-24",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXUSDTHB15M":[
@@ -1251,8 +1251,8 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
-"2026-12-25",
+1,
+"2026-12-27",
 "baseline"
 ],
 "KXUSDTRY15M":[
@@ -1421,9 +1421,21 @@ null
 "date":"2026-12-23",
 "why":"first_markets Financials hourly"
 },
+"KXUSDHKDAH":{
+"date":"2026-12-27",
+"why":"relisted Financials hourly"
+},
 "KXUSDMXNAH":{
 "date":"2026-12-23",
 "why":"first_markets Financials hourly"
+},
+"KXUSDMYRAH":{
+"date":"2026-12-27",
+"why":"relisted Financials hourly"
+},
+"KXUSDSGDAH":{
+"date":"2026-12-27",
+"why":"relisted Financials hourly"
 }
 },
 "baseline":"2026-12-23T00:33:26Z",
