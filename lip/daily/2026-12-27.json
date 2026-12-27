@@ -1,22 +1,22 @@
 {
  "day": "2026-12-27",
- "runs": 1,
- "last_run": "2026-12-27T00:09:53Z",
- "active_max": 8085,
- "active_last": 8085,
- "usd_per_day_active_last": 168018.82,
+ "runs": 2,
+ "last_run": "2026-12-27T00:52:48Z",
+ "active_max": 8090,
+ "active_last": 8090,
+ "usd_per_day_active_last": 168090.93,
  "by_class": {
   "thin_ladder": [
-   4353,
-   93637.92
+   4362,
+   93581.98
   ],
   "other": [
    3173,
    52204.8
   ],
   "ladder": [
-   559,
-   22176.1
+   555,
+   22304.14
   ]
  },
  "by_category": {
@@ -33,8 +33,8 @@
    27545.61
   ],
   "Economics": [
-   1135,
-   20441.54
+   1140,
+   20513.65
   ],
   "Elections": [
    1635,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   6072,
-   120229.02
+   6077,
+   120301.13
   ],
   "new_event": [
    2010,
@@ -93,8 +93,8 @@
    22617.44
   ],
   "annual": [
-   599,
-   12123.05
+   604,
+   12195.16
   ],
   "quarterly": [
    422,
@@ -112,7 +112,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 0,
+ "new_programs_today": 90,
  "vanished_today": 0,
  "top_series": [
   [
