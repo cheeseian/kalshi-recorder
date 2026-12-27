@@ -186,3 +186,9 @@ KXDOGED
 !KXUSDHKDAH  # auto 2026-12-27 relisted Financials hourly
 !KXUSDMYRAH  # auto 2026-12-27 relisted Financials hourly
 !KXUSDSGDAH  # auto 2026-12-27 relisted Financials hourly
+!KXGOLDH  # auto 2026-12-27 relisted Commodities hourly
+!KXPALLADIUMH  # auto 2026-12-27 relisted Commodities hourly
+!KXPLATINUMH  # auto 2026-12-27 relisted Commodities hourly
+!KXSILVERH  # auto 2026-12-27 relisted Commodities hourly
+!KXUSDCNHAH  # auto 2026-12-27 relisted Financials hourly
+!KXUSDCZKAH  # auto 2026-12-27 relisted Financials hourly
