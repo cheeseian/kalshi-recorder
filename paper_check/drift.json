@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:55:43Z",
+ "updated": "2026-12-27T10:20:17Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -84,29 +84,57 @@
    "spec": 10.0,
    "pilot": 2.0,
    "note": "pilot_proposal.md: 2 contracts; the prospective spec scores 10"
+  },
+  {
+   "event": "KXBTCD-26DEC2617",
+   "item": "quote_source",
+   "spec": "1m candle at t: 0.02/0.03",
+   "pilot": "live orderbook: 0.02/0.03",
+   "note": "same prices"
+  },
+  {
+   "event": "KXBTCD-26DEC2617",
+   "item": "size_known",
+   "spec": 10.0,
+   "pilot": 2.0,
+   "note": "pilot_proposal.md: 2 contracts; the prospective spec scores 10"
+  },
+  {
+   "event": "KXETHD-26DEC2617",
+   "item": "quote_source",
+   "spec": "1m candle at t: 0.01/0.02",
+   "pilot": "live orderbook: 0.01/0.02",
+   "note": "same prices"
+  },
+  {
+   "event": "KXETHD-26DEC2617",
+   "item": "size_known",
+   "spec": 10.0,
+   "pilot": 2.0,
+   "note": "pilot_proposal.md: 2 contracts; the prospective spec scores 10"
   }
  ],
  "h146": {
   "counts": {
-   "quotes": 82,
+   "quotes": 105,
    "fair_mismatch": 0,
    "few_mids": 0,
-   "spec_bids": 2183,
-   "missing_cap": 992,
+   "spec_bids": 2676,
+   "missing_cap": 1180,
    "missing_veto": 0,
    "missing_cross": 0,
    "missing_other": 0,
    "stale_price": 691,
    "extra": 0,
-   "size_not_1": 46,
+   "size_not_1": 60,
    "inside_3d": 0,
    "max_bids_per_event": 8,
    "skipped_shard_max": 77,
    "skipped_book_max": 53,
    "not_placed_cap_max": 15,
-   "late_quotes": 13,
+   "late_quotes": 17,
    "missing_hours": 0,
-   "veto_unavailable": 5,
+   "veto_unavailable": 7,
    "worst_event": "KXBTCY-27JAN0100 at 2026-12-25T11:00:00Z"
   },
   "examples": {
