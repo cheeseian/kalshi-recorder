@@ -530,6 +530,16 @@ null
 null,
 null
 ],
+"KXJPKRVISIT":[
+0,
+null,
+null
+],
+"KXJPSHUNTO":[
+0,
+null,
+null
+],
 "KXKELLYGALLEGOFIRST":[
 0,
 null,
@@ -551,6 +561,11 @@ null,
 null
 ],
 "KXKR200":[
+0,
+null,
+null
+],
+"KXKRCPIYOY":[
 0,
 null,
 null
@@ -47445,6 +47460,12 @@ null
 "baseline",
 "Japan House of Councillors"
 ],
+"KXJPKRVISIT":[
+"Economics",
+"monthly",
+"2026-12-27T19:22:01Z",
+"South Korean visitors to Japan"
+],
 "KXJPM":[
 "Financials",
 "quarterly",
@@ -47516,6 +47537,12 @@ null
 "monthly",
 "baseline",
 "Will Japan\u2019s inflation rate be above Singapore\u2019s"
+],
+"KXJPSHUNTO":[
+"Economics",
+"annual",
+"2026-12-27T19:22:01Z",
+"Japan spring wage negotiations"
 ],
 "KXJPTRADEBAL":[
 "Economics",
@@ -48632,6 +48659,12 @@ null
 "one_off",
 "baseline",
 "Kroger Credit Card Spend"
+],
+"KXKRCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-27T19:22:01Z",
+"South Korea CPI inflation YoY"
 ],
 "KXKRISTERSSONANNOUNCEOUT":[
 "Politics",
