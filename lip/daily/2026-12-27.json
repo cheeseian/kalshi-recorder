@@ -1,22 +1,22 @@
 {
  "day": "2026-12-27",
- "runs": 8,
- "last_run": "2026-12-27T06:23:52Z",
+ "runs": 9,
+ "last_run": "2026-12-27T06:40:23Z",
  "active_max": 8090,
  "active_last": 6592,
  "usd_per_day_active_last": 136683.24,
  "by_class": {
   "thin_ladder": [
-   3644,
-   81634.12
+   3654,
+   82100.0
   ],
   "other": [
    2474,
    33319.22
   ],
   "ladder": [
-   474,
-   21729.9
+   464,
+   21264.02
   ]
  },
  "by_category": {
@@ -214,7 +214,7 @@
    21,
    1381.51,
    "Financials",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXTRUMPPHOTO",
