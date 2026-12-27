@@ -570,6 +570,11 @@ null
 null,
 null
 ],
+"KXKRCCSI":[
+0,
+null,
+null
+],
 "KXKRCPIYOY":[
 0,
 null,
@@ -796,6 +801,11 @@ null,
 null
 ],
 "KXRIPPLED":[
+0,
+null,
+null
+],
+"KXSEOULAPT":[
 0,
 null,
 null
@@ -48686,6 +48696,12 @@ null
 "baseline",
 "Kroger Credit Card Spend"
 ],
+"KXKRCCSI":[
+"Economics",
+"monthly",
+"2026-12-27T20:41:39Z",
+"South Korea consumer confidence"
+],
 "KXKRCPIYOY":[
 "Economics",
 "monthly",
@@ -84205,6 +84221,12 @@ null
 "custom",
 "baseline",
 "Senator visiting Syria"
+],
+"KXSEOULAPT":[
+"Economics",
+"monthly",
+"2026-12-27T20:41:39Z",
+"Seoul apartment prices MoM"
 ],
 "KXSEOULMAYOR":[
 "Elections",
