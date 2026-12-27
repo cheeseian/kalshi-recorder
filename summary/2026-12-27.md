@@ -1,12 +1,14 @@
 # Pilot daily summary 2026-12-27 (ET)
 
-Updated 2026-12-27T17:50:31Z. Mode: **DRY**.
+Updated 2026-12-27T18:00:34Z. Mode: **DRY**.
 
 ## H149 far-OTM 5pm maker NO
 
 - Kill: not triggered; rules {'realized<=-3.00': False, 'losing_fills>=3': False, 'fill_after_cancel_level': False}
 - Realized P&L (cumulative): $+0.00; losing fills 0/3; filled orders 0/40
-- At risk now: $0.00 of $3.96; live since None; duration over: None
+- At risk now: $3.84 of $3.96; live since None; duration over: None
+- KXBTCD-26DEC2717: S0 50177.92 sd 0.008359 target 50811.05 K 50999.99 (KXBTCD-26DEC2717-T50999.99) yes bid/ask 0.06/0.07 q 0.93 size 2.0 cancel level 50588.96 -> place 
+- KXETHD-26DEC2717: S0 1609.83 sd 0.009837 target 1633.76 K 1669.99 (KXETHD-26DEC2717-T1669.99) yes bid/ask None/0.01 q 0.99 size 2.0 cancel level 1639.91 -> place 
 
 ## H146 dump catcher
 
