@@ -1,28 +1,28 @@
 {
  "day": "2026-12-27",
- "runs": 23,
- "last_run": "2026-12-27T18:26:05Z",
+ "runs": 24,
+ "last_run": "2026-12-27T19:12:45Z",
  "active_max": 8090,
- "active_last": 6729,
- "usd_per_day_active_last": 140021.14,
+ "active_last": 6725,
+ "usd_per_day_active_last": 139992.56,
  "by_class": {
   "thin_ladder": [
-   3748,
-   83400.73
+   3753,
+   83649.45
   ],
   "other": [
-   2497,
-   33707.8
+   2496,
+   33700.65
   ],
   "ladder": [
-   484,
-   22912.61
+   476,
+   22642.46
   ]
  },
  "by_category": {
   "Entertainment": [
-   1219,
-   37133.83
+   1216,
+   37112.4
   ],
   "Politics": [
    381,
@@ -44,13 +44,13 @@
    1399,
    11633.11
   ],
-  "Sports": [
-   378,
-   6425.58
-  ],
   "Science and Technology": [
    364,
    6421.72
+  ],
+  "Sports": [
+   377,
+   6418.43
   ],
   "Crypto": [
    27,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   6169,
-   123588.64
+   6165,
+   123560.07
   ],
   "new_event": [
    557,
@@ -73,8 +73,8 @@
  },
  "by_frequency": {
   "custom": [
-   1282,
-   44438.29
+   1281,
+   44431.15
   ],
   "one_off": [
    3066,
@@ -85,8 +85,8 @@
    23818.34
   ],
   "monthly": [
-   1413,
-   23764.38
+   1410,
+   23742.95
   ],
   "annual": [
    449,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1135,
+ "new_programs_today": 1154,
  "vanished_today": 0,
  "top_series": [
   [
@@ -134,8 +134,8 @@
   ],
   [
    "KXYTVIEWSHIGH",
-   391,
-   3003.76,
+   388,
+   2982.33,
    "Entertainment",
    "thin_ladder"
   ],
