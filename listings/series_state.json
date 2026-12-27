@@ -505,6 +505,11 @@ null
 null,
 null
 ],
+"KXICNPASS":[
+0,
+null,
+null
+],
 "KXINX15M":[
 0,
 "2026-12-24",
@@ -566,6 +571,16 @@ null,
 null
 ],
 "KXKRCPIYOY":[
+0,
+null,
+null
+],
+"KXKRGDPQOQ":[
+0,
+null,
+null
+],
+"KXKRUNEMP":[
 0,
 null,
 null
@@ -681,6 +696,11 @@ null,
 null
 ],
 "KXNEARMINH":[
+0,
+null,
+null
+],
+"KXNFLWCSATURDAY":[
 0,
 null,
 null
@@ -44244,6 +44264,12 @@ null
 "baseline",
 "Will ICE be renamed?"
 ],
+"KXICNPASS":[
+"Economics",
+"monthly",
+"2026-12-27T20:22:09Z",
+"Incheon Airport international passengers"
+],
 "KXIDELECTIONLAW":[
 "Politics",
 "one_off",
@@ -48666,11 +48692,23 @@ null
 "2026-12-27T19:22:01Z",
 "South Korea CPI inflation YoY"
 ],
+"KXKRGDPQOQ":[
+"Economics",
+"quarterly",
+"2026-12-27T20:22:09Z",
+"South Korea real GDP growth QoQ"
+],
 "KXKRISTERSSONANNOUNCEOUT":[
 "Politics",
 "one_off",
 "baseline",
 "Ulf Kristersson out as Prime Minister of Sweden?"
+],
+"KXKRUNEMP":[
+"Economics",
+"monthly",
+"2026-12-27T20:22:09Z",
+"South Korea unemployment rate"
 ],
 "KXKS200A":[
 "Financials",
@@ -68963,6 +69001,12 @@ null
 "custom",
 "baseline",
 "Pro Football Game Viewership"
+],
+"KXNFLWCSATURDAY":[
+"Sports",
+"custom",
+"2026-12-27T20:22:09Z",
+"NFL Teams to Play on Wild Card Saturday"
 ],
 "KXNFLWEEKCOMPETE":[
 "Sports",
