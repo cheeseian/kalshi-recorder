@@ -640,6 +640,21 @@ null
 null,
 null
 ],
+"KXMYCPIYOY":[
+0,
+null,
+null
+],
+"KXMYGDPYOY":[
+0,
+null,
+null
+],
+"KXMYUNEMP":[
+0,
+null,
+null
+],
 "KXNASDAQ100U":[
 1,
 "2026-12-28",
@@ -1116,7 +1131,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1146,7 +1161,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1166,7 +1181,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1216,7 +1231,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1231,7 +1246,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1251,7 +1266,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1261,7 +1276,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1281,7 +1296,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1299,6 +1314,11 @@ null
 0,
 null,
 null
+],
+"KXVOTETRUMPIMPEACH":[
+1,
+"2026-12-28",
+"2026-12-28T16:25:34Z"
 ],
 "KXWINDSPEEDDAL":[
 0,
@@ -60292,6 +60312,18 @@ null
 "baseline",
 "Mexico international tourist arrivals"
 ],
+"KXMYCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-28T16:25:34Z",
+"Malaysia annual inflation"
+],
+"KXMYGDPYOY":[
+"Economics",
+"quarterly",
+"2026-12-28T16:25:34Z",
+"Malaysia real GDP growth YoY"
+],
 "KXMYSLADVANCE":[
 "Sports",
 "custom",
@@ -60333,6 +60365,12 @@ null
 "one_off",
 "baseline",
 "Claude Mythos release"
+],
+"KXMYUNEMP":[
+"Economics",
+"monthly",
+"2026-12-28T16:25:34Z",
+"Malaysia unemployment rate"
 ],
 "KXN225A":[
 "Financials",
@@ -102945,6 +102983,12 @@ null
 "one_off",
 "baseline",
 "Senate vote on a motion disapproving tariffs "
+],
+"KXVOTETRUMPIMPEACH":[
+"Politics",
+"one_off",
+"2026-12-28T16:25:34Z",
+"When will the House vote on impeaching Trump?"
 ],
 "KXVOTETULSI":[
 "Politics",
