@@ -46,12 +46,12 @@ null,
 null
 ],
 "KX10YRRATE15M":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX10YRRATEH":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
@@ -61,37 +61,37 @@ null,
 null
 ],
 "KX2YRRATE15M":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX2YRRATEH":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX30YRRATE15M":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX30YRRATEH":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX5YRRATE15M":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX5YRRATEH":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
 "KX7YRRATEH":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T08:35:10Z"
 ],
@@ -231,7 +231,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -406,7 +406,7 @@ null,
 null
 ],
 "KXCOPPER15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -501,6 +501,11 @@ null,
 null
 ],
 "KXDPZEARN":[
+0,
+null,
+null
+],
+"KXDROUGHTCOV":[
 0,
 null,
 null
@@ -641,7 +646,7 @@ null,
 null
 ],
 "KXGOLD15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -785,6 +790,11 @@ null
 null,
 null
 ],
+"KXJPFXINT":[
+0,
+null,
+null
+],
 "KXJPKRVISIT":[
 0,
 null,
@@ -890,6 +900,11 @@ null
 null,
 null
 ],
+"KXMEXICODROUGHT":[
+0,
+null,
+null
+],
 "KXMRVLEARN":[
 0,
 null,
@@ -966,7 +981,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1121,12 +1136,12 @@ null,
 null
 ],
 "KXPALLADIUM15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
 "KXPALLADIUMH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1146,12 +1161,12 @@ null,
 null
 ],
 "KXPLATINUM15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
 "KXPLATINUMH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1216,7 +1231,7 @@ null
 "baseline"
 ],
 "KXSILVER15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1611,7 +1626,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1631,7 +1646,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1651,7 +1666,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1661,7 +1676,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1691,12 +1706,12 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
 "KXUSDMXN15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1726,7 +1741,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1736,7 +1751,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1766,7 +1781,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1776,7 +1791,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1851,12 +1866,12 @@ null,
 null
 ],
 "KXWTI15M":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
 "KXWTIH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -28799,6 +28814,12 @@ null
 "baseline",
 "Corn Belt drought"
 ],
+"KXDROUGHTCOV":[
+"Climate and Weather",
+"monthly",
+"2026-12-28T22:56:38Z",
+"Mexico drought coverage"
+],
 "KXDROUGHTGA":[
 "Climate and Weather",
 "custom",
@@ -48395,6 +48416,12 @@ null
 "baseline",
 "Japan Inflation Rate YoY"
 ],
+"KXJPFXINT":[
+"Financials",
+"monthly",
+"2026-12-28T22:56:38Z",
+"Japan monthly FX intervention"
+],
 "KXJPHOCSECOND":[
 "Elections",
 "custom",
@@ -57238,6 +57265,12 @@ null
 "one_off",
 "baseline",
 "Who will win the 2nd-most seats in Mexico's Chamber of Deputies?"
+],
+"KXMEXICODROUGHT":[
+"Climate and Weather",
+"monthly",
+"2026-12-28T22:56:38Z",
+"Mexico drought coverage"
 ],
 "KXMEXICOPRES":[
 "Elections",
