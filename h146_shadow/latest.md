@@ -1,6 +1,6 @@
 # H146 paper shadow (monitoring, not a trial)
 
-Updated 2026-12-28T09:54:28Z; L2 processed through 2026-12-28T06:57:56Z (20 assets).
+Updated 2026-12-28T20:08:21Z; L2 processed through 2026-12-28T18:20:41Z (22 assets).
 
 - Entry fills: **0** (0 contracts); closed round trips 0 over 0 events; realized $+0.0000; mean None c/ct, 90% CI None
 - Hold-to-settlement markout None c/ct over 0 settled fills
@@ -16,4 +16,4 @@ Updated 2026-12-28T09:54:28Z; L2 processed through 2026-12-28T06:57:56Z (20 asse
 | 2026-12-25 | 24 | 21-28 | 0 | 0 | 4.94 | 0.85 | {} |
 | 2026-12-26 | 24 | 20-23 | 0 | 0 | 4.99 | 0.867 | {} |
 | 2026-12-27 | 24 | 19-22 | 0 | 0 | 4.92 | 0.866 | {} |
-| 2026-12-28 | 7 | 21-22 | 0 | 0 | 4.915 | 0.243 | {} |
+| 2026-12-28 | 19 | 18-22 | 0 | 0 | 4.915 | 0.621 | {} |
