@@ -1,22 +1,22 @@
 {
  "day": "2026-12-28",
- "runs": 24,
- "last_run": "2026-12-28T20:00:39Z",
+ "runs": 25,
+ "last_run": "2026-12-28T21:00:44Z",
  "active_max": 6813,
- "active_last": 6525,
- "usd_per_day_active_last": 131995.8,
+ "active_last": 6547,
+ "usd_per_day_active_last": 132828.9,
  "by_class": {
   "thin_ladder": [
-   3404,
-   70091.52
+   3402,
+   70006.47
   ],
   "other": [
-   2585,
-   37700.27
+   2598,
+   38310.84
   ],
   "ladder": [
-   536,
-   24204.01
+   547,
+   24511.59
   ]
  },
  "by_category": {
@@ -25,24 +25,24 @@
    27433.37
   ],
   "Politics": [
-   433,
-   25413.31
+   444,
+   25920.15
   ],
   "Financials": [
    1317,
    18681.36
   ],
   "Economics": [
-   985,
-   17987.07
+   988,
+   18031.75
   ],
   "Climate and Weather": [
    619,
    17202.4
   ],
   "Elections": [
-   1392,
-   11514.36
+   1400,
+   11795.94
   ],
   "Science and Technology": [
    357,
@@ -59,12 +59,12 @@
  },
  "by_description": {
   "series_lip": [
-   5950,
-   115342.67
+   5953,
+   115387.35
   ],
   "new_event": [
-   572,
-   16516.46
+   591,
+   17304.87
   ],
   "": [
    3,
@@ -73,16 +73,16 @@
  },
  "by_frequency": {
   "one_off": [
-   3047,
-   38828.6
+   3063,
+   39462.88
   ],
   "custom": [
-   1208,
-   36625.66
+   1211,
+   36779.78
   ],
   "monthly": [
-   1405,
-   24879.73
+   1408,
+   24924.41
   ],
   "weekly": [
    325,
@@ -104,7 +104,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1636,
+ "new_programs_today": 1669,
  "vanished_today": 136,
  "top_series": [
   [
@@ -147,7 +147,7 @@
    25,
    2560.77,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXGRAMMY",
