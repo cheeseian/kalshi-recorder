@@ -1410,6 +1410,11 @@ null
 null,
 null
 ],
+"KXTIMEWOTY":[
+0,
+null,
+null
+],
 "KXTKC":[
 0,
 null,
@@ -1761,7 +1766,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1786,6 +1791,11 @@ null
 "baseline"
 ],
 "KXUSUBI1000":[
+0,
+null,
+null
+],
+"KXVENDBENCHSCORE":[
 0,
 null,
 null
@@ -93529,6 +93539,12 @@ null
 "baseline",
 "times person of the year a woman?"
 ],
+"KXTIMEWOTY":[
+"Entertainment",
+"annual",
+"2026-12-28T20:56:41Z",
+"TIME's Women of the Year"
+],
 "KXTIMORPRES":[
 "Elections",
 "one_off",
@@ -102984,6 +103000,12 @@ null
 "one_off",
 "baseline",
 "Velo Point of Sale Growth"
+],
+"KXVENDBENCHSCORE":[
+"Science and Technology",
+"custom",
+"2026-12-28T20:56:41Z",
+"Highest Vending-Bench 3 AI score"
 ],
 "KXVENEZAMB":[
 "Politics",
