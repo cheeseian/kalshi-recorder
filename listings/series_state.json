@@ -160,6 +160,11 @@ null
 null,
 null
 ],
+"KXBEARSSTADIUM":[
+0,
+null,
+null
+],
 "KXBIGGESTQUAKEH":[
 0,
 null,
@@ -186,6 +191,11 @@ null,
 null
 ],
 "KXBNBMINH":[
+0,
+null,
+null
+],
+"KXBOSSNOWWIN":[
 0,
 null,
 null
@@ -260,6 +270,11 @@ null
 "2026-12-28",
 "baseline"
 ],
+"KXCABCONFIRMYEAR":[
+0,
+null,
+null
+],
 "KXCAPHONEBAN":[
 0,
 null,
@@ -300,7 +315,22 @@ null
 null,
 null
 ],
+"KXCHINAAILAW":[
+0,
+null,
+null
+],
 "KXCHINARAREBAN":[
+0,
+null,
+null
+],
+"KXCHISHUTDOWN":[
+0,
+null,
+null
+],
+"KXCHISNOWWIN":[
 0,
 null,
 null
@@ -329,6 +359,11 @@ null
 1,
 "2026-12-28",
 "baseline"
+],
+"KXDENSNOWWIN":[
+0,
+null,
+null
 ],
 "KXDJI":[
 0,
@@ -381,6 +416,16 @@ null,
 null
 ],
 "KXDOTD":[
+0,
+null,
+null
+],
+"KXEMBJ":[
+0,
+null,
+null
+],
+"KXEMBJA":[
 0,
 null,
 null
@@ -455,6 +500,31 @@ null
 null,
 null
 ],
+"KXFAODG":[
+0,
+null,
+null
+],
+"KXFLCOUNTYMERGER":[
+0,
+null,
+null
+],
+"KXFRESHDEMNOM":[
+0,
+null,
+null
+],
+"KXFRESHDEMRUN":[
+0,
+null,
+null
+],
+"KXGADCTAXPAUSE":[
+0,
+null,
+null
+],
 "KXGBPUSD":[
 0,
 null,
@@ -495,6 +565,11 @@ null
 null,
 null
 ],
+"KXGREECENOCONFVOTE":[
+0,
+null,
+null
+],
 "KXH5N1MEX":[
 0,
 null,
@@ -511,6 +586,11 @@ null,
 null
 ],
 "KXHIGHNYD":[
+0,
+null,
+null
+],
+"KXHOUSERULEFAIL":[
 0,
 null,
 null
@@ -550,6 +630,21 @@ null
 null,
 null
 ],
+"KXIDGDPYOY":[
+0,
+null,
+null
+],
+"KXIDTRADE":[
+0,
+null,
+null
+],
+"KXIDUE":[
+0,
+null,
+null
+],
 "KXINX15M":[
 1,
 "2026-12-28",
@@ -575,6 +670,11 @@ null
 null,
 null
 ],
+"KXJAPANBUDGET":[
+0,
+null,
+null
+],
 "KXJPKRVISIT":[
 0,
 null,
@@ -586,6 +686,11 @@ null,
 null
 ],
 "KXKELLYGALLEGOFIRST":[
+0,
+null,
+null
+],
+"KXKIDSDUTYCARE":[
 0,
 null,
 null
@@ -775,6 +880,16 @@ null
 null,
 null
 ],
+"KXNEWSOMBUTTIGIEGFIRST":[
+0,
+null,
+null
+],
+"KXNEXTPSOELEADER":[
+0,
+null,
+null
+],
 "KXNFLWCSATURDAY":[
 0,
 null,
@@ -815,12 +930,22 @@ null
 null,
 null
 ],
+"KXNYCSNOWWIN":[
+0,
+null,
+null
+],
 "KXNZDUSDAH":[
 0,
 null,
 null
 ],
 "KXORHEALTHBALLOT":[
+0,
+null,
+null
+],
+"KXOSSOFFWARNOCKFIRST":[
 0,
 null,
 null
@@ -836,6 +961,11 @@ null
 "baseline"
 ],
 "KXPGSUSM":[
+0,
+null,
+null
+],
+"KXPHILSNOWWIN":[
 0,
 null,
 null
@@ -865,6 +995,11 @@ null
 null,
 null
 ],
+"KXRAINNYD":[
+0,
+null,
+null
+],
 "KXRAINSLCM":[
 0,
 null,
@@ -876,6 +1011,16 @@ null,
 null
 ],
 "KXRIPPLED":[
+0,
+null,
+null
+],
+"KXSEASNOWWIN":[
+0,
+null,
+null
+],
+"KXSENATECONFYEAR":[
 0,
 null,
 null
@@ -921,6 +1066,11 @@ null,
 null
 ],
 "KXSNAPELECTIONMYS":[
+0,
+null,
+null
+],
+"KXSNOWNYD":[
 0,
 null,
 null
@@ -975,6 +1125,11 @@ null
 "2026-12-28",
 "baseline"
 ],
+"KXSOMALIAREMITBAN":[
+0,
+null,
+null
+],
 "KXSPCXLA":[
 0,
 null,
@@ -991,6 +1146,11 @@ null,
 null
 ],
 "KXSTRATTONSNOW":[
+0,
+null,
+null
+],
+"KXSURVPRICESTATES":[
 0,
 null,
 null
@@ -1095,6 +1255,11 @@ null
 null,
 null
 ],
+"KXTNMEDMARIJUANA":[
+0,
+null,
+null
+],
 "KXTON":[
 0,
 null,
@@ -1175,7 +1340,17 @@ null
 null,
 null
 ],
+"KXTXICEREVOKE":[
+0,
+null,
+null
+],
 "KXUKBEVSHARE":[
+0,
+null,
+null
+],
+"KXUKLABOURSEATS":[
 0,
 null,
 null
@@ -1406,6 +1581,11 @@ null
 "baseline"
 ],
 "KXUSUBI1000":[
+0,
+null,
+null
+],
+"KXVOTEGREECE":[
 0,
 null,
 null
@@ -14147,6 +14327,12 @@ null
 "baseline",
 "Bloom Energy 10-Q/10-K filing date"
 ],
+"KXBEARSSTADIUM":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Chicago Bears stadium deal"
+],
 "KXBEASTGAMES":[
 "Sports",
 "one_off",
@@ -16060,6 +16246,12 @@ null
 "monthly",
 "baseline",
 "Boston Snow Monthly"
+],
+"KXBOSSNOWWIN":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"Boston winter snowfall"
 ],
 "KXBOSSNOWXMAS":[
 "Climate and Weather",
@@ -18250,6 +18442,12 @@ null
 "one_off",
 "baseline",
 "Senate Cabinet confirmation"
+],
+"KXCABCONFIRMYEAR":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"How many Cabinet nominations will the Senate confirm?"
 ],
 "KXCABCOUNT":[
 "Politics",
@@ -20891,6 +21089,12 @@ null
 "baseline",
 "China's AI Export Controls"
 ],
+"KXCHINAAILAW":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"China artificial intelligence law"
+],
 "KXCHINAANNOUNCE":[
 "Politics",
 "one_off",
@@ -21101,11 +21305,23 @@ null
 "baseline",
 "China Industrial Production YoY"
 ],
+"KXCHISHUTDOWN":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Chicago government shutdown"
+],
 "KXCHISNOWM":[
 "Climate and Weather",
 "monthly",
 "baseline",
 "Chicago Snowfall Monthly"
+],
+"KXCHISNOWWIN":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"Chicago winter snowfall"
 ],
 "KXCHISNOWXMAS":[
 "Climate and Weather",
@@ -26393,6 +26609,12 @@ null
 "baseline",
 "Denver monthly snow"
 ],
+"KXDENSNOWWIN":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"Denver winter snowfall"
+],
 "KXDENSNOWXMAS":[
 "Climate and Weather",
 "one_off",
@@ -31277,6 +31499,18 @@ null
 "baseline",
 "US embassies"
 ],
+"KXEMBJ":[
+"Financials",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Embraer KPI"
+],
+"KXEMBJA":[
+"Financials",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Embraer Annual KPI"
+],
 "KXEMERCUTS":[
 "Economics",
 "custom",
@@ -34397,6 +34631,12 @@ null
 "baseline",
 "Anthony Fantano review"
 ],
+"KXFAODG":[
+"Elections",
+"one_off",
+"2026-12-28T18:25:49Z",
+"FAO Director-General election winner"
+],
 "KXFAOFPI":[
 "Economics",
 "monthly",
@@ -36071,6 +36311,12 @@ null
 "baseline",
 "Florida Chief Financial Officer winner"
 ],
+"KXFLCOUNTYMERGER":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Will Florida approve a county merger?"
+],
 "KXFLDATACENTERS":[
 "Science and Technology",
 "one_off",
@@ -36755,6 +37001,18 @@ null
 "baseline",
 "Will anyone win the French presidential election in the first round?"
 ],
+"KXFRESHDEMNOM":[
+"Elections",
+"custom",
+"2026-12-28T18:25:49Z",
+"First-term senator wins the Democratic presidential nomination"
+],
+"KXFRESHDEMRUN":[
+"Elections",
+"one_off",
+"2026-12-28T18:25:49Z",
+"First-term senator runs for Democratic presidential nomination"
+],
 "KXFREYMENTION":[
 "Mentions",
 "one_off",
@@ -37396,6 +37654,12 @@ null
 "one_off",
 "baseline",
 "Georgia data center count"
+],
+"KXGADCTAXPAUSE":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Will Georgia enact a cutoff for new data center tax breaks?"
 ],
 "KXGADOVMATCHUP":[
 "Elections",
@@ -40871,6 +41135,12 @@ null
 "baseline",
 "Who will Trump nominate as U.S. Ambassador to Greece?"
 ],
+"KXGREECENOCONFVOTE":[
+"Elections",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Greek Parliament no-confidence vote"
+],
 "KXGREECEPARLI":[
 "Elections",
 "one_off",
@@ -43445,6 +43715,12 @@ null
 "baseline",
 "House Race Winner?"
 ],
+"KXHOUSERULEFAIL":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Failed House special rule votes"
+],
 "KXHOUSERUNOFFMOVD":[
 "Elections",
 "one_off",
@@ -44525,6 +44801,12 @@ null
 "baseline",
 "Will Indonesia enact a revised elections law?"
 ],
+"KXIDGDPYOY":[
+"Economics",
+"quarterly",
+"2026-12-28T18:25:49Z",
+"Indonesia real GDP growth YoY"
+],
 "KXIDGROUNDWATER":[
 "Politics",
 "one_off",
@@ -44602,6 +44884,18 @@ null
 "one_off",
 "baseline",
 "Indonesia regional officials' term extension"
+],
+"KXIDTRADE":[
+"Economics",
+"monthly",
+"2026-12-28T18:25:49Z",
+"Indonesia trade balance"
+],
+"KXIDUE":[
+"Economics",
+"quarterly",
+"2026-12-28T18:25:49Z",
+"Indonesia unemployment rate"
 ],
 "KXIEAOIL":[
 "Financials",
@@ -47057,6 +47351,12 @@ null
 "baseline",
 "Who will place 3rd in the Japan snap election?"
 ],
+"KXJAPANBUDGET":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"When will Japan pass its budget?"
+],
 "KXJAPANCRA172SEATS":[
 "Elections",
 "one_off",
@@ -48406,6 +48706,12 @@ null
 "one_off",
 "baseline",
 "Kids Safety Act"
+],
+"KXKIDSDUTYCARE":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Federal duty of care for kids online"
 ],
 "KXKILAUEA":[
 "Climate and Weather",
@@ -66425,6 +66731,12 @@ null
 "baseline",
 "News Nation"
 ],
+"KXNEWSOMBUTTIGIEGFIRST":[
+"Elections",
+"custom",
+"2026-12-28T18:25:49Z",
+"2028 presidential run: Newsom or Buttigieg first?"
+],
 "KXNEWSOMENDORSE":[
 "Elections",
 "one_off",
@@ -67030,6 +67342,12 @@ null
 "one_off",
 "baseline",
 "Next permanent White House Press Secretary"
+],
+"KXNEXTPSOELEADER":[
+"Elections",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Next PSOE Secretary-General announcement"
 ],
 "KXNEXTRACINGHEAD":[
 "Sports",
@@ -71915,6 +72233,12 @@ null
 "baseline",
 "NYC Snowfall monthly"
 ],
+"KXNYCSNOWWIN":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"NYC winter snowfall"
+],
 "KXNYCSNOWXMAS":[
 "Climate and Weather",
 "one_off",
@@ -73594,6 +73918,12 @@ null
 "one_off",
 "baseline",
 "Jon Ossoff announces presidential run by...?"
+],
+"KXOSSOFFWARNOCKFIRST":[
+"Elections",
+"custom",
+"2026-12-28T18:25:49Z",
+"2028 presidential run: Ossoff or Warnock first?"
 ],
 "KXOSSPEND":[
 "Science and Technology",
@@ -75538,6 +75868,12 @@ null
 "monthly",
 "baseline",
 "Philadelphia Monthly Snow"
+],
+"KXPHILSNOWWIN":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"Philadelphia winter snowfall"
 ],
 "KXPHKLGAME":[
 "Sports",
@@ -78454,6 +78790,12 @@ null
 "weekly",
 "baseline",
 "How much will it rain in NYC this week? "
+],
+"KXRAINNYD":[
+"Climate and Weather",
+"custom",
+"2026-12-28T18:25:49Z",
+"Rain on New Year's Day"
 ],
 "KXRAINNYE":[
 "Climate and Weather",
@@ -83423,6 +83765,12 @@ null
 "baseline",
 "Seattle Snowfall Monthly"
 ],
+"KXSEASNOWWIN":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"Seattle winter snowfall"
+],
 "KXSEATTLEMAYORMOV":[
 "Elections",
 "one_off",
@@ -83902,6 +84250,12 @@ null
 "one_off",
 "baseline",
 "Who will the Senate confirm?"
+],
+"KXSENATECONFYEAR":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Nominees confirmed by the Senate"
 ],
 "KXSENATECOR":[
 "Elections",
@@ -86333,6 +86687,12 @@ null
 "baseline",
 "SNOW IN NYC"
 ],
+"KXSNOWNYD":[
+"Climate and Weather",
+"annual",
+"2026-12-28T18:25:49Z",
+"Snow on New Year's Day"
+],
 "KXSNOWNYE":[
 "Climate and Weather",
 "annual",
@@ -86854,6 +87214,12 @@ null
 "one_off",
 "baseline",
 "SOL transaction count"
+],
+"KXSOMALIAREMITBAN":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Will Trump sign an executive order banning U.S. remittances to Somalia?"
 ],
 "KXSOMALILANDHOUSE":[
 "Elections",
@@ -90395,6 +90761,12 @@ null
 "baseline",
 "Surveillance pricing restrictions"
 ],
+"KXSURVPRICESTATES":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Which states will ban surveillance pricing?"
+],
 "KXSUSPENDGASTAX":[
 "Politics",
 "one_off",
@@ -92908,6 +93280,12 @@ null
 "one_off",
 "baseline",
 "TNF Mention"
+],
+"KXTNMEDMARIJUANA":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Tennessee medical cannabis legalization"
 ],
 "KXTNOTE":[
 "Financials",
@@ -97139,6 +97517,12 @@ null
 "baseline",
 "How many Texas House seats will Democrats win?"
 ],
+"KXTXICEREVOKE":[
+"Politics",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Will Hinojosa revoke Abbott's ICE cooperation order?"
+],
 "KXTXINCOMETAX":[
 "Politics",
 "one_off",
@@ -98896,6 +99280,12 @@ null
 "one_off",
 "baseline",
 "UK labour deputy election"
+],
+"KXUKLABOURSEATS":[
+"Elections",
+"one_off",
+"2026-12-28T18:25:49Z",
+"UK general election Labour seats"
 ],
 "KXUKMORTAPP":[
 "Economics",
@@ -102892,6 +103282,12 @@ null
 "one_off",
 "baseline",
 "Vote percentages in US general elections"
+],
+"KXVOTEGREECE":[
+"Elections",
+"one_off",
+"2026-12-28T18:25:49Z",
+"Greek parliamentary election party vote share"
 ],
 "KXVOTEGREER":[
 "Politics",
