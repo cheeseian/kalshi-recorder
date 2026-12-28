@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:24:24Z",
+ "updated": "2026-12-28T20:23:11Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -144,10 +144,10 @@
  ],
  "h146": {
   "counts": {
-   "quotes": 133,
+   "quotes": 144,
    "fair_mismatch": 0,
    "few_mids": 0,
-   "spec_bids": 3304,
+   "spec_bids": 3529,
    "missing_cross": 0,
    "missing_other": 0,
    "stale_price": 691,
@@ -156,21 +156,21 @@
    "inside_3d": 0,
    "max_bids_per_event": 9,
    "skipped_shard_max": 77,
-   "skipped_book_max": 53,
+   "skipped_book_max": 54,
    "not_placed_cap_max": 15,
-   "late_quotes": 21,
+   "late_quotes": 22,
    "missing_hours": 0,
-   "veto_unavailable": 9,
+   "veto_unavailable": 11,
    "approved_veto": 0,
-   "approved_cap": 1426,
-   "approved_cap_per_hour_mean": 10.72,
+   "approved_cap": 1506,
+   "approved_cap_per_hour_mean": 10.46,
    "approved_cap_per_hour_max": 15,
-   "approved_half_size": 89,
-   "approved_quote_gap_rows": 61,
-   "approved_quote_gap_differ": 15,
-   "approved_quote_gap_mean_c": 0.231,
+   "approved_half_size": 99,
+   "approved_quote_gap_rows": 264,
+   "approved_quote_gap_differ": 68,
+   "approved_quote_gap_mean_c": 0.119,
    "approved_quote_gap_max_c": 3.0,
-   "approved_quote_gap_bid_changes": 0,
+   "approved_quote_gap_bid_changes": 1,
    "worst_event": "KXBTCY-27JAN0100 at 2026-12-27T17:00:00Z"
   },
   "examples": {
@@ -194,6 +194,9 @@
     "KXBTCY-27JAN0100-B42500 no spec 0.49 resting 0.50 2026-12-23T18:00:00Z",
     "KXETHY-27JAN0100-B1875 no spec 0.70 resting 0.69 2026-12-23T18:00:00Z",
     "KXETHY-27JAN0100-B1375 yes spec 0.15 resting 0.14 2026-12-23T18:00:00Z"
+   ],
+   "approved_quote_gap": [
+    "KXETHMINY-27JAN01-1250 2026-12-28T17:00:00Z live mid 0.04 candle mid 0.045: bids {'yes': None, 'no': 0.71} vs {'yes': None, 'no': 0.7}"
    ]
   }
  }
