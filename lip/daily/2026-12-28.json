@@ -1,32 +1,32 @@
 {
  "day": "2026-12-28",
- "runs": 5,
- "last_run": "2026-12-28T03:27:24Z",
- "active_max": 6806,
- "active_last": 6806,
- "usd_per_day_active_last": 142184.75,
+ "runs": 6,
+ "last_run": "2026-12-28T04:27:32Z",
+ "active_max": 6813,
+ "active_last": 6813,
+ "usd_per_day_active_last": 142740.04,
  "by_class": {
   "thin_ladder": [
-   3781,
-   85279.36
+   3771,
+   84764.49
   ],
   "other": [
-   2541,
-   35194.75
+   2545,
+   35339.0
   ],
   "ladder": [
-   484,
-   21710.65
+   497,
+   22636.54
   ]
  },
  "by_category": {
   "Entertainment": [
    1216,
-   37125.54
+   37138.96
   ],
   "Politics": [
-   421,
-   24370.94
+   428,
+   24912.81
   ],
   "Financials": [
    1344,
@@ -59,16 +59,16 @@
  },
  "by_description": {
   "series_lip": [
-   6226,
-   125169.12
+   6231,
+   125609.78
   ],
   "new_event": [
    577,
    16892.59
   ],
   "": [
-   3,
-   123.04
+   5,
+   237.67
   ]
  },
  "by_frequency": {
@@ -77,16 +77,16 @@
    44639.55
   ],
   "one_off": [
-   3067,
-   38874.92
+   3071,
+   39019.18
   ],
   "monthly": [
    1442,
-   24384.08
+   24397.5
   ],
   "weekly": [
-   442,
-   23818.34
+   445,
+   24215.95
   ],
   "annual": [
    491,
@@ -127,15 +127,15 @@
   ],
   [
    "KXHORMUZWEEKLY",
-   36,
-   3584.86,
+   37,
+   3717.4,
    "Politics",
    "thin_ladder"
   ],
   [
    "KXYTVIEWSHIGH",
    388,
-   2995.47,
+   3008.89,
    "Entertainment",
    "thin_ladder"
   ],
@@ -169,10 +169,17 @@
   ],
   [
    "KXBABELMANDEBWEEKLY",
-   24,
-   2389.88,
+   25,
+   2522.42,
    "Politics",
    "ladder"
+  ],
+  [
+   "KXSUEZWEEKLY",
+   23,
+   2323.31,
+   "Politics",
+   "thin_ladder"
   ],
   [
    "KXRPRESPRIMARY",
@@ -180,13 +187,6 @@
    2257.54,
    "Elections",
    "other"
-  ],
-  [
-   "KXSUEZWEEKLY",
-   22,
-   2190.78,
-   "Politics",
-   "thin_ladder"
   ],
   [
    "KXPANAMAWEEKLY",
@@ -228,7 +228,7 @@
    12,
    1196.63,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXPRECIPNIGHTSWEEKENDS",
