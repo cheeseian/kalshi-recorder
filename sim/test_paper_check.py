@@ -251,14 +251,43 @@ def test_h146_drift_counts():
            _quote(H + 7200, [dict(m1, fair=0.43, mids=[0.43] * 6), m2, dict(ticker=f"{ev}-B3", event=ev, days=7, fair=0.13,
                                                                                     mids=[0.1, 0.13, 0.2], bids={})], cap=2)]
     c, ex = P.h146_drift(evs)
-    assert c["quotes"] == 3 and c["fair_mismatch"] == 0 and c["missing_veto"] == 3
-    assert c["stale_price"] == 4 and c["size_not_1"] == 1 and c["max_bids_per_event"] == 3
-    assert c["missing_cap"] == 0 and c["extra"] == 0
+    assert c["quotes"] == 3 and c["fair_mismatch"] == 0 and c["approved_veto"] == 3
+    assert c["stale_price"] == 4 and c["size_not_1"] == 0 and c["approved_half_size"] == 1 and c["max_bids_per_event"] == 3
+    assert c["approved_cap"] == 0 and c["extra"] == 0
+    assert "missing_veto" not in c and "missing_cap" not in c          # approved deviations are not drift
     assert P.spec_bids(0.40) == {"yes": 0.15, "no": 0.35} and P.spec_bids(0.02)["yes"] is None
     c3, _ = P.h146_drift([_quote(H, [dict(m2, bids={"no": "0.73 (model unavailable: no veto)"})], cap=1)])
-    assert c3["missing_veto"] == 0 and c3["missing_cap"] == 1
+    assert c3["approved_veto"] == 0 and c3["approved_cap"] == 1
     c2, _ = P.h146_drift([_quote(H, [dict(m1, fair=0.30)]), _quote(H + 3 * 3600, [m1])])
     assert c2["fair_mismatch"] == 1 and c2["missing_hours"] == 2 and c2["missing_other"] == 3
+
+
+def test_h146_approved_deviations_not_drift():
+    """Approved deviations (pilot proposal): 0.5 above 60c, the DVOL veto and the $5 cap are counted under approved_*,
+    a size the proposal does not allow stays drift; the runner's cap note is used when the quote carries cap_order;
+    the live-vs-candle quote gap is measured from candle_mid_h / fair_candle."""
+    H = 1798300800.0
+    ev = "KXBTCY-27JAN0100"
+    m1 = dict(ticker=f"{ev}-B1", event=ev, days=7.0, fair=0.40, mids=[0.4] * 5 + [0.41], candle_mid_h=0.39, fair_candle=0.40,
+              bids={"yes": "0.15 (model 0.3) not placed: $5.00 cap", "no": "0.35 (model 0.6)"})
+    m2 = dict(ticker=f"{ev}-B2", event=ev, days=7.0, fair=0.13, mids=[0.13] * 6, candle_mid_h=0.13, fair_candle=0.13,
+              bids={"yes": "below 10c", "no": "0.62 (model 0.8)"})
+    m3 = dict(ticker=f"{ev}-B3", event=ev, days=7.0, fair=0.449, mids=[0.449] * 6, candle_mid_h=0.46, fair_candle=0.451,
+              bids={"yes": "0.19 (model 0.5)", "no": "0.30 (model 0.5)"})
+    q = dict(_quote(H, [m1, m2, m3], cap=1), cap_order="longest-dated first, then cheaper")
+    evs = [_place("b", m1["ticker"], ev, "no", 0.35, at=H + 60), _place("c", m2["ticker"], ev, "no", 0.62, n=0.5, at=H + 60),
+           _place("d", m2["ticker"], ev, "no", 0.62, n=0.25, at=H + 61), q]
+    c, ex = P.h146_drift(evs)
+    assert c["approved_half_size"] == 1 and c["size_not_1"] == 1          # 0.25 is not in the proposal: still drift
+    # m1 YES is the cap miss (note); m3's two missing bids have no cap note -> missing_other, not cap
+    assert c["approved_cap"] == 1 and c["missing_other"] == 2
+    assert c["approved_cap_per_hour_mean"] == 1 and c["approved_cap_per_hour_max"] == 1
+    assert c["approved_quote_gap_rows"] == 3 and c["approved_quote_gap_differ"] == 2
+    assert c["approved_quote_gap_max_c"] == pytest.approx(2.0, abs=0.01)
+    assert c["approved_quote_gap_bid_changes"] == 2 and "approved_quote_gap" in ex   # 0.449 -> 0.451: YES 19->20c, NO 30->29c
+    # an old-style quote (no cap_order): any missing bid in an hour with cap misses counts as cap, as before
+    c_old, _ = P.h146_drift([_place("b", m1["ticker"], ev, "no", 0.35, at=H + 60), _quote(H, [m1, m3], cap=1)])
+    assert c_old["approved_cap"] == 3 and c_old["missing_other"] == 0
 
 
 def test_runway_and_daily_upsert(tmp_path):

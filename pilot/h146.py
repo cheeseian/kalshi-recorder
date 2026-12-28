@@ -12,6 +12,16 @@ no bids stay or go up anywhere in the event until it is closed; bids on several 
 max(fair_now - 5c, entry + 3c), sold at the bid after 24 h. Size 1 (0.5 when price > 60c). Cap $5 at risk.
 Kill: realized <= -$2.50, one event < -$1.50, mean realized < -5c/ct after 15 fills, or < 30% of strict
 print-throughs at our price filled us (evaluated from PT_MIN events on). Duration: 3 weeks or 40 fills.
+
+Approved deviations from prospective_spec.md (the pilot proposal Ian approved on 2026-12-23, "H146: your proposed pilot,
+at most $5 at risk", says otherwise; see pilot/README.md):
+- size: "1 contract per fill, or fractional (0.5) when the price is > 60c" (pilot_proposal.md, Size); the spec scores 1.
+- DVOL veto: "The DVOL lognormal (terminal) and driftless barrier (touch) models ... serve only as a veto ... skip a bid
+  when the model puts the side's fair below the bid price + 5c" (pilot_proposal.md, Rule); the spec has no veto.
+- $5 cap: "Max $5 at risk across all open bids and positions" (pilot_proposal.md, Size); the spec has no cap and defines
+  no priority among bids, so the runner keeps longest-dated first, then cheaper (CAP_ORDER).
+- quote at H: the live book (/markets) at H + 1 min, where the spec uses the recorded L2 book (candle fallback). Each
+  quote row also logs the hour-H candle mid (candle_mid_h) and the fair it would give (fair_candle) to measure the gap.
 """
 import datetime as dt
 import math
@@ -89,8 +99,18 @@ def bid_prices(fair):
     return (y if y >= MIN_PRICE - 1e-9 else None), (n if n >= MIN_PRICE - 1e-9 else None)
 
 
+HALF_SIZE_ABOVE = 0.60       # pilot_proposal.md: "1 contract per fill, or fractional (0.5) when the price is > 60c"
+CAP_ORDER = "longest-dated first, then cheaper"   # the spec defines no priority (it has no cap); see README
+
+
 def size_for(price):
-    return 0.5 if price > 0.60 + 1e-9 else 1.0
+    """Pilot proposal size (approved deviation from the spec's 1 contract): 1, or 0.5 when the price is > 60c."""
+    return 0.5 if price > HALF_SIZE_ABOVE + 1e-9 else 1.0
+
+
+def cap_key(c):
+    """Order in which candidates are kept under the $5 cap: longest-dated first (14+ d earned most), then cheaper."""
+    return (-c["days"], c["price"])
 
 
 def exit_price(side_fair, entry):
@@ -212,7 +232,12 @@ class H146:
         mids = asof_mids(cs, hours)
         yb, ya = (float(m.get("yes_bid_dollars") or 0) or None), (float(m.get("yes_ask_dollars") or 0) or None)
         mids.append(valid_mid(yb, ya))            # hour H: the book standing now (its candle may not be out yet)
-        return fair_from(mids), mids
+        # logged only (accepted deviation, live book vs the spec's recorded book): the hour-H candle's mid when that
+        # candle is already out, and the fair it would give in place of the live book
+        ch = next((c for c in cs if c.get("end_period_ts") == hour), None)
+        cmid = valid_mid(*candle_ba(ch)) if ch else None
+        fair_c = fair_from(mids[:-1] + [cmid]) if ch else None
+        return fair_from(mids), mids, cmid, fair_c
 
     def conflicts(self):
         """Markets where the account holds a non-pilot position or non-pilot resting order: never traded."""
@@ -251,7 +276,7 @@ class H146:
         open_events = {self.ledger.meta.get(t, {}).get("event") or t.rsplit("-", 1)[0] for t in book["open"]}
         recent_fill = {f["ticker"] for f in book["entry_fills"].values() if f["ts"] and now - f["ts"] < 86400}
         stop_new = self.kill_reason or (self.tr.stopped and "global STOP") or self.duration_over(now)
-        rows, cands, eligible = [], [], {}
+        rows, cands, eligible, note_rows = [], [], {}, {}
         skipped = {"shard": 0, "days": 0, "book": 0, "mids": 0, "conflict": 0}
         for m in ms:
             tk = m["ticker"]
@@ -268,7 +293,7 @@ class H146:
             if tk in conflict:
                 skipped["conflict"] += 1; continue
             try:
-                f, mids = self.fair(m, hour)
+                f, mids, cmid, fair_c = self.fair(m, hour)
             except Exception as e:  # noqa: BLE001
                 self.store.log("error", where="h146 candles", pilot=P, ticker=tk, error=repr(e)[:200])
                 continue
@@ -285,7 +310,9 @@ class H146:
             yb_p, nb_p = bid_prices(f)
             row = dict(ticker=tk, event=m["event_ticker"], days=round(days, 2), yes_bid=yb, yes_ask=ya,
                        mids=[None if x is None else round(x, 4) for x in mids], fair=round(f, 4),
-                       model_yes=None if pm is None else round(pm, 4), bids={})
+                       model_yes=None if pm is None else round(pm, 4), bids={},
+                       candle_mid_h=None if cmid is None else round(cmid, 4),
+                       fair_candle=None if fair_c is None else round(fair_c, 4))
             for side, price in (("yes", yb_p), ("no", nb_p)):
                 if price is None:
                     row["bids"][side] = "below 10c"; continue
@@ -303,6 +330,7 @@ class H146:
                 if m["event_ticker"] in open_events:
                     row["bids"][side] = f"{price:.2f} blocked: open position in event"; continue
                 row["bids"][side] = f"{price:.2f} ({veto_note})"
+                note_rows[tk] = row
                 cands.append(dict(ticker=tk, event=m["event_ticker"], side=side, price=price, fair=f, days=days,
                                   shard=m.get("exchange_index"), size=size_for(price)))
             rows.append(row)
@@ -310,7 +338,7 @@ class H146:
         kept = self.reconcile(cands, eligible, stop_new)
         placed = []
         if not stop_new:
-            cands.sort(key=lambda c: (-c["days"], c["price"]))      # longest-dated first (14+ d earned most), then cheaper
+            cands.sort(key=cap_key)
             for c in cands:
                 if (c["ticker"], c["side"]) in kept:
                     continue
@@ -320,7 +348,8 @@ class H146:
                                    reason=f"shard {c['shard']} free cash {free.get(c['shard'], 0.0):.2f} < {cost:.2f}")
                     continue
                 if self.ledger.at_risk(P) + cost > CAP[P] + 1e-9:
-                    continue                                       # cap reached: logged once below
+                    note_rows[c["ticker"]]["bids"][c["side"]] += f" not placed: ${CAP[P]:.2f} cap"
+                    continue                                       # cap reached: counted once below
                 o = self.tr.place(P, "entry", c["ticker"], c["event"], c["side"], "buy", c["price"], c["size"],
                                   post_only=True, shard=c["shard"], meta=dict(fair=c["fair"], hour=hour))
                 if o:
@@ -331,7 +360,7 @@ class H146:
                     not any(self.ledger.orders[x]["ticker"] == c["ticker"] and self.ledger.orders[x]["side"] == c["side"] for x in placed))
         self.store.log("h146_quote", pilot=P, hour=iso(hour), n_universe=len(ms), skipped=skipped, n_eligible=len(eligible),
                        n_candidates=len(cands), kept=len(kept), placed=len(placed), not_placed_cap=n_cap if not stop_new else 0,
-                       at_risk=round(self.ledger.at_risk(P), 4), cap=CAP[P], stop_new=stop_new, spot_dvol=coin_in, markets=rows)
+                       at_risk=round(self.ledger.at_risk(P), 4), cap=CAP[P], cap_order=CAP_ORDER, stop_new=stop_new, spot_dvol=coin_in, markets=rows)
 
     def reconcile(self, cands, eligible, stop_new):
         """Hourly re-quote of the resting entry bids (prospective_spec.md: "cancelled and replaced at the new price, or

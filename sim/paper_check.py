@@ -60,6 +60,17 @@ H146_SERIES = ["KXBTCMAXMON", "KXBTCMINMON", "KXETHMAXMON", "KXETHMINMON", "KXBT
 PILOT_H146_SERIES = {"KXBTCMAXY", "KXBTCMINY", "KXETHMAXY", "KXETHMINY", "KXBTCMAXMON", "KXBTCMINMON", "KXETHMAXMON",
                      "KXETHMINMON", "KXBTCY", "KXETHY", "KXBTCPRICE", "KXBTCMAX100", "KXBTCMAX150", "KXBTCMAXW"}
 H146_OFFSET, H146_MIN, H146_DAYS, H146_SPREAD = 0.25, 0.10, 3.0, 0.30
+H146_HALF_ABOVE = 0.60
+# Deliberate deviations of the dry runner from prospective_spec.md that the owner approved with the pilot proposal
+# (2026-12-23, "H146: your proposed pilot, at most $5 at risk"). Counted under approved_* keys, NOT as drift, since
+# 2026-12-28 (before: missing_veto / missing_cap / size_not_1 counted them as drift).
+H146_APPROVED = {
+    "approved_veto": "DVOL veto (pilot_proposal.md Rule: skip a bid when the model puts the side's fair below bid + 5c)",
+    "approved_cap": "$5 at-risk cap (pilot_proposal.md Size; spec bids left out because the cap was full)",
+    "approved_half_size": "0.5 contract when the price is > 60c (pilot_proposal.md Size: 'fractional (0.5) when the price is > 60c')",
+    "approved_quote_gap": "hour-H mid from the live book, not the recorded L2 book (inherent to live trading; measured "
+                          "against the hour-H candle mid the runner logs since 2026-12-28)",
+}
 SHADOW_STALE_S = 30 * 3600
 
 
@@ -643,9 +654,14 @@ def spec_bids(fair):
 
 def h146_drift(evs):
     resting, quotes = {}, []
-    c = dict(quotes=0, fair_mismatch=0, few_mids=0, spec_bids=0, missing_cap=0, missing_veto=0, missing_cross=0,
+    c = dict(quotes=0, fair_mismatch=0, few_mids=0, spec_bids=0, missing_cross=0,
              missing_other=0, stale_price=0, extra=0, size_not_1=0, inside_3d=0, max_bids_per_event=0,
-             skipped_shard_max=0, skipped_book_max=0, not_placed_cap_max=0, late_quotes=0, missing_hours=0, veto_unavailable=0)
+             skipped_shard_max=0, skipped_book_max=0, not_placed_cap_max=0, late_quotes=0, missing_hours=0, veto_unavailable=0,
+             # approved deviations (H146_APPROVED): reported, not drift
+             approved_veto=0, approved_cap=0, approved_cap_per_hour_mean=None, approved_cap_per_hour_max=0,
+             approved_half_size=0, approved_quote_gap_rows=0, approved_quote_gap_differ=0, approved_quote_gap_mean_c=None,
+             approved_quote_gap_max_c=0.0, approved_quote_gap_bid_changes=0)
+    cap_per_hour, gaps = [], []
     examples = {}
     worst_event = None
 
@@ -663,7 +679,9 @@ def h146_drift(evs):
             c["veto_unavailable"] += 1
         elif k == "place" and e.get("order_kind") == "entry":
             resting[e["order_id"]] = e
-            if abs(float(e["count"]) - 1.0) > 1e-9:
+            if abs(float(e["count"]) - 0.5) < 1e-9 and float(e["price"]) > H146_HALF_ABOVE + EPS:
+                c["approved_half_size"] += 1
+            elif abs(float(e["count"]) - 1.0) > 1e-9:
                 c["size_not_1"] += 1
                 if (e["count"], e["price"]) not in sizes_seen:
                     sizes_seen.add((e["count"], e["price"]))
@@ -691,7 +709,23 @@ def h146_drift(evs):
                 if nmax > c["max_bids_per_event"]:
                     c["max_bids_per_event"], worst_event = nmax, f"{ev_} at {e['hour']}"
             rows = {m["ticker"]: m for m in e.get("markets") or []}
+            n_cap_hour = 0
             for tk, m in rows.items():
+                live = (m.get("mids") or [None])[-1]
+                if m.get("candle_mid_h") is not None and live is not None:
+                    c["approved_quote_gap_rows"] += 1
+                    g = abs(live - m["candle_mid_h"]) * 100
+                    gaps.append(g)
+                    c["approved_quote_gap_max_c"] = max(c["approved_quote_gap_max_c"], round(g, 2))
+                    if g > 0.05:
+                        c["approved_quote_gap_differ"] += 1
+                    if m.get("fair_candle") is not None:
+                        a, b = spec_bids(m["fair"]), spec_bids(m["fair_candle"])
+                        n_ch = sum(1 for sd in a if a[sd] != b[sd])
+                        c["approved_quote_gap_bid_changes"] += n_ch
+                        if n_ch:
+                            ex("approved_quote_gap", f"{tk} {e['hour']} live mid {live} candle mid {m['candle_mid_h']}: "
+                               f"bids {a} vs {b}")
                 mids = [x for x in (m.get("mids") or []) if x is not None]
                 if len(mids) < 3:
                     c["few_mids"] += 1
@@ -707,8 +741,11 @@ def h146_drift(evs):
                     got = have.get((tk, side))
                     note = str((m.get("bids") or {}).get(side, ""))
                     if not got:
-                        kind = ("missing_veto" if "vetoed" in note else "missing_cross" if "cross" in note
-                                else "missing_cap" if e.get("not_placed_cap") else "missing_other")
+                        # the runner notes "not placed: $5.00 cap" since 2026-12-28; older logs: any cap miss that hour
+                        kind = ("approved_veto" if "vetoed" in note else "missing_cross" if "cross" in note
+                                else "approved_cap" if ("cap" in note if "cap_order" in e else e.get("not_placed_cap"))
+                                else "missing_other")
+                        n_cap_hour += kind == "approved_cap"
                         c[kind] += 1
                         ex(kind, f"{tk} {side} spec {px:.2f} ({note}) {e['hour']}")
                     elif all(abs(o["price"] - px) > 1e-6 for o in got):
@@ -716,6 +753,7 @@ def h146_drift(evs):
                         ex("stale_price", f"{tk} {side} spec {px:.2f} resting {got[0]['price']:.2f} {e['hour']}")
                     if got and m.get("days") is not None and m["days"] < H146_DAYS:
                         c["inside_3d"] += 1
+            cap_per_hour.append(n_cap_hour)
             for (tk, side), os_ in have.items():
                 m = rows.get(tk)
                 if m is None or spec_bids(m["fair"]).get(side) is None:
@@ -723,6 +761,11 @@ def h146_drift(evs):
     if quotes:
         hrs = {int(h // 3600) for h in quotes}
         c["missing_hours"] = (max(hrs) - min(hrs) + 1) - len(hrs)
+    if cap_per_hour:
+        c["approved_cap_per_hour_mean"] = round(statistics.mean(cap_per_hour), 2)
+        c["approved_cap_per_hour_max"] = max(cap_per_hour)
+    if gaps:
+        c["approved_quote_gap_mean_c"] = round(statistics.mean(gaps), 3)
     c["worst_event"] = worst_event
     return c, examples
 
@@ -829,7 +872,11 @@ def write_md(row, drift149, path):
           f"{h146.get('last_quote', {}).get('n_eligible')}, skipped {h146.get('last_quote', {}).get('skipped')}\n",
           "### H146 rule drift (prospective_spec vs dry runner, cumulative over hourly quotes)\n",
           "| item | count |", "|---|---|"]
-    L += [f"| {k} | {v} |" for k, v in dr["counts"].items()]
+    L += [f"| {k} | {v} |" for k, v in dr["counts"].items() if not k.startswith("approved_")]
+    L += ["\n### H146 approved deviations (owner-approved pilot proposal; reported, not drift)\n",
+          "| item | count |", "|---|---|"]
+    L += [f"| {k} | {v} |" for k, v in dr["counts"].items() if k.startswith("approved_")]
+    L += [f"- {k}: {v}" for k, v in H146_APPROVED.items()]
     L.append("\nExamples:\n")
     L += [f"- {k}: {v}" for k, v in dr["examples"].items()]
     open(path, "w").write("\n".join(L) + "\n")

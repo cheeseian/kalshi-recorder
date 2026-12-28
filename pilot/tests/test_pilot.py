@@ -611,3 +611,64 @@ def test_h146_series_match_spec_and_shards_configurable(tmp_path, monkeypatch):
     k2.cash = {0: 10.0, 2: 10.0}
     h2.requote(now + 3600, H + 3600)
     assert any(c["ticker"] == "KXBTCMAXW-27JAN08-T1" for c in k2.created)
+
+
+# ------------------------------------------------------------------ H146 approved deviations (size, veto, cap, quote)
+def test_h146_size_is_the_approved_proposal_size():
+    """pilot_proposal.md (approved): "1 contract per fill, or fractional (0.5) when the price is > 60c". The spec
+    scores 1 contract; the proposal's size is kept as an approved deviation."""
+    assert H6.HALF_SIZE_ABOVE == 0.60
+    assert H6.size_for(0.10) == 1.0 and H6.size_for(0.60) == 1.0 and H6.size_for(0.61) == 0.5 and H6.size_for(0.85) == 0.5
+
+
+def test_h146_dvol_veto_kept_as_approved(tmp_path):
+    """pilot_proposal.md (approved): skip a side when the model puts its fair below the bid + 5c. The veto stays on."""
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    now = T13 + 120
+    H = int(now // 3600) * 3600
+    # KXBTCMAXMON touch market far above spot: model P(YES) ~ 0, so the YES bid (19c) is vetoed, NO (31c) is not
+    k.series_markets["KXBTCMAXMON"] = [h146_market("E1-A", "E1", 0.42, 0.46, fl=500000.0)]
+    k.candles_by = {"E1-A": candles_const(H, 0.42, 0.46)}
+    sp.dv = {"BTC": 0.5, "ETH": 0.6}
+    h.requote(now, H)
+    assert {c["book_side"] for c in k.created} == {"ask"}                   # NO only
+    q = [e for e in st.events() if e["kind"] == "h146_quote"][-1]
+    assert "vetoed" in q["markets"][0]["bids"]["yes"]
+
+
+def test_h146_cap_order_and_cap_note(tmp_path):
+    """The $5 cap stays; the spec defines no priority, so candidates are kept longest-dated first, then cheaper, and
+    each bid left out by the cap is noted in its quote row (so the paper check counts it as the approved cap)."""
+    assert core.CAP["h146"] == 5.00
+    cs = [dict(days=5, price=0.20), dict(days=30, price=0.40), dict(days=30, price=0.15)]
+    assert [(c["days"], c["price"]) for c in sorted(cs, key=H6.cap_key)] == [(30, 0.15), (30, 0.40), (5, 0.20)]
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    now = T13 + 120
+    H = int(now // 3600) * 3600
+    ms = [h146_market(f"E{i}-A", f"E{i}", 0.48, 0.52, days=10 + i) for i in range(12)]
+    k.series_markets["KXBTCMAXMON"] = ms
+    k.candles_by = {m["ticker"]: candles_const(H, 0.48, 0.52) for m in ms}
+    h.requote(now, H)                                                    # 24 bids x 25c = $6: 20 fit
+    placed = {c["ticker"] for c in k.created}
+    assert len(k.created) == 20 and "E0-A" not in placed and "E1-A" not in placed   # the two shortest-dated left out
+    q = [e for e in st.events() if e["kind"] == "h146_quote"][-1]
+    assert q["not_placed_cap"] == 4 and q["cap_order"] == H6.CAP_ORDER
+    capped = [(r["ticker"], s) for r in q["markets"] for s, v in r["bids"].items() if "not placed: $5.00 cap" in v]
+    assert sorted(capped) == [("E0-A", "no"), ("E0-A", "yes"), ("E1-A", "no"), ("E1-A", "yes")]
+
+
+def test_h146_logs_candle_mid_next_to_live_book(tmp_path):
+    """Accepted deviation: hour H is priced off the live book; the row also logs the hour-H candle mid and the fair it
+    would give (when that candle is already out), so the paper check can measure the gap. No L2 download."""
+    k, st, lg, tr, sp, h = h146_env(tmp_path, live=True)
+    now = T13 + 120
+    H = int(now // 3600) * 3600
+    k.series_markets["KXBTCMAXMON"] = [h146_market("E1-A", "E1", 0.50, 0.54), h146_market("E2-A", "E2", 0.42, 0.46)]
+    k.candles_by = {"E1-A": candles_const(H, 0.42, 0.46) + [{"end_period_ts": H, "yes_bid": {"close_dollars": "0.48"},
+                                                              "yes_ask": {"close_dollars": "0.52"}}],
+                    "E2-A": candles_const(H, 0.42, 0.46)}                 # hour-H candle not out yet
+    h.requote(now, H)
+    rows = {r["ticker"]: r for r in [e for e in st.events() if e["kind"] == "h146_quote"][-1]["markets"]}
+    assert rows["E1-A"]["mids"][-1] == pytest.approx(0.52) and rows["E1-A"]["candle_mid_h"] == pytest.approx(0.50)
+    assert rows["E1-A"]["fair"] == pytest.approx(0.44) and rows["E1-A"]["fair_candle"] == pytest.approx(0.44)
+    assert rows["E2-A"]["candle_mid_h"] is None and rows["E2-A"]["fair_candle"] is None

@@ -40,8 +40,23 @@ Approved by the owner on 2026-12-23. Rules: kalshi-edge `strategies/H149_far_otm
     queue place, only when the new price and size are identical; otherwise it is cancelled and re-placed.
   - Both sides of every eligible market are quoted, several markets of one event included; once a market of an event
     holds a position, every bid in the event is cancelled and none goes up until the position is closed.
-  - Candidates are taken longest-dated first while the $5 cap allows.
+  - Candidates are taken longest-dated first, then cheaper, while the $5 cap allows (`h146.cap_key`); each bid the
+    cap leaves out is noted "not placed: $5.00 cap" in its quote row.
   - The DVOL veto uses Deribit and Binance. If they fail, the veto is skipped and that is logged.
+
+## H146: deviations from prospective_spec.md (decided 2026-12-28)
+The dry runner follows prospective_spec.md except where the pilot proposal the owner approved on 2026-12-23 ("H146:
+your proposed pilot, at most $5 at risk"; kalshi-edge `strategies/H146_dump_catcher/pilot_proposal.md`) says otherwise,
+plus one deviation that live trading cannot avoid. `sim/paper_check.py` reports these under `approved_*` keys in a
+separate table and no longer counts them as drift (before 2026-12-28 they were `size_not_1`, `missing_veto`,
+`missing_cap`).
+
+| item | spec | runner | why |
+|---|---|---|---|
+| size | 1 contract | 1, or 0.5 when the price is > 60c | proposal, Size: "1 contract per fill, or fractional (0.5) when the price is > 60c". In the dry log (Dec 25 20:00 - Dec 28 05:00 UTC, 68 quotes) ~17 of ~22 spec bids per hour are above 60c; at 0.5 about 13.6 bids fit under $5, at 1 contract only ~9.5. |
+| DVOL veto | none ("No model veto ... optional there") | on: skip a side when the model fair < bid + 5c | proposal, Rule: the models "serve only as a veto ... skip a bid when the model puts the side's fair below the bid price + 5c". Kept on (a safety control in the approved rule); it has not vetoed a single bid in the dry log so far. |
+| $5 cap | none (paper, every bid) | $5 at risk (bids + positions), `core.CAP` | proposal, Size: "Max $5 at risk across all open bids and positions". Not raised. The spec defines no priority among bids (it has no cap), so the runner's order stays: longest-dated first, then cheaper. Dry log: ~8.8 spec bids per hour fall outside the cap (7-11; ~12.8 if size were 1). |
+| hour-H mid | recorded L2 book at H (candle fallback) | live `/markets` book at H + 1 min | inherent to live trading; the runner never downloads L2. Each quote row also logs `candle_mid_h` (the hour-H candle's mid, when that candle is out) and `fair_candle` (the fair it would give); the paper check reports the gap (`approved_quote_gap_*`), and the shadow measures it against L2. |
 - **Restart safety.** On start the runner rebuilds orders from the `pilot-data` log, refreshed from Kalshi. It then:
   - finds an order whose create call errored by its `client_order_id` (an `intent` with no matching `place`);
   - cancels pilot-prefixed resting orders the log does not know;
