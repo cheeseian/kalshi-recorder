@@ -1,22 +1,22 @@
 {
  "day": "2026-12-28",
- "runs": 23,
- "last_run": "2026-12-28T19:30:03Z",
+ "runs": 24,
+ "last_run": "2026-12-28T20:00:39Z",
  "active_max": 6813,
  "active_last": 6525,
  "usd_per_day_active_last": 131995.8,
  "by_class": {
   "thin_ladder": [
-   3403,
-   70280.15
+   3404,
+   70091.52
   ],
   "other": [
    2585,
    37700.27
   ],
   "ladder": [
-   537,
-   24015.38
+   536,
+   24204.01
   ]
  },
  "by_category": {
@@ -112,7 +112,7 @@
    170,
    16993.92,
    "Entertainment",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXDPRESPRIMARY",
@@ -147,7 +147,7 @@
    25,
    2560.77,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXGRAMMY",
