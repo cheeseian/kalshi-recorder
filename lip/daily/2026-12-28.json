@@ -1,22 +1,22 @@
 {
  "day": "2026-12-28",
- "runs": 17,
- "last_run": "2026-12-28T13:58:50Z",
+ "runs": 18,
+ "last_run": "2026-12-28T14:29:30Z",
  "active_max": 6813,
- "active_last": 6713,
- "usd_per_day_active_last": 141326.36,
+ "active_last": 6712,
+ "usd_per_day_active_last": 141310.88,
  "by_class": {
   "thin_ladder": [
-   3657,
-   82005.78
+   3644,
+   81623.33
   ],
   "other": [
    2543,
    36266.3
   ],
   "ladder": [
-   513,
-   23054.28
+   525,
+   23421.26
   ]
  },
  "by_category": {
@@ -45,8 +45,8 @@
    11514.36
   ],
   "Science and Technology": [
-   353,
-   6897.38
+   352,
+   6881.91
   ],
   "Sports": [
    378,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   6154,
-   125678.61
+   6153,
+   125663.13
   ],
   "new_event": [
    556,
@@ -77,8 +77,8 @@
    43865.88
   ],
   "one_off": [
-   3043,
-   38362.37
+   3042,
+   38346.89
   ],
   "monthly": [
    1445,
@@ -105,7 +105,7 @@
  },
  "fast_programs": [],
  "new_programs_today": 991,
- "vanished_today": 0,
+ "vanished_today": 1,
  "top_series": [
   [
    "KXRT",
