@@ -1,22 +1,22 @@
 {
  "day": "2026-12-28",
- "runs": 3,
- "last_run": "2026-12-28T02:57:05Z",
+ "runs": 4,
+ "last_run": "2026-12-28T03:25:59Z",
  "active_max": 6806,
  "active_last": 6806,
  "usd_per_day_active_last": 142184.75,
  "by_class": {
   "thin_ladder": [
-   3784,
-   85702.28
+   3783,
+   85322.89
   ],
   "other": [
-   2544,
-   35237.6
+   2541,
+   35194.75
   ],
   "ladder": [
-   478,
-   21244.87
+   482,
+   21667.12
   ]
  },
  "by_category": {
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 3,
+ "new_programs_today": 961,
  "vanished_today": 0,
  "top_series": [
   [
@@ -221,7 +221,7 @@
    12,
    1230.27,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXEOWEEK",
