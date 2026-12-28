@@ -1,22 +1,22 @@
 {
  "day": "2026-12-28",
- "runs": 1,
- "last_run": "2026-12-28T00:56:55Z",
- "active_max": 6745,
- "active_last": 6745,
- "usd_per_day_active_last": 140274.29,
+ "runs": 2,
+ "last_run": "2026-12-28T01:57:18Z",
+ "active_max": 6788,
+ "active_last": 6788,
+ "usd_per_day_active_last": 141209.7,
  "by_class": {
   "thin_ladder": [
-   3775,
-   85385.21
+   3762,
+   84814.93
   ],
   "other": [
-   2498,
-   33729.44
+   2541,
+   34664.85
   ],
   "ladder": [
-   472,
-   21159.64
+   485,
+   21729.92
   ]
  },
  "by_category": {
@@ -25,8 +25,8 @@
    37112.4
   ],
   "Politics": [
-   381,
-   23071.18
+   423,
+   23992.16
   ],
   "Financials": [
    1344,
@@ -44,13 +44,13 @@
    1399,
    11633.11
   ],
+  "Sports": [
+   378,
+   6432.86
+  ],
   "Science and Technology": [
    364,
    6421.72
-  ],
-  "Sports": [
-   377,
-   6418.43
   ],
   "Crypto": [
    27,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   6185,
-   123841.79
+   6228,
+   124777.2
   ],
   "new_event": [
    557,
@@ -73,12 +73,12 @@
  },
  "by_frequency": {
   "custom": [
-   1281,
-   44431.15
+   1282,
+   44445.58
   ],
   "one_off": [
-   3066,
-   38775.12
+   3067,
+   38874.92
   ],
   "monthly": [
    1427,
@@ -89,8 +89,8 @@
    23818.34
   ],
   "annual": [
-   452,
-   8094.17
+   493,
+   8915.36
   ],
   "quarterly": [
    68,
@@ -266,6 +266,13 @@
    "other"
   ],
   [
+   "KXTRUMPADMINLEAVE",
+   41,
+   821.19,
+   "Politics",
+   "other"
+  ],
+  [
    "KXAPRPOTUS",
    8,
    793.25,
@@ -278,13 +285,6 @@
    728.57,
    "Climate and Weather",
    "thin_ladder"
-  ],
-  [
-   "KXPRESSTATE",
-   100,
-   714.29,
-   "Elections",
-   "other"
   ]
  ],
  "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
