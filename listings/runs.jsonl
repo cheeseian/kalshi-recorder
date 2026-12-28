@@ -176,3 +176,4 @@
 {"ts": "2026-12-28T20:56:41Z", "n_series": 18496, "baseline": false, "probed": 201, "active_fast": 83, "new": 2, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
 {"ts": "2026-12-28T21:56:32Z", "n_series": 18496, "baseline": false, "probed": 199, "active_fast": 79, "new": 0, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
 {"ts": "2026-12-28T22:56:38Z", "n_series": 18499, "baseline": false, "probed": 202, "active_fast": 49, "new": 3, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
+{"ts": "2026-12-28T23:56:48Z", "n_series": 18499, "baseline": false, "probed": 199, "active_fast": 73, "new": 0, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
