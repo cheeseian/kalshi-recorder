@@ -511,8 +511,8 @@ null,
 null
 ],
 "KXINX15M":[
-0,
-"2026-12-24",
+1,
+"2026-12-28",
 "2026-12-23T15:06:08Z"
 ],
 "KXINXI":[
@@ -965,6 +965,16 @@ null
 "2026-12-28",
 "baseline"
 ],
+"KXTHYAOM":[
+0,
+null,
+null
+],
+"KXTKC":[
+0,
+null,
+null
+],
 "KXTMMXPROD":[
 0,
 null,
@@ -1106,7 +1116,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1116,7 +1126,7 @@ null,
 null
 ],
 "KXUSDCNYAH":[
-1,
+0,
 "2026-12-28",
 "2026-12-23T02:04:00Z"
 ],
@@ -1136,7 +1146,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1186,7 +1196,7 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1206,7 +1216,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1221,7 +1231,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1241,7 +1251,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -1271,7 +1281,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-1,
+0,
 "2026-12-28",
 "baseline"
 ],
@@ -92310,6 +92320,12 @@ null
 "baseline",
 "U.S. egg prices on Thanksgiving"
 ],
+"KXTHYAOM":[
+"Financials",
+"monthly",
+"2026-12-28T15:25:30Z",
+"Turkish Airlines monthly load factor"
+],
 "KXTIFF":[
 "Entertainment",
 "one_off",
@@ -92489,6 +92505,12 @@ null
 "quarterly",
 "baseline",
 "TJX total revenue"
+],
+"KXTKC":[
+"Financials",
+"quarterly",
+"2026-12-28T15:25:30Z",
+"Turkcell quarterly KPI"
 ],
 "KXTLAXGOV":[
 "Elections",
