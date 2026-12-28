@@ -1,6 +1,6 @@
 # Pilot daily summary 2026-12-28 (ET)
 
-Updated 2026-12-28T22:01:46Z. Mode: **DRY**.
+Updated 2026-12-28T22:10:00Z. Mode: **DRY**.
 
 ## H149 far-OTM 5pm maker NO
 
@@ -10,6 +10,8 @@ Updated 2026-12-28T22:01:46Z. Mode: **DRY**.
 - KXBTCD-26DEC2817: S0 48609.29 sd 0.011195 target 49432.43 K 49499.99 (KXBTCD-26DEC2817-T49499.99) yes bid/ask 0.03/0.04 q 0.96 size 2.0 cancel level 49054.64 -> place 
 - KXETHD-26DEC2817: S0 1544.17 sd 0.011124 target 1570.15 K 1589.99 (KXETHD-26DEC2817-T1589.99) yes bid/ask 0.01/0.02 q 0.98 size 2.0 cancel level 1567.08 -> place 
 - level hit KXETHD-26DEC2817: high 1568.11 >= 1567.08 at 2026-12-28T21:21:06Z
+- SETTLED KXBTCD-26DEC2817-T49499.99: no, P&L +0.00, cumulative +0.00
+- SETTLED KXETHD-26DEC2817-T1589.99: no, P&L +0.00, cumulative +0.00
 
 ## H146 dump catcher
 
