@@ -1,22 +1,22 @@
 {
  "day": "2026-12-28",
- "runs": 16,
- "last_run": "2026-12-28T12:58:42Z",
+ "runs": 17,
+ "last_run": "2026-12-28T13:58:50Z",
  "active_max": 6813,
- "active_last": 6743,
- "usd_per_day_active_last": 142910.47,
+ "active_last": 6713,
+ "usd_per_day_active_last": 141326.36,
  "by_class": {
   "thin_ladder": [
-   3680,
-   82736.79
+   3657,
+   82005.78
   ],
   "other": [
    2543,
    36266.3
   ],
   "ladder": [
-   520,
-   23907.38
+   513,
+   23054.28
   ]
  },
  "by_category": {
@@ -29,12 +29,12 @@
    25071.57
   ],
   "Financials": [
-   1338,
-   20062.87
+   1317,
+   18681.36
   ],
   "Economics": [
-   994,
-   18189.67
+   985,
+   17987.07
   ],
   "Climate and Weather": [
    619,
@@ -59,12 +59,12 @@
  },
  "by_description": {
   "series_lip": [
-   6163,
-   125881.21
+   6154,
+   125678.61
   ],
   "new_event": [
-   577,
-   16892.59
+   556,
+   15511.08
   ],
   "": [
    3,
@@ -73,8 +73,8 @@
  },
  "by_frequency": {
   "custom": [
-   1286,
-   45247.39
+   1265,
+   43865.88
   ],
   "one_off": [
    3043,
@@ -95,10 +95,6 @@
   "quarterly": [
    68,
    968.44
-  ],
-  "daily": [
-   9,
-   202.61
   ]
  },
  "crypto": {
@@ -217,13 +213,6 @@
    "other"
   ],
   [
-   "KXUSDBRLH",
-   21,
-   1381.51,
-   "Financials",
-   "thin_ladder"
-  ],
-  [
    "KXTRUMPPHOTO",
    12,
    1235.29,
@@ -284,6 +273,13 @@
    19,
    730.24,
    "Science and Technology",
+   "other"
+  ],
+  [
+   "KXFEDERALCHARGE",
+   47,
+   728.78,
+   "Politics",
    "other"
   ]
  ],
