@@ -205,6 +205,21 @@ null
 "2026-12-28",
 "baseline"
 ],
+"KXBTC35VS65":[
+0,
+null,
+null
+],
+"KXBTC40VS60":[
+0,
+null,
+null
+],
+"KXBTC45VS55":[
+0,
+null,
+null
+],
 "KXBTCD":[
 1,
 "2026-12-28",
@@ -256,6 +271,11 @@ null,
 null
 ],
 "KXCASB27":[
+0,
+null,
+null
+],
+"KXCBDMALAYSIA":[
 0,
 null,
 null
@@ -374,6 +394,21 @@ null
 1,
 "2026-12-28",
 "baseline"
+],
+"KXETH1300VS1800":[
+0,
+null,
+null
+],
+"KXETH1400VS1700":[
+0,
+null,
+null
+],
+"KXETH1500VS1600":[
+0,
+null,
+null
 ],
 "KXETH15M":[
 1,
@@ -506,6 +541,11 @@ null,
 null
 ],
 "KXICNPASS":[
+0,
+null,
+null
+],
+"KXIDCPIYOY":[
 0,
 null,
 null
@@ -645,6 +685,21 @@ null
 null,
 null
 ],
+"KXMYDOMTOUR":[
+0,
+null,
+null
+],
+"KXMYEEEXPORTS":[
+0,
+null,
+null
+],
+"KXMYEPFDIV":[
+0,
+null,
+null
+],
 "KXMYGDPYOY":[
 0,
 null,
@@ -780,6 +835,11 @@ null
 "2026-12-28",
 "baseline"
 ],
+"KXPGSUSM":[
+0,
+null,
+null
+],
 "KXPJMBACKSTOP":[
 0,
 null,
@@ -875,6 +935,21 @@ null
 "2026-12-28",
 "baseline"
 ],
+"KXSOL45VS75":[
+0,
+null,
+null
+],
+"KXSOL50VS70":[
+0,
+null,
+null
+],
+"KXSOL55VS65":[
+0,
+null,
+null
+],
 "KXSOLD":[
 1,
 "2026-12-28",
@@ -916,6 +991,11 @@ null,
 null
 ],
 "KXSTRATTONSNOW":[
+0,
+null,
+null
+],
+"KXTAVHLM":[
 0,
 null,
 null
@@ -990,12 +1070,27 @@ null
 null,
 null
 ],
+"KXTMBRPROD":[
+0,
+null,
+null
+],
+"KXTMBRSALES":[
+0,
+null,
+null
+],
 "KXTMMXPROD":[
 0,
 null,
 null
 ],
 "KXTMMXSALES":[
+0,
+null,
+null
+],
+"KXTMTRPROD":[
 0,
 null,
 null
@@ -1181,7 +1276,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1276,7 +1371,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
+1,
 "2026-12-28",
 "baseline"
 ],
@@ -1447,6 +1542,18 @@ null
 "date":"2026-12-23",
 "why":"first_markets Financials hourly"
 },
+"KXETH1300VS1800":{
+"date":"2026-12-28",
+"why":"new_series Crypto one_off"
+},
+"KXETH1400VS1700":{
+"date":"2026-12-28",
+"why":"new_series Crypto one_off"
+},
+"KXETH1500VS1600":{
+"date":"2026-12-28",
+"why":"new_series Crypto one_off"
+},
 "KXGOLDH":{
 "date":"2026-12-27",
 "why":"relisted Commodities hourly"
@@ -1462,6 +1569,18 @@ null
 "KXSILVERH":{
 "date":"2026-12-27",
 "why":"relisted Commodities hourly"
+},
+"KXSOL45VS75":{
+"date":"2026-12-28",
+"why":"new_series Crypto one_off"
+},
+"KXSOL50VS70":{
+"date":"2026-12-28",
+"why":"new_series Crypto one_off"
+},
+"KXSOL55VS65":{
+"date":"2026-12-28",
+"why":"new_series Crypto one_off"
 },
 "KXUSDCNHAH":{
 "date":"2026-12-27",
@@ -17034,6 +17153,12 @@ null
 "baseline",
 "Will BTC hit $30,000 before $60,000?"
 ],
+"KXBTC35VS65":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will BTC hit $35,000 before $65,000?"
+],
 "KXBTC401K":[
 "Crypto",
 "one_off",
@@ -17046,11 +17171,23 @@ null
 "baseline",
 "Will BTC hit $40,000 before $50,000?"
 ],
+"KXBTC40VS60":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will BTC hit $40,000 before $60,000?"
+],
 "KXBTC45VS50":[
 "Crypto",
 "one_off",
 "baseline",
 "Will BTC hit $45,000 before $50,000?"
+],
+"KXBTC45VS55":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will BTC hit $45,000 before $55,000?"
 ],
 "KXBTC50VS100":[
 "Crypto",
@@ -19619,6 +19756,12 @@ null
 "custom",
 "baseline",
 "Bank of Israel interest rate decision"
+],
+"KXCBDMALAYSIA":[
+"Economics",
+"custom",
+"2026-12-28T17:25:42Z",
+"Bank Negara Malaysia rate decision"
 ],
 "KXCBDNIGERIA":[
 "Economics",
@@ -32760,11 +32903,29 @@ null
 "baseline",
 "Will ETH hit $1,300 before $1,600?"
 ],
+"KXETH1300VS1800":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will ETH hit $1,300 before $1,800?"
+],
 "KXETH1400VS1500":[
 "Crypto",
 "one_off",
 "baseline",
 "Will ETH hit $1,400 before $1,500?"
+],
+"KXETH1400VS1700":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will ETH hit $1,400 before $1,700?"
+],
+"KXETH1500VS1600":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will ETH hit $1,500 before $1,600?"
 ],
 "KXETH15M":[
 "Crypto",
@@ -44345,6 +44506,12 @@ null
 "monthly",
 "2026-12-27T20:22:09Z",
 "Incheon Airport international passengers"
+],
+"KXIDCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Indonesia annual inflation"
 ],
 "KXIDELECTIONLAW":[
 "Politics",
@@ -60318,6 +60485,24 @@ null
 "2026-12-28T16:25:34Z",
 "Malaysia annual inflation"
 ],
+"KXMYDOMTOUR":[
+"Economics",
+"quarterly",
+"2026-12-28T17:25:42Z",
+"Malaysia domestic tourist arrivals"
+],
+"KXMYEEEXPORTS":[
+"Economics",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Malaysia electrical and electronic exports"
+],
+"KXMYEPFDIV":[
+"Economics",
+"annual",
+"2026-12-28T17:25:42Z",
+"Malaysia EPF conventional dividend rate"
+],
 "KXMYGDPYOY":[
 "Economics",
 "quarterly",
@@ -75258,6 +75443,12 @@ null
 "baseline",
 "Procter & Gamble total revenue"
 ],
+"KXPGSUSM":[
+"Financials",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Pegasus Airlines monthly load factor"
+],
 "KXPHANTOMREV":[
 "Companies",
 "custom",
@@ -86460,17 +86651,35 @@ null
 "baseline",
 "Will SOL hit $45 before $70?"
 ],
+"KXSOL45VS75":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will SOL hit $45 before $75?"
+],
 "KXSOL50VS65":[
 "Crypto",
 "one_off",
 "baseline",
 "Will SOL hit $50 before $65?"
 ],
+"KXSOL50VS70":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will SOL hit $50 before $70?"
+],
 "KXSOL55VS60":[
 "Crypto",
 "one_off",
 "baseline",
 "Will SOL hit $55 before $60?"
+],
+"KXSOL55VS65":[
+"Crypto",
+"one_off",
+"2026-12-28T17:25:42Z",
+"Will SOL hit $55 before $65?"
 ],
 "KXSOLABOVE100BY":[
 "Crypto",
@@ -91404,6 +91613,12 @@ null
 "baseline",
 "When Will Jayson Tatum Play His Next Game"
 ],
+"KXTAVHLM":[
+"Financials",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Antalya Airport monthly passengers"
+],
 "KXTAXAI":[
 "Science and Technology",
 "one_off",
@@ -92592,6 +92807,18 @@ null
 "baseline",
 "Toyota Annual KPI"
 ],
+"KXTMBRPROD":[
+"Financials",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Toyota monthly Brazil production"
+],
+"KXTMBRSALES":[
+"Financials",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Toyota monthly Brazil sales"
+],
 "KXTMCRAE":[
 "Entertainment",
 "weekly",
@@ -92627,6 +92854,12 @@ null
 "quarterly",
 "baseline",
 "Thermo Fisher total revenue"
+],
+"KXTMTRPROD":[
+"Financials",
+"monthly",
+"2026-12-28T17:25:42Z",
+"Toyota monthly Turkey production"
 ],
 "KXTMUSEPS":[
 "Financials",
