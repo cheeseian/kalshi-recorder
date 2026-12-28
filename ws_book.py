@@ -181,6 +181,6 @@ if __name__ == "__main__":
     a = ap.parse_args()
     ov = os.path.join(os.path.dirname(os.path.abspath(__file__)), "duration_override.txt")   # temporary cap for test runs
     if os.environ.get("GITHUB_ACTIONS") and a.tail and a.duration:   # leave ~25 min of the 358-min job for the sims + commit
-        a.duration = min(a.duration, 17100)   # 4h45m: leaves ~70 min for the sims + commit
+        a.duration = min(a.duration, 15600)   # 4h20m: post-record steps took 67-70+ min with ~7k subscriptions (run 52207732827 hit the 355-min limit in its commit step on 2026-12-28)
     if os.path.exists(ov): a.duration = min(a.duration or 1e12, float(open(ov).read().strip())); print("duration override", a.duration, flush=True)
     asyncio.run(run(a.series, a.tail, a.duration, a.out))
