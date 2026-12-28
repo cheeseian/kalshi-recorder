@@ -335,6 +335,11 @@ null
 null,
 null
 ],
+"KXCNBLGAME":[
+0,
+null,
+null
+],
 "KXCOFFEE15M":[
 0,
 null,
@@ -940,6 +945,21 @@ null
 null,
 null
 ],
+"KXOPENAICOUNTRY":[
+0,
+null,
+null
+],
+"KXOPENAICTRYADD":[
+0,
+null,
+null
+],
+"KXOPENAICTRYREM":[
+0,
+null,
+null
+],
 "KXORHEALTHBALLOT":[
 0,
 null,
@@ -1011,6 +1031,11 @@ null,
 null
 ],
 "KXRIPPLED":[
+0,
+null,
+null
+],
+"KXSCLOUDRANK":[
 0,
 null,
 null
@@ -22150,6 +22175,12 @@ null
 "annual",
 "baseline",
 "Carnegie Mellon Admissions Rate"
+],
+"KXCNBLGAME":[
+"Sports",
+"custom",
+"2026-12-28T19:05:52Z",
+"China NBL Game"
 ],
 "KXCNGDP":[
 "Economics",
@@ -73193,6 +73224,24 @@ null
 "baseline",
 "OpenAI hires another CEO"
 ],
+"KXOPENAICOUNTRY":[
+"Science and Technology",
+"custom",
+"2026-12-28T19:05:52Z",
+"Changes to OpenAI's supported countries"
+],
+"KXOPENAICTRYADD":[
+"Science and Technology",
+"custom",
+"2026-12-28T19:05:52Z",
+"Countries added to OpenAI's list"
+],
+"KXOPENAICTRYREM":[
+"Science and Technology",
+"custom",
+"2026-12-28T19:05:52Z",
+"Countries removed from OpenAI's list"
+],
 "KXOPENAIDAYS":[
 "Science and Technology",
 "custom",
@@ -83284,6 +83333,12 @@ null
 "quarterly",
 "baseline",
 "Charles Schwab total revenue"
+],
+"KXSCLOUDRANK":[
+"Entertainment",
+"one_off",
+"2026-12-28T19:05:52Z",
+"where will song rank"
 ],
 "KXSCOCHAMPADVANCE":[
 "Sports",
