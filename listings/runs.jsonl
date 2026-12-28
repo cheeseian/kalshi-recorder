@@ -171,3 +171,4 @@
 {"ts": "2026-12-28T17:25:42Z", "n_series": 18412, "baseline": false, "probed": 218, "active_fast": 84, "new": 19, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 9, "auto_added": ["KXSOL55VS65", "KXSOL50VS70", "KXSOL45VS75", "KXETH1500VS1600", "KXETH1400VS1700", "KXETH1300VS1800"]}
 {"ts": "2026-12-28T18:25:49Z", "n_series": 18448, "baseline": false, "probed": 235, "active_fast": 84, "new": 36, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
 {"ts": "2026-12-28T19:05:52Z", "n_series": 18453, "baseline": false, "probed": 204, "active_fast": 84, "new": 5, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
+{"ts": "2026-12-28T19:26:01Z", "n_series": 18493, "baseline": false, "probed": 239, "active_fast": 84, "new": 40, "removed": 0, "first_markets": 0, "relisted": 0, "flagged_fast_or_crypto": 0, "auto_added": []}
