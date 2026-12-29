@@ -1,6 +1,6 @@
 {
  "date_et": "2026-12-29",
- "updated": "2026-12-29T22:10:02Z",
+ "updated": "2026-12-29T22:10:45Z",
  "mode": "dry",
  "creds": false,
  "stopped": false,
@@ -9,7 +9,7 @@
   "realized": 0,
   "losing_fills": 0,
   "filled_orders": 0,
-  "at_risk": 3.88,
+  "at_risk": 0,
   "cap": 3.96,
   "duration_over": null,
   "live_start": null,
@@ -194,8 +194,8 @@
   "orders_placed_today": 0,
   "cancels_today": 13,
   "last_quote": {
-   "ts": "2026-12-29T22:01:24Z",
-   "t": 1798581684.137,
+   "ts": "2026-12-29T22:10:51Z",
+   "t": 1798582251.274,
    "kind": "h146_quote",
    "mode": "dry",
    "pilot": "h146",
@@ -217,7 +217,16 @@
    "cap": 5.0,
    "cap_order": "longest-dated first, then cheaper",
    "stop_new": null,
-   "spot_dvol": {},
+   "spot_dvol": {
+    "BTC": [
+     48109.37,
+     0.6031
+    ],
+    "ETH": [
+     1539.18,
+     0.6774
+    ]
+   },
    "markets": []
   }
  }
