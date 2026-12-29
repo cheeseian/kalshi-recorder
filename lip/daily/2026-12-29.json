@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 23,
- "last_run": "2026-12-29T18:04:21Z",
- "active_max": 6712,
- "active_last": 6712,
- "usd_per_day_active_last": 132072.92,
+ "runs": 24,
+ "last_run": "2026-12-29T19:04:13Z",
+ "active_max": 6802,
+ "active_last": 6802,
+ "usd_per_day_active_last": 135160.01,
  "by_class": {
   "thin_ladder": [
-   3588,
-   68625.21
+   3640,
+   69458.84
   ],
   "other": [
-   2473,
-   36884.22
+   2506,
+   38863.02
   ],
   "ladder": [
-   651,
-   26563.49
+   656,
+   26838.16
   ]
  },
  "by_category": {
@@ -24,17 +24,17 @@
    1277,
    31688.08
   ],
-  "Economics": [
-   992,
-   19032.15
-  ],
   "Financials": [
-   1317,
-   18869.61
+   1354,
+   19674.65
   ],
   "Politics": [
-   382,
-   18539.41
+   393,
+   19520.71
+  ],
+  "Economics": [
+   1013,
+   19333.34
   ],
   "Climate and Weather": [
    632,
@@ -53,40 +53,44 @@
    6507.57
   ],
   "Crypto": [
-   25,
-   428.13
+   34,
+   856.52
+  ],
+  "Commodities": [
+   12,
+   571.18
   ]
  },
  "by_description": {
   "series_lip": [
-   5973,
-   111215.4
+   5998,
+   112301.36
   ],
   "new_event": [
-   737,
-   20742.9
+   801,
+   22708.92
   ],
   "": [
-   2,
-   114.62
+   3,
+   149.74
   ]
  },
  "by_frequency": {
   "one_off": [
-   3220,
-   43716.82
+   3240,
+   45126.51
   ],
   "custom": [
-   1116,
-   36333.63
+   1128,
+   36904.81
   ],
   "monthly": [
-   1424,
-   26031.96
+   1461,
+   26836.99
   ],
   "weekly": [
-   399,
-   15655.11
+   420,
+   15956.3
   ],
   "annual": [
    476,
@@ -99,12 +103,12 @@
  },
  "crypto": {
   "one_off": [
-   25,
-   428.13
+   34,
+   856.52
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1262,
+ "new_programs_today": 1266,
  "vanished_today": 21,
  "top_series": [
   [
@@ -259,7 +263,14 @@
    8,
    800.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
+  ],
+  [
+   "KXONIONACT",
+   4,
+   784.77,
+   "Politics",
+   "other"
   ],
   [
    "KXOPENSOURCESHARE",
@@ -273,13 +284,6 @@
    19,
    730.24,
    "Science and Technology",
-   "other"
-  ],
-  [
-   "KXFEDERALCHARGE",
-   47,
-   728.78,
-   "Politics",
    "other"
   ]
  ],
