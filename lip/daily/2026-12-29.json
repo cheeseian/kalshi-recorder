@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 24,
- "last_run": "2026-12-29T19:04:13Z",
- "active_max": 6802,
- "active_last": 6802,
- "usd_per_day_active_last": 135160.01,
+ "runs": 25,
+ "last_run": "2026-12-29T20:04:19Z",
+ "active_max": 6921,
+ "active_last": 6921,
+ "usd_per_day_active_last": 137594.79,
  "by_class": {
   "thin_ladder": [
-   3640,
-   69458.84
+   3647,
+   69731.91
   ],
   "other": [
-   2506,
-   38863.02
+   2616,
+   41127.19
   ],
   "ladder": [
-   656,
-   26838.16
+   658,
+   26735.68
   ]
  },
  "by_category": {
@@ -25,8 +25,8 @@
    31688.08
   ],
   "Financials": [
-   1354,
-   19674.65
+   1363,
+   19845.25
   ],
   "Politics": [
    393,
@@ -41,8 +41,8 @@
    17510.8
   ],
   "Elections": [
-   1299,
-   11070.88
+   1409,
+   13335.06
   ],
   "Science and Technology": [
    405,
@@ -67,8 +67,8 @@
    112301.36
   ],
   "new_event": [
-   801,
-   22708.92
+   920,
+   25143.7
   ],
   "": [
    3,
@@ -77,8 +77,8 @@
  },
  "by_frequency": {
   "one_off": [
-   3240,
-   45126.51
+   3359,
+   47561.29
   ],
   "custom": [
    1128,
@@ -171,6 +171,13 @@
    "KXRPRESPRIMARY",
    316,
    2257.54,
+   "Elections",
+   "other"
+  ],
+  [
+   "KXLOCALELECTION",
+   92,
+   1834.51,
    "Elections",
    "other"
   ],
@@ -278,13 +285,6 @@
    768.63,
    "Science and Technology",
    "thin_ladder"
-  ],
-  [
-   "KXWAYMOCITY",
-   19,
-   730.24,
-   "Science and Technology",
-   "other"
   ]
  ],
  "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
