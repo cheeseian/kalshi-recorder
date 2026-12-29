@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 18,
- "last_run": "2026-12-29T14:00:30Z",
+ "runs": 19,
+ "last_run": "2026-12-29T14:33:23Z",
  "active_max": 6557,
- "active_last": 6455,
- "usd_per_day_active_last": 133565.89,
+ "active_last": 6444,
+ "usd_per_day_active_last": 133412.17,
  "by_class": {
   "thin_ladder": [
-   3376,
-   72342.17
+   3354,
+   71638.88
   ],
   "other": [
-   2504,
-   37752.77
+   2493,
+   37599.06
   ],
   "ladder": [
-   575,
-   23470.94
+   597,
+   24174.23
   ]
  },
  "by_category": {
@@ -29,8 +29,8 @@
    25838.45
   ],
   "Economics": [
-   1003,
-   19185.87
+   992,
+   19032.15
   ],
   "Financials": [
    1312,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   5862,
-   116146.39
+   5851,
+   115992.68
   ],
   "new_event": [
    591,
@@ -89,8 +89,8 @@
    21563.18
   ],
   "annual": [
-   487,
-   9390.84
+   476,
+   9237.13
   ],
   "quarterly": [
    77,
@@ -105,7 +105,7 @@
  },
  "fast_programs": [],
  "new_programs_today": 873,
- "vanished_today": 10,
+ "vanished_today": 21,
  "top_series": [
   [
    "KXRT",
