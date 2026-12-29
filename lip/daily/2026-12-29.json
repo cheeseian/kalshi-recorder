@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 16,
- "last_run": "2026-12-29T12:33:24Z",
+ "runs": 17,
+ "last_run": "2026-12-29T13:33:17Z",
  "active_max": 6557,
  "active_last": 6455,
  "usd_per_day_active_last": 133565.89,
  "by_class": {
   "thin_ladder": [
-   3344,
-   70394.42
+   3352,
+   71061.72
   ],
   "other": [
    2504,
    37752.77
   ],
   "ladder": [
-   607,
-   25418.7
+   599,
+   24751.4
   ]
  },
  "by_category": {
@@ -104,7 +104,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 870,
+ "new_programs_today": 873,
  "vanished_today": 10,
  "top_series": [
   [
@@ -189,7 +189,7 @@
    22,
    2225.88,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXAAAGASM",
@@ -217,7 +217,7 @@
    12,
    1200.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXPRECIPNIGHTSWEEKENDS",
