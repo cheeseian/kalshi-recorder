@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:23:11Z",
+ "updated": "2026-12-29T10:28:42Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -140,14 +140,42 @@
    "spec": 10.0,
    "pilot": 2.0,
    "note": "pilot_proposal.md: 2 contracts; the prospective spec scores 10"
+  },
+  {
+   "event": "KXBTCD-26DEC2817",
+   "item": "quote_source",
+   "spec": "1m candle at t: 0.03/0.04",
+   "pilot": "live orderbook: 0.03/0.04",
+   "note": "same prices"
+  },
+  {
+   "event": "KXBTCD-26DEC2817",
+   "item": "size_known",
+   "spec": 10.0,
+   "pilot": 2.0,
+   "note": "pilot_proposal.md: 2 contracts; the prospective spec scores 10"
+  },
+  {
+   "event": "KXETHD-26DEC2817",
+   "item": "quote_source",
+   "spec": "1m candle at t: 0.01/0.02",
+   "pilot": "live orderbook: 0.01/0.02",
+   "note": "same prices"
+  },
+  {
+   "event": "KXETHD-26DEC2817",
+   "item": "size_known",
+   "spec": 10.0,
+   "pilot": 2.0,
+   "note": "pilot_proposal.md: 2 contracts; the prospective spec scores 10"
   }
  ],
  "h146": {
   "counts": {
-   "quotes": 144,
+   "quotes": 161,
    "fair_mismatch": 0,
    "few_mids": 0,
-   "spec_bids": 3529,
+   "spec_bids": 3719,
    "missing_cross": 0,
    "missing_other": 0,
    "stale_price": 691,
@@ -156,19 +184,19 @@
    "inside_3d": 0,
    "max_bids_per_event": 9,
    "skipped_shard_max": 77,
-   "skipped_book_max": 54,
+   "skipped_book_max": 55,
    "not_placed_cap_max": 15,
-   "late_quotes": 22,
+   "late_quotes": 25,
    "missing_hours": 0,
-   "veto_unavailable": 11,
+   "veto_unavailable": 14,
    "approved_veto": 0,
-   "approved_cap": 1506,
-   "approved_cap_per_hour_mean": 10.46,
+   "approved_cap": 1566,
+   "approved_cap_per_hour_mean": 9.73,
    "approved_cap_per_hour_max": 15,
-   "approved_half_size": 99,
-   "approved_quote_gap_rows": 264,
-   "approved_quote_gap_differ": 68,
-   "approved_quote_gap_mean_c": 0.119,
+   "approved_half_size": 111,
+   "approved_quote_gap_rows": 436,
+   "approved_quote_gap_differ": 114,
+   "approved_quote_gap_mean_c": 0.099,
    "approved_quote_gap_max_c": 3.0,
    "approved_quote_gap_bid_changes": 1,
    "worst_event": "KXBTCY-27JAN0100 at 2026-12-27T17:00:00Z"

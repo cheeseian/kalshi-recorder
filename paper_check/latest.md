@@ -1,18 +1,18 @@
-# Daily paper check (2026-12-28 UTC; monitoring, not a trial)
+# Daily paper check (2026-12-29 UTC; monitoring, not a trial)
 
-Updated 2026-12-28T20:23:11Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
+Updated 2026-12-29T10:28:42Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
 
 ## H149 far-OTM 5pm maker NO (frozen prospective rule, 10 ct)
 
-- Expiries 5; orders placed 10 of 10 (drops {}); scored 10, awaiting settlement 0
+- Expiries 6; orders placed 12 of 12 (drops {}); scored 12, awaiting settlement 0
 - Print-through fills: **5 orders, 50.0 ct** (1-ct variant 5.0); fill-dates **4 / 60**; random-side control fills 50.0 ct
-- Cancelled before the close 1; orders with q <= 0.97: 5
+- Cancelled before the close 2; orders with q <= 0.97: 6
 - At risk (max per day): $19.6 at 10 ct, $3.92 at the pilot's 2 ct
-- L2 cross-check: {'final': 10, 'recorded': 10, 'share_recorded': 1.0, 'median_queue_ahead': 551.0, 'queue_fill_contracts': 60.0, 'sweeps_checked': 5, 'sweeps_confirmed': 5, 'print_fill_contracts_on_recorded': 50.0}
-- H161 (W/H vs weekday, counts only): {'wh': {'orders': 8, 'scored': 8, 'fill_dates': 4, 'contracts': 50.0}, 'weekday': {'orders': 2, 'scored': 2, 'fill_dates': 0, 'contracts': 0}}; W/H fill-dates needed 20
+- L2 cross-check: {'final': 12, 'recorded': 12, 'share_recorded': 1.0, 'median_queue_ahead': 678.8850000000002, 'queue_fill_contracts': 60.0, 'sweeps_checked': 5, 'sweeps_confirmed': 5, 'print_fill_contracts_on_recorded': 50.0}
+- H161 (W/H vs weekday, counts only): {'wh': {'orders': 10, 'scored': 10, 'fill_dates': 4, 'contracts': 50.0}, 'weekday': {'orders': 2, 'scored': 2, 'fill_dates': 0, 'contracts': 0}}; W/H fill-dates needed 20
 - P&L: sealed until the official evaluation (H149-prosp / H161-prosp: no interim P&L looks)
 - Kill: P&L-based kill rules sealed; fill-after-cancel cannot occur under the print-through rule (fills counted only before the cancel)
-- Dry runner (pilot-data 2026-12-28.json): {'kill': None, 'at_risk': 3.88, 'cap': 3.96, 'filled_orders': 0, 'rules': {'realized<=-3.00': False, 'losing_fills>=3': False, 'fill_after_cancel_level': False}, 'live_start': None}
+- Dry runner (pilot-data 2026-12-29.json): {'kill': None, 'at_risk': 0, 'cap': 3.96, 'filled_orders': 0, 'rules': {'realized<=-3.00': False, 'losing_fills>=3': False, 'fill_after_cancel_level': False}, 'live_start': None}
 
 ### H149 rule drift (spec vs dry runner)
 
@@ -38,23 +38,27 @@ Updated 2026-12-28T20:23:11Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 | KXBTCD-26DEC2717 | size_known | 10.0 | 2.0 | pilot_proposal.md: 2 contracts; the prospective spec scores 10 |
 | KXETHD-26DEC2717 | quote_source | 1m candle at t: 0.0/0.01 | live orderbook: None/0.01 | prices differ |
 | KXETHD-26DEC2717 | size_known | 10.0 | 2.0 | pilot_proposal.md: 2 contracts; the prospective spec scores 10 |
+| KXBTCD-26DEC2817 | quote_source | 1m candle at t: 0.03/0.04 | live orderbook: 0.03/0.04 | same prices |
+| KXBTCD-26DEC2817 | size_known | 10.0 | 2.0 | pilot_proposal.md: 2 contracts; the prospective spec scores 10 |
+| KXETHD-26DEC2817 | quote_source | 1m candle at t: 0.01/0.02 | live orderbook: 0.01/0.02 | same prices |
+| KXETHD-26DEC2817 | size_known | 10.0 | 2.0 | pilot_proposal.md: 2 contracts; the prospective spec scores 10 |
 
 ## H146 dump catcher
 
-- Paper shadow (data-h146-shadow, updated 2026-12-28T20:08:21Z, L2 through 2026-12-28T18:20:41Z): fills 0, closed trips 0 / 40, realized $0, None c/ct (90% CI None), open 0, resting 13, max at risk $4.99, paper kill None, queue {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
-- L2 coverage by day: {'2026-12-23': 0.258, '2026-12-24': 0.864, '2026-12-25': 0.85, '2026-12-26': 0.867, '2026-12-27': 0.866, '2026-12-28': 0.621}
-- Dry runner: {'kill': None, 'at_risk': 4.755, 'cap': 5.0, 'fills': 0, 'rules': {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}, 'live_start': None}
-- Eligible universe (public /markets, >= 3 d to close): shard 0 in the runner's series 73, other shards 74, spec-only series 0; last shard-0 market eligible until **2026-12-29T05:00:00Z**
-- Runner's last quote: universe 147, eligible 19, skipped {'shard': 74, 'days': 0, 'book': 53, 'mids': 1, 'conflict': 0}
+- Paper shadow (data-h146-shadow, updated 2026-12-29T09:58:44Z, L2 through 2026-12-29T04:35:01Z): fills 0, closed trips 0 / 40, realized $0, None c/ct (90% CI None), open 0, resting 13, max at risk $4.99, paper kill None, queue {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
+- L2 coverage by day: {'2026-12-23': 0.258, '2026-12-24': 0.864, '2026-12-25': 0.85, '2026-12-26': 0.867, '2026-12-27': 0.866, '2026-12-28': 0.801, '2026-12-29': 0.18}
+- Dry runner: {'kill': None, 'at_risk': 0, 'cap': 5.0, 'fills': 0, 'rules': {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}, 'live_start': None}
+- Eligible universe (public /markets, >= 3 d to close): shard 0 in the runner's series 0, other shards 43, spec-only series 0; last shard-0 market eligible until **None**
+- Runner's last quote: universe 147, eligible 0, skipped {'shard': 74, 'days': 73, 'book': 0, 'mids': 0, 'conflict': 0}
 
 ### H146 rule drift (prospective_spec vs dry runner, cumulative over hourly quotes)
 
 | item | count |
 |---|---|
-| quotes | 144 |
+| quotes | 161 |
 | fair_mismatch | 0 |
 | few_mids | 0 |
-| spec_bids | 3529 |
+| spec_bids | 3719 |
 | missing_cross | 0 |
 | missing_other | 0 |
 | stale_price | 691 |
@@ -63,11 +67,11 @@ Updated 2026-12-28T20:23:11Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 | inside_3d | 0 |
 | max_bids_per_event | 9 |
 | skipped_shard_max | 77 |
-| skipped_book_max | 54 |
+| skipped_book_max | 55 |
 | not_placed_cap_max | 15 |
-| late_quotes | 22 |
+| late_quotes | 25 |
 | missing_hours | 0 |
-| veto_unavailable | 11 |
+| veto_unavailable | 14 |
 | worst_event | KXBTCY-27JAN0100 at 2026-12-27T17:00:00Z |
 
 ### H146 approved deviations (owner-approved pilot proposal; reported, not drift)
@@ -75,13 +79,13 @@ Updated 2026-12-28T20:23:11Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 | item | count |
 |---|---|
 | approved_veto | 0 |
-| approved_cap | 1506 |
-| approved_cap_per_hour_mean | 10.46 |
+| approved_cap | 1566 |
+| approved_cap_per_hour_mean | 9.73 |
 | approved_cap_per_hour_max | 15 |
-| approved_half_size | 99 |
-| approved_quote_gap_rows | 264 |
-| approved_quote_gap_differ | 68 |
-| approved_quote_gap_mean_c | 0.119 |
+| approved_half_size | 111 |
+| approved_quote_gap_rows | 436 |
+| approved_quote_gap_differ | 114 |
+| approved_quote_gap_mean_c | 0.099 |
 | approved_quote_gap_max_c | 3.0 |
 | approved_quote_gap_bid_changes | 1 |
 - approved_veto: DVOL veto (pilot_proposal.md Rule: skip a bid when the model puts the side's fair below bid + 5c)
