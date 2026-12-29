@@ -135,6 +135,11 @@ null
 null,
 null
 ],
+"KXAMCON":[
+0,
+null,
+null
+],
 "KXAMCPI":[
 0,
 null,
@@ -421,6 +426,21 @@ null,
 null
 ],
 "KXCHWYEARN":[
+0,
+null,
+null
+],
+"KXCLCPIYOY":[
+0,
+null,
+null
+],
+"KXCLGDPYOY":[
+0,
+null,
+null
+],
+"KXCLUNEMP":[
 0,
 null,
 null
@@ -10229,6 +10249,12 @@ null
 "one_off",
 "baseline",
 "AMC Foot Traffic"
+],
+"KXAMCON":[
+"Economics",
+"annual",
+"2026-12-29T18:52:03Z",
+"Armenia annual construction spending"
 ],
 "KXAMCPI":[
 "Economics",
@@ -22128,6 +22154,12 @@ null
 "baseline",
 "When will Clayton become Director of National Intelligence?"
 ],
+"KXCLCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-29T18:52:03Z",
+"Chile inflation rate YoY"
+],
 "KXCLDPLAY":[
 "Entertainment",
 "one_off",
@@ -22151,6 +22183,12 @@ null
 "monthly",
 "baseline",
 "Cleveland monthly snowfall"
+],
+"KXCLGDPYOY":[
+"Economics",
+"quarterly",
+"2026-12-29T18:52:03Z",
+"Chile real GDP growth YoY"
 ],
 "KXCLIMBING":[
 "Sports",
@@ -22469,6 +22507,12 @@ null
 "custom",
 "baseline",
 "Point Total"
+],
+"KXCLUNEMP":[
+"Economics",
+"monthly",
+"2026-12-29T18:52:03Z",
+"Chile unemployment rate"
 ],
 "KXCMA":[
 "Entertainment",
