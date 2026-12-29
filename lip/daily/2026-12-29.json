@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 29,
- "last_run": "2026-12-29T23:04:43Z",
- "active_max": 7039,
- "active_last": 7039,
- "usd_per_day_active_last": 140393.56,
+ "runs": 30,
+ "last_run": "2026-12-29T23:35:07Z",
+ "active_max": 7040,
+ "active_last": 7040,
+ "usd_per_day_active_last": 140406.94,
  "by_class": {
   "thin_ladder": [
-   3774,
-   72702.12
+   3763,
+   72418.56
   ],
   "other": [
    2646,
    41936.12
   ],
   "ladder": [
-   619,
-   25755.32
+   631,
+   26052.26
   ]
  },
  "by_category": {
@@ -25,8 +25,8 @@
    32193.22
   ],
   "Financials": [
-   1372,
-   19981.3
+   1373,
+   19994.68
   ],
   "Politics": [
    396,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   6013,
-   113126.95
+   6014,
+   113140.33
   ],
   "new_event": [
    1023,
@@ -77,8 +77,8 @@
  },
  "by_frequency": {
   "one_off": [
-   3369,
-   47748.47
+   3370,
+   47761.85
   ],
   "custom": [
    1128,
@@ -116,7 +116,7 @@
    170,
    17000.0,
    "Entertainment",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXDPRESPRIMARY",
