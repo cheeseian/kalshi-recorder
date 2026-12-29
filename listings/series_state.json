@@ -706,7 +706,7 @@ null
 "baseline"
 ],
 "KXGOLDH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -831,6 +831,21 @@ null,
 null
 ],
 "KXIDUE":[
+0,
+null,
+null
+],
+"KXILCPIYOY":[
+0,
+null,
+null
+],
+"KXILGDP":[
+0,
+null,
+null
+],
+"KXILUNEMP":[
 0,
 null,
 null
@@ -1236,7 +1251,7 @@ null
 "baseline"
 ],
 "KXPALLADIUMH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1261,7 +1276,7 @@ null
 "baseline"
 ],
 "KXPLATINUMH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1331,7 +1346,7 @@ null
 "baseline"
 ],
 "KXSILVERH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1726,7 +1741,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1746,7 +1761,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1766,7 +1781,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1776,7 +1791,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1806,7 +1821,7 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1841,7 +1856,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1851,7 +1866,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1881,7 +1896,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1891,7 +1906,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1901,7 +1916,7 @@ null,
 null
 ],
 "KXUSDZARAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1971,7 +1986,7 @@ null
 "baseline"
 ],
 "KXWTIH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -45540,11 +45555,23 @@ null
 "baseline",
 "IL 9 Democratic primary"
 ],
+"KXILCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-29T23:00:41Z",
+"Israel inflation rate YoY"
+],
 "KXILDSENMOV":[
 "Elections",
 "one_off",
 "baseline",
 "Illinois Democratic Senate nomination: margin of victory"
+],
+"KXILGDP":[
+"Economics",
+"quarterly",
+"2026-12-29T23:00:41Z",
+"Israel real GDP growth (annualized)"
 ],
 "KXILHPIYOY":[
 "Economics",
@@ -45581,6 +45608,12 @@ null
 "one_off",
 "baseline",
 "Illinois State Legislature control"
+],
+"KXILUNEMP":[
+"Economics",
+"monthly",
+"2026-12-29T23:00:41Z",
+"Israel unemployment rate"
 ],
 "KXIMAGEAI":[
 "Science and Technology",
