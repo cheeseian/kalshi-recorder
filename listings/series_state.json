@@ -706,7 +706,7 @@ null
 "baseline"
 ],
 "KXGOLDH":[
-1,
+0,
 "2026-12-29",
 "baseline"
 ],
@@ -761,6 +761,16 @@ null,
 null
 ],
 "KXHOUSERULEFAIL":[
+0,
+null,
+null
+],
+"KXHURRLANDFL":[
+0,
+null,
+null
+],
+"KXHURRLANDFL3":[
 0,
 null,
 null
@@ -826,7 +836,7 @@ null,
 null
 ],
 "KXINX15M":[
-1,
+0,
 "2026-12-29",
 "2026-12-23T15:06:08Z"
 ],
@@ -1311,7 +1321,7 @@ null
 "baseline"
 ],
 "KXSILVERH":[
-1,
+0,
 "2026-12-29",
 "baseline"
 ],
@@ -1796,7 +1806,7 @@ null
 "baseline"
 ],
 "KXUSDMXNAH":[
-1,
+0,
 "2026-12-29",
 "2026-12-23T13:05:55Z"
 ],
@@ -1861,7 +1871,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1881,7 +1891,7 @@ null,
 null
 ],
 "KXUSDZARAH":[
-1,
+0,
 "2026-12-29",
 "baseline"
 ],
@@ -44901,6 +44911,18 @@ null
 "custom",
 "baseline",
 "Hurricane Names"
+],
+"KXHURRLANDFL":[
+"Climate and Weather",
+"custom",
+"2026-12-29T21:00:39Z",
+"Florida hurricane landfall (No Keys)"
+],
+"KXHURRLANDFL3":[
+"Climate and Weather",
+"custom",
+"2026-12-29T21:00:39Z",
+"Florida Cat 3+ landfall (No Keys)"
 ],
 "KXHURRLANDFL4":[
 "Climate and Weather",
