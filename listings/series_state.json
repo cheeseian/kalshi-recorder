@@ -130,7 +130,22 @@ null
 null,
 null
 ],
+"KXAMCPI":[
+0,
+null,
+null
+],
 "KXAMDEARN":[
+0,
+null,
+null
+],
+"KXAMEMP":[
+0,
+null,
+null
+],
+"KXAMGDP":[
 0,
 null,
 null
@@ -1626,7 +1641,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1656,7 +1671,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1676,7 +1691,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-29",
 "baseline"
 ],
@@ -1726,7 +1741,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1741,7 +1756,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1761,7 +1776,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1771,7 +1786,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-1,
+0,
 "2026-12-29",
 "baseline"
 ],
@@ -1791,7 +1806,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -10184,6 +10199,12 @@ null
 "baseline",
 "AMC Foot Traffic"
 ],
+"KXAMCPI":[
+"Economics",
+"monthly",
+"2026-12-29T16:29:39Z",
+"Armenia inflation rate YoY"
+],
 "KXAMD":[
 "Financials",
 "quarterly",
@@ -10225,6 +10246,12 @@ null
 "quarterly",
 "baseline",
 "AMD total revenue"
+],
+"KXAMEMP":[
+"Economics",
+"quarterly",
+"2026-12-29T16:29:39Z",
+"Armenia employed population"
 ],
 "KXAMEND22":[
 "Politics",
@@ -10273,6 +10300,12 @@ null
 "one_off",
 "baseline",
 "Ames v. Ohio Department of Youth Services"
+],
+"KXAMGDP":[
+"Economics",
+"quarterly",
+"2026-12-29T16:29:39Z",
+"Armenia real GDP growth YoY"
 ],
 "KXAMGN":[
 "Financials",
