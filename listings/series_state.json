@@ -130,6 +130,11 @@ null
 null,
 null
 ],
+"KXAMBRANDY":[
+0,
+null,
+null
+],
 "KXAMCPI":[
 0,
 null,
@@ -336,6 +341,11 @@ null,
 null
 ],
 "KXCAVAEARN":[
+0,
+null,
+null
+],
+"KXCBDARMENIA":[
 0,
 null,
 null
@@ -1691,7 +1701,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1786,7 +1796,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -10186,6 +10196,12 @@ null
 "one_off",
 "baseline",
 "Nick Adams"
+],
+"KXAMBRANDY":[
+"Economics",
+"annual",
+"2026-12-29T17:29:44Z",
+"Armenian brandy production"
 ],
 "KXAMCCEOCHANGE":[
 "Financials",
@@ -20170,6 +20186,12 @@ null
 "custom",
 "baseline",
 "Chinese Basketball Association Total "
+],
+"KXCBDARMENIA":[
+"Economics",
+"custom",
+"2026-12-29T17:29:44Z",
+"Central Bank of Armenia rate decision"
 ],
 "KXCBDCBAN":[
 "Politics",
