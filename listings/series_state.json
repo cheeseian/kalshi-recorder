@@ -266,7 +266,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -461,7 +461,7 @@ null,
 null
 ],
 "KXCOPPER15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -701,7 +701,7 @@ null,
 null
 ],
 "KXGOLD15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -841,6 +841,11 @@ null,
 null
 ],
 "KXILGDP":[
+0,
+null,
+null
+],
+"KXILNHSALES":[
 0,
 null,
 null
@@ -1091,7 +1096,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1246,7 +1251,7 @@ null,
 null
 ],
 "KXPALLADIUM15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1271,7 +1276,7 @@ null,
 null
 ],
 "KXPLATINUM15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1341,7 +1346,7 @@ null
 "baseline"
 ],
 "KXSILVER15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1826,7 +1831,7 @@ null
 "baseline"
 ],
 "KXUSDMXN15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -1981,7 +1986,7 @@ null,
 null
 ],
 "KXWTI15M":[
-0,
+1,
 "2026-12-29",
 "baseline"
 ],
@@ -45578,6 +45583,12 @@ null
 "annual",
 "baseline",
 "Illinois home prices"
+],
+"KXILNHSALES":[
+"Economics",
+"monthly",
+"2026-12-29T23:31:02Z",
+"Israel new home sales"
 ],
 "KXILNUCLEAR":[
 "Economics",
