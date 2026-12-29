@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 26,
- "last_run": "2026-12-29T21:04:29Z",
- "active_max": 6945,
- "active_last": 6945,
- "usd_per_day_active_last": 138006.4,
+ "runs": 27,
+ "last_run": "2026-12-29T21:37:38Z",
+ "active_max": 6954,
+ "active_last": 6954,
+ "usd_per_day_active_last": 138142.46,
  "by_class": {
   "thin_ladder": [
-   3689,
-   70900.12
+   3692,
+   71289.44
   ],
   "other": [
    2616,
    41127.19
   ],
   "ladder": [
-   640,
-   25979.09
+   646,
+   25725.82
   ]
  },
  "by_category": {
@@ -25,8 +25,8 @@
    31688.08
   ],
   "Financials": [
-   1363,
-   19845.25
+   1372,
+   19981.3
   ],
   "Politics": [
    393,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5998,
-   112301.36
+   6007,
+   112437.41
   ],
   "new_event": [
    944,
@@ -77,8 +77,8 @@
  },
  "by_frequency": {
   "one_off": [
-   3359,
-   47561.29
+   3368,
+   47697.34
   ],
   "custom": [
    1128,
@@ -235,21 +235,21 @@
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXHORMUZPEAK",
    11,
    1100.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXSUEZWEEKLY",
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXMLBCBA",
