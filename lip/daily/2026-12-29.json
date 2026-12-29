@@ -1,28 +1,28 @@
 {
  "day": "2026-12-29",
- "runs": 27,
- "last_run": "2026-12-29T21:37:38Z",
- "active_max": 6954,
- "active_last": 6954,
- "usd_per_day_active_last": 138142.46,
+ "runs": 28,
+ "last_run": "2026-12-29T22:04:35Z",
+ "active_max": 7032,
+ "active_last": 7032,
+ "usd_per_day_active_last": 139652.88,
  "by_class": {
   "thin_ladder": [
-   3692,
-   71289.44
+   3745,
+   72004.35
   ],
   "other": [
-   2616,
-   41127.19
+   2642,
+   41581.2
   ],
   "ladder": [
-   646,
-   25725.82
+   645,
+   26067.34
   ]
  },
  "by_category": {
   "Entertainment": [
-   1277,
-   31688.08
+   1303,
+   32142.08
   ],
   "Financials": [
    1372,
@@ -37,8 +37,8 @@
    19333.34
   ],
   "Climate and Weather": [
-   656,
-   17922.41
+   708,
+   18978.83
   ],
   "Elections": [
    1409,
@@ -67,8 +67,8 @@
    112437.41
   ],
   "new_event": [
-   944,
-   25555.31
+   1022,
+   27065.74
   ],
   "": [
    3,
@@ -93,8 +93,8 @@
    15956.3
   ],
   "annual": [
-   500,
-   9648.74
+   578,
+   11159.16
   ],
   "quarterly": [
    77,
@@ -249,7 +249,7 @@
    11,
    1100.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXMLBCBA",
