@@ -145,12 +145,22 @@ null
 null,
 null
 ],
+"KXAMEAIYOY":[
+0,
+null,
+null
+],
 "KXAMEMP":[
 0,
 null,
 null
 ],
 "KXAMGDP":[
+0,
+null,
+null
+],
+"KXAMIPYOY":[
 0,
 null,
 null
@@ -1611,6 +1621,11 @@ null,
 null
 ],
 "KXUKSERVCPI":[
+0,
+null,
+null
+],
+"KXUNITEDCUPSETWINNER":[
 0,
 null,
 null
@@ -10263,6 +10278,12 @@ null
 "baseline",
 "AMD total revenue"
 ],
+"KXAMEAIYOY":[
+"Economics",
+"monthly",
+"2026-12-29T18:00:07Z",
+"Armenia economic activity growth"
+],
 "KXAMEMP":[
 "Economics",
 "quarterly",
@@ -10346,6 +10367,12 @@ null
 "quarterly",
 "baseline",
 "Amgen total revenue"
+],
+"KXAMIPYOY":[
+"Economics",
+"monthly",
+"2026-12-29T18:00:07Z",
+"Armenia industrial production growth"
 ],
 "KXAMODEIMENTION":[
 "Mentions",
@@ -100220,6 +100247,12 @@ null
 "custom",
 "baseline",
 "United Cup Tennis Match"
+],
+"KXUNITEDCUPSETWINNER":[
+"Sports",
+"one_off",
+"2026-12-29T18:00:07Z",
+"United Cup Set Winner"
 ],
 "KXUNIVERSALCHILDCARE":[
 "Politics",
