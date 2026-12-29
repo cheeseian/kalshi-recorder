@@ -745,6 +745,16 @@ null
 null,
 null
 ],
+"KXHIGHTTPA":[
+0,
+null,
+null
+],
+"KXHIGHTWPB":[
+0,
+null,
+null
+],
 "KXHIMSEARN":[
 0,
 null,
@@ -926,6 +936,16 @@ null,
 null
 ],
 "KXLINKD":[
+0,
+null,
+null
+],
+"KXLOWTTPA":[
+0,
+null,
+null
+],
+"KXLOWTWPB":[
 0,
 null,
 null
@@ -1841,7 +1861,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-1,
+0,
 "2026-12-29",
 "baseline"
 ],
@@ -43250,6 +43270,12 @@ null
 "baseline",
 "San Francisco High Temperature Daily"
 ],
+"KXHIGHTTPA":[
+"Climate and Weather",
+"daily",
+"2026-12-29T20:00:36Z",
+"Highest temperature in Tampa"
+],
 "KXHIGHTTTN":[
 "Climate and Weather",
 "daily",
@@ -43267,6 +43293,12 @@ null
 "daily",
 "baseline",
 "Daily high temp Hong Kong"
+],
+"KXHIGHTWPB":[
+"Climate and Weather",
+"daily",
+"2026-12-29T20:00:36Z",
+"Highest temperature in West Palm Beach"
 ],
 "KXHIGHTWSSS":[
 "Climate and Weather",
@@ -54236,6 +54268,12 @@ null
 "baseline",
 "Lowest Temperature San Francisco"
 ],
+"KXLOWTTPA":[
+"Climate and Weather",
+"daily",
+"2026-12-29T20:00:36Z",
+"Lowest temperature in Tampa"
+],
 "KXLOWTTTN":[
 "Climate and Weather",
 "daily",
@@ -54253,6 +54291,12 @@ null
 "daily",
 "baseline",
 "Daily low temp Hong Kong"
+],
+"KXLOWTWPB":[
+"Climate and Weather",
+"daily",
+"2026-12-29T20:00:36Z",
+"Lowest temperature in West Palm Beach"
 ],
 "KXLOWTWSSS":[
 "Climate and Weather",
