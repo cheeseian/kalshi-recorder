@@ -1,22 +1,22 @@
 {
  "day": "2026-12-29",
- "runs": 13,
- "last_run": "2026-12-29T10:02:39Z",
+ "runs": 14,
+ "last_run": "2026-12-29T11:02:48Z",
  "active_max": 6557,
  "active_last": 6447,
  "usd_per_day_active_last": 133019.81,
  "by_class": {
   "thin_ladder": [
-   3355,
-   69875.18
+   3353,
+   70487.21
   ],
   "other": [
    2501,
    37709.01
   ],
   "ladder": [
-   591,
-   25435.62
+   593,
+   24823.59
   ]
  },
  "by_category": {
@@ -104,7 +104,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 854,
+ "new_programs_today": 857,
  "vanished_today": 10,
  "top_series": [
   [
