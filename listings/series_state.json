@@ -475,6 +475,11 @@ null
 null,
 null
 ],
+"KXCOCPIYOY":[
+0,
+null,
+null
+],
 "KXCOFFEE15M":[
 0,
 null,
@@ -485,10 +490,25 @@ null
 null,
 null
 ],
+"KXCOGDPYOY":[
+0,
+null,
+null
+],
 "KXCOPPER15M":[
 1,
 "2026-12-30",
 "baseline"
+],
+"KXCORETAIL":[
+0,
+null,
+null
+],
+"KXCOUE":[
+0,
+null,
+null
 ],
 "KXCRYPTOCOMP15M":[
 0,
@@ -22944,6 +22964,12 @@ null
 "baseline",
 "Cocoa Directional Weekly"
 ],
+"KXCOCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-30T19:04:01Z",
+"Colombia annual inflation"
+],
 "KXCOD":[
 "Sports",
 "custom",
@@ -23051,6 +23077,12 @@ null
 "weekly",
 "baseline",
 "Coffee Weekly price"
+],
+"KXCOGDPYOY":[
+"Economics",
+"quarterly",
+"2026-12-30T19:04:01Z",
+"Colombia real GDP growth YoY"
 ],
 "KXCOHPIYOY":[
 "Economics",
@@ -24426,6 +24458,12 @@ null
 "baseline",
 "C\u00f3rdoba Governor winner"
 ],
+"KXCORETAIL":[
+"Economics",
+"monthly",
+"2026-12-30T19:04:01Z",
+"Colombia retail sales growth YoY"
+],
 "KXCOREUND":[
 "Economics",
 "one_off",
@@ -24611,6 +24649,12 @@ null
 "one_off",
 "baseline",
 "ill event be confirmed"
+],
+"KXCOUE":[
+"Economics",
+"monthly",
+"2026-12-30T19:04:01Z",
+"Colombia unemployment rate"
 ],
 "KXCOUNTRYBTC":[
 "Crypto",
