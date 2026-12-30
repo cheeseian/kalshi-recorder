@@ -1,22 +1,22 @@
 {
  "day": "2026-12-30",
- "runs": 1,
- "last_run": "2026-12-30T00:35:11Z",
- "active_max": 7045,
- "active_last": 7045,
- "usd_per_day_active_last": 140475.11,
+ "runs": 2,
+ "last_run": "2026-12-30T01:35:16Z",
+ "active_max": 7046,
+ "active_last": 7046,
+ "usd_per_day_active_last": 140488.87,
  "by_class": {
   "thin_ladder": [
-   3747,
-   72228.01
+   3761,
+   73030.91
   ],
   "other": [
-   2646,
-   41936.12
+   2647,
+   41949.88
   ],
   "ladder": [
-   652,
-   26310.99
+   638,
+   25508.09
   ]
  },
  "by_category": {
@@ -49,8 +49,8 @@
    8426.27
   ],
   "Sports": [
-   383,
-   6507.57
+   384,
+   6521.33
   ],
   "Crypto": [
    34,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   6019,
-   113208.51
+   6020,
+   113222.27
   ],
   "new_event": [
    1023,
@@ -81,8 +81,8 @@
    47761.85
   ],
   "custom": [
-   1128,
-   36904.81
+   1129,
+   36918.58
   ],
   "monthly": [
    1464,
@@ -108,7 +108,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 3,
+ "new_programs_today": 24,
  "vanished_today": 0,
  "top_series": [
   [
@@ -193,7 +193,7 @@
    18,
    1800.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXEOWEEK",
