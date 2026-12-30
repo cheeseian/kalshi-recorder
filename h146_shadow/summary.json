@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:07:30Z",
+ "updated": "2026-12-30T20:33:01Z",
  "processed_through": "2026-12-30T16:27:05Z",
  "assets": 31,
  "fills": 0,
@@ -25,6 +25,7 @@
    "eligible_min": 25,
    "eligible_max": 27,
    "universe": 140,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.9,
@@ -36,6 +37,7 @@
    "eligible_min": 24,
    "eligible_max": 28,
    "universe": 140,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.955,
@@ -47,6 +49,7 @@
    "eligible_min": 21,
    "eligible_max": 28,
    "universe": 141,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.94,
@@ -58,6 +61,7 @@
    "eligible_min": 20,
    "eligible_max": 23,
    "universe": 150,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.99,
@@ -69,6 +73,7 @@
    "eligible_min": 19,
    "eligible_max": 22,
    "universe": 150,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.92,
@@ -80,6 +85,7 @@
    "eligible_min": 18,
    "eligible_max": 22,
    "universe": 150,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.915,
@@ -91,6 +97,7 @@
    "eligible_min": 0,
    "eligible_max": 18,
    "universe": 147,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": 4.98,
@@ -102,6 +109,7 @@
    "eligible_min": 0,
    "eligible_max": 0,
    "universe": 147,
+   "eligible_by_shard_max": {},
    "fills": 0,
    "trips_closed": 0,
    "max_at_risk": null,
@@ -109,5 +117,6 @@
    "coverage": 0.612
   }
  },
+ "by_shard": {},
  "bar": "H146-prosp: >= 40 fills with completed exit; mean > 0 with event-clustered 90% CI > 0 (read descriptively, spec shadow/spec.md)"
 }
