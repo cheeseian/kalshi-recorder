@@ -1,6 +1,6 @@
 {
  "date_et": "2026-12-30",
- "updated": "2026-12-30T21:21:17Z",
+ "updated": "2026-12-30T21:31:18Z",
  "mode": "dry",
  "creds": false,
  "stopped": false,
@@ -9,7 +9,7 @@
   "realized": 0,
   "losing_fills": 0,
   "filled_orders": 0,
-  "at_risk": 3.82,
+  "at_risk": 1.9,
   "cap": 3.96,
   "duration_over": null,
   "live_start": null,
@@ -78,7 +78,21 @@
     "action": "place"
    }
   ],
-  "level_hits_today": [],
+  "level_hits_today": [
+   {
+    "ts": "2026-12-30T21:30:37Z",
+    "t": 1798666237.601,
+    "kind": "h149_level_hit",
+    "mode": "dry",
+    "pilot": "h149",
+    "event": "KXBTCD-26DEC3017",
+    "ticker": "KXBTCD-26DEC3017-T49249.99",
+    "high": 48880.0,
+    "cancel_level": 48832.61,
+    "S0": 48415.24,
+    "K": 49249.99
+   }
+  ],
   "fills_today": [],
   "settles_today": [],
   "orders_today": [
@@ -137,6 +151,21 @@
      "cancel_level": 1574.1799999999998,
      "expires_ts": 1798668000.0
     }
+   },
+   {
+    "ts": "2026-12-30T21:30:37Z",
+    "t": 1798666237.601,
+    "kind": "cancel",
+    "mode": "dry",
+    "order_id": "dry-130f49370ffb43af",
+    "pilot": "h149",
+    "ticker": "KXBTCD-26DEC3017-T49249.99",
+    "side": "no",
+    "action": "buy",
+    "price": 0.96,
+    "remaining": 2.0,
+    "order_kind": "entry",
+    "reason": "spot high 48880.0 >= cancel level 48832.61"
    }
   ]
  },
