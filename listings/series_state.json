@@ -175,12 +175,32 @@ null
 null,
 null
 ],
+"KXAREMAE":[
+0,
+null,
+null
+],
 "KXARGCPTPP":[
 0,
 null,
 null
 ],
+"KXARGDPQOQ":[
+0,
+null,
+null
+],
 "KXARTEMIS3LAUNCH":[
+0,
+null,
+null
+],
+"KXARUE":[
+0,
+null,
+null
+],
+"KXARVEHPROD":[
 0,
 null,
 null
@@ -471,6 +491,11 @@ null
 "baseline"
 ],
 "KXCRYPTOCOMP15M":[
+0,
+null,
+null
+],
+"KXCRYPTOIPO":[
 0,
 null,
 null
@@ -11585,6 +11610,12 @@ null
 "baseline",
 "Arctic sea ice min extent"
 ],
+"KXAREMAE":[
+"Economics",
+"monthly",
+"2026-12-30T18:03:53Z",
+"Argentina economic activity growth YoY"
+],
 "KXARENASCORE":[
 "Science and Technology",
 "one_off",
@@ -11656,6 +11687,12 @@ null
 "custom",
 "baseline",
 "Argentina dollarizes its economy"
+],
+"KXARGDPQOQ":[
+"Economics",
+"quarterly",
+"2026-12-30T18:03:53Z",
+"Argentina real GDP growth QoQ"
 ],
 "KXARGENTINAHOUSETHIRD":[
 "Elections",
@@ -12191,11 +12228,23 @@ null
 "baseline",
 "Art auction prices"
 ],
+"KXARUE":[
+"Economics",
+"quarterly",
+"2026-12-30T18:03:53Z",
+"Argentina unemployment rate"
+],
 "KXARUNAMILLERANNOUNCEOUT":[
 "Politics",
 "one_off",
 "baseline",
 "Aruna Miller out as Lieutenant Governor of Maryland?"
+],
+"KXARVEHPROD":[
+"Economics",
+"monthly",
+"2026-12-30T18:03:53Z",
+"Argentina vehicle production"
 ],
 "KXASEANADVANCE":[
 "Sports",
@@ -25462,6 +25511,12 @@ null
 "custom",
 "baseline",
 "Crypto Fight Night"
+],
+"KXCRYPTOIPO":[
+"Financials",
+"custom",
+"2026-12-30T18:03:53Z",
+"Crypto IPO"
 ],
 "KXCRYPTOLEAD15M":[
 "Crypto",
