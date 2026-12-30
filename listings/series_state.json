@@ -756,7 +756,7 @@ null
 "baseline"
 ],
 "KXGOLDH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -926,7 +926,7 @@ null,
 null
 ],
 "KXINX15M":[
-1,
+0,
 "2026-12-30",
 "2026-12-23T15:06:08Z"
 ],
@@ -1076,6 +1076,11 @@ null,
 null
 ],
 "KXMEXICODROUGHT":[
+0,
+null,
+null
+],
+"KXMLBHALLOFFAME":[
 0,
 null,
 null
@@ -1416,7 +1421,7 @@ null
 "baseline"
 ],
 "KXSILVERH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1901,7 +1906,7 @@ null
 "baseline"
 ],
 "KXUSDMXNAH":[
-1,
+0,
 "2026-12-30",
 "2026-12-23T13:05:55Z"
 ],
@@ -1966,7 +1971,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1986,7 +1991,7 @@ null,
 null
 ],
 "KXUSDZARAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -58638,6 +58643,12 @@ null
 "custom",
 "baseline",
 "Pro Baseball Hits Allowed"
+],
+"KXMLBHALLOFFAME":[
+"Sports",
+"custom",
+"2026-12-30T21:04:15Z",
+"Pro Baseball Hall of Fame"
 ],
 "KXMLBHIT":[
 "Sports",
