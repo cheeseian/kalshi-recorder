@@ -192,3 +192,9 @@ KXDOGED
 !KXSILVERH  # auto 2026-12-27 relisted Commodities hourly
 !KXUSDCNHAH  # auto 2026-12-27 relisted Financials hourly
 !KXUSDCZKAH  # auto 2026-12-27 relisted Financials hourly
+!KXSOL55VS65  # auto 2026-12-28 new_series Crypto one_off
+!KXSOL50VS70  # auto 2026-12-28 new_series Crypto one_off
+!KXSOL45VS75  # auto 2026-12-28 new_series Crypto one_off
+!KXETH1500VS1600  # auto 2026-12-28 new_series Crypto one_off
+!KXETH1400VS1700  # auto 2026-12-28 new_series Crypto one_off
+!KXETH1300VS1800  # auto 2026-12-28 new_series Crypto one_off
