@@ -845,6 +845,11 @@ null
 null,
 null
 ],
+"KXILHTEXPORT":[
+0,
+null,
+null
+],
 "KXILNHSALES":[
 0,
 null,
@@ -1746,7 +1751,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1776,7 +1781,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1796,7 +1801,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1846,7 +1851,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1861,7 +1866,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1881,7 +1886,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1891,7 +1896,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1911,7 +1916,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -45583,6 +45588,12 @@ null
 "annual",
 "baseline",
 "Illinois home prices"
+],
+"KXILHTEXPORT":[
+"Economics",
+"monthly",
+"2026-12-30T16:03:37Z",
+"Israel high-tech service exports"
 ],
 "KXILNHSALES":[
 "Economics",
