@@ -1,6 +1,6 @@
 {
  "date_et": "2026-12-30",
- "updated": "2026-12-30T18:00:39Z",
+ "updated": "2026-12-30T18:10:40Z",
  "mode": "dry",
  "creds": false,
  "stopped": false,
@@ -167,12 +167,12 @@
   "orders_placed_today": 0,
   "cancels_today": 0,
   "last_quote": {
-   "ts": "2026-12-30T17:30:34Z",
-   "t": 1798651834.995,
+   "ts": "2026-12-30T18:01:21Z",
+   "t": 1798653681.73,
    "kind": "h146_quote",
    "mode": "dry",
    "pilot": "h146",
-   "hour": "2026-12-30T17:00:00Z",
+   "hour": "2026-12-30T18:00:00Z",
    "n_universe": 147,
    "skipped": {
     "shard": 74,
@@ -190,16 +190,7 @@
    "cap": 5.0,
    "cap_order": "longest-dated first, then cheaper",
    "stop_new": null,
-   "spot_dvol": {
-    "BTC": [
-     48701.17,
-     0.5987
-    ],
-    "ETH": [
-     1569.16,
-     0.6712
-    ]
-   },
+   "spot_dvol": {},
    "markets": []
   }
  }
