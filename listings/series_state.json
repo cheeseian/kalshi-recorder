@@ -170,6 +170,11 @@ null
 null,
 null
 ],
+"KXARCPIYOY":[
+0,
+null,
+null
+],
 "KXARGCPTPP":[
 0,
 null,
@@ -851,6 +856,11 @@ null,
 null
 ],
 "KXILNHSALES":[
+0,
+null,
+null
+],
+"KXILTOURIST":[
 0,
 null,
 null
@@ -1801,7 +1811,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1896,7 +1906,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -11550,6 +11560,12 @@ null
 "one_off",
 "baseline",
 "Testing Series"
+],
+"KXARCPIYOY":[
+"Economics",
+"monthly",
+"2026-12-30T17:03:47Z",
+"Argentina annual inflation"
 ],
 "KXARCRYPTO":[
 "Politics",
@@ -45630,6 +45646,12 @@ null
 "one_off",
 "baseline",
 "Illinois State Legislature control"
+],
+"KXILTOURIST":[
+"Economics",
+"monthly",
+"2026-12-30T17:03:47Z",
+"Israel tourist arrivals"
 ],
 "KXILUNEMP":[
 "Economics",
