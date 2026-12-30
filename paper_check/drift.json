@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:02:28Z",
+ "updated": "2026-12-30T17:20:12Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -200,7 +200,7 @@
  ],
  "h146": {
   "counts": {
-   "quotes": 188,
+   "quotes": 196,
    "fair_mismatch": 0,
    "few_mids": 0,
    "spec_bids": 3719,
@@ -219,7 +219,7 @@
    "veto_unavailable": 20,
    "approved_veto": 0,
    "approved_cap": 1566,
-   "approved_cap_per_hour_mean": 8.33,
+   "approved_cap_per_hour_mean": 7.99,
    "approved_cap_per_hour_max": 15,
    "approved_half_size": 111,
    "approved_quote_gap_rows": 436,
