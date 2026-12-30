@@ -866,8 +866,8 @@ null,
 null
 ],
 "KXINX15M":[
-0,
-"2026-12-29",
+1,
+"2026-12-30",
 "2026-12-23T15:06:08Z"
 ],
 "KXINXI":[
@@ -1746,7 +1746,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1756,7 +1756,7 @@ null,
 null
 ],
 "KXUSDCNYAH":[
-1,
+0,
 "2026-12-30",
 "2026-12-23T02:04:00Z"
 ],
@@ -1776,7 +1776,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1826,7 +1826,7 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1846,7 +1846,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1861,7 +1861,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1881,7 +1881,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -1911,7 +1911,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
