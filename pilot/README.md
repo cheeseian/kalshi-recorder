@@ -24,7 +24,7 @@ Approved by the owner on 2026-12-23. Rules: kalshi-edge `strategies/H149_far_otm
 | kill | realized <= -$3.00; 3 losing fills; any fill after the cancel level was seen | realized <= -$2.50; one event < -$1.50; mean < -5c/ct after 15 fills; < 30% of strict print-throughs filled us (from 5 print-throughs on) |
 | on kill | cancel all H149 orders; fills settle | cancel H146 entry bids; exits keep unwinding positions |
 | duration | 3 weeks from the first live order or 40 filled orders | 3 weeks or 40 entry fills |
-| shard | market's shard (2 for KXBTCD/KXETHD); size cut to shard cash | shard 0 only (`h146.ALLOWED_SHARDS`, default "0" or env `PILOT_H146_SHARDS`; free cash checked per shard) |
+| shard | market's shard (2 for KXBTCD/KXETHD); size cut to shard cash | shards 0 and 2 since 2026-12-30, when shard 0 emptied (pilot.yml env `PILOT_H146_SHARDS: "0,2"`; code default "0"; `h146.ALLOWED_SHARDS`; free cash checked per shard) |
 
 ## Implementation notes
 - **H149 timing.** The decision is made at 13:00 ET, with a 5 min grace; a run that starts later skips the day.

@@ -61,6 +61,9 @@ PILOT_H146_SERIES = {"KXBTCMAXY", "KXBTCMINY", "KXETHMAXY", "KXETHMINY", "KXBTCM
                      "KXETHMINMON", "KXBTCY", "KXETHY", "KXBTCPRICE", "KXBTCMAX100", "KXBTCMAX150", "KXBTCMAXW"}
 H146_OFFSET, H146_MIN, H146_DAYS, H146_SPREAD = 0.25, 0.10, 3.0, 0.30
 H146_HALF_ABOVE = 0.60
+# Shards the dry runner and shadow cover (pilot.yml PILOT_H146_SHARDS): 0 and 2 since 2026-12-30, when shard 0 emptied
+# (shadow/spec.md amendment 2026-12-30). Paper copies have no collateral, so the shard does not change the rule.
+H146_PAPER_SHARDS = (0, 2)
 # Deliberate deviations of the dry runner from prospective_spec.md that the owner approved with the pilot proposal
 # (2026-12-23, "H146: your proposed pilot, at most $5 at risk"). Counted under approved_* keys, NOT as drift, since
 # 2026-12-28 (before: missing_veto / missing_cap / size_not_1 counted them as drift).
@@ -772,8 +775,9 @@ def h146_drift(evs):
 
 def h146_runway(now, fetch=None):
     fetch = fetch or (lambda s: pub_api.paged("/markets", "markets", {"series_ticker": s, "status": "open", "limit": 1000}, max_pages=10))
-    out = dict(by_series={}, eligible_shard0=0, eligible_other_shards=0, eligible_not_in_pilot_series=0, last_shard0_eligible=None)
-    last0 = None
+    out = dict(by_series={}, eligible_shard0=0, eligible_other_shards=0, eligible_not_in_pilot_series=0, last_shard0_eligible=None,
+               eligible_by_shard={}, eligible_paper_shards=0, last_paper_eligible=None)
+    last0 = lastp = None
     for s in H146_SERIES:
         try:
             ms = fetch(s)
@@ -787,6 +791,12 @@ def h146_runway(now, fetch=None):
                 continue
             row["eligible"] += 1
             row["last_eligible"] = max(row["last_eligible"] or "", iso(ct - H146_DAYS * 86400))
+            sh = 0 if m.get("exchange_index") is None else m.get("exchange_index")
+            if s in PILOT_H146_SERIES:
+                out["eligible_by_shard"][str(sh)] = out["eligible_by_shard"].get(str(sh), 0) + 1
+                if sh in H146_PAPER_SHARDS:
+                    out["eligible_paper_shards"] += 1
+                    lastp = max(lastp or 0, ct - H146_DAYS * 86400)
             if m.get("exchange_index") in (0, None):
                 row["eligible_shard0"] += 1
                 if s in PILOT_H146_SERIES:
@@ -798,6 +808,7 @@ def h146_runway(now, fetch=None):
                 out["eligible_not_in_pilot_series"] += 1
         out["by_series"][s] = row
     out["last_shard0_eligible"] = iso(last0)
+    out["last_paper_eligible"] = iso(lastp)
     return out
 
 
@@ -865,11 +876,13 @@ def write_md(row, drift149, path):
           f"resting {sh.get('resting')}, max at risk ${sh.get('max_at_risk')}, paper kill {sh.get('kill')}, queue {sh.get('queue')}",
           f"- L2 coverage by day: {sh.get('coverage')}",
           f"- Dry runner: {row['pilot'].get('h146')}",
-          f"- Eligible universe (public /markets, >= 3 d to close): shard 0 in the runner's series {rw.get('eligible_shard0')}, "
-          f"other shards {rw.get('eligible_other_shards')}, spec-only series {rw.get('eligible_not_in_pilot_series')}; "
-          f"last shard-0 market eligible until **{rw.get('last_shard0_eligible')}**",
+          f"- Eligible universe (public /markets, >= 3 d to close, runner's series): by shard "
+          f"{rw.get('eligible_by_shard')}; on the paper shards {list(H146_PAPER_SHARDS)} {rw.get('eligible_paper_shards')} "
+          f"(shard 0 {rw.get('eligible_shard0')}, other shards {rw.get('eligible_other_shards')}), spec-only series "
+          f"{rw.get('eligible_not_in_pilot_series')}; last paper-shard market eligible until **{rw.get('last_paper_eligible')}** "
+          f"(shard 0: {rw.get('last_shard0_eligible')})",
           f"- Runner's last quote: universe {h146.get('last_quote', {}).get('n_universe')}, eligible "
-          f"{h146.get('last_quote', {}).get('n_eligible')}, skipped {h146.get('last_quote', {}).get('skipped')}\n",
+          f"{h146.get('last_quote', {}).get('n_eligible')} (by shard {h146.get('last_quote', {}).get('eligible_by_shard')}), skipped {h146.get('last_quote', {}).get('skipped')}\n",
           "### H146 rule drift (prospective_spec vs dry runner, cumulative over hourly quotes)\n",
           "| item | count |", "|---|---|"]
     L += [f"| {k} | {v} |" for k, v in dr["counts"].items() if not k.startswith("approved_")]
@@ -928,7 +941,7 @@ def main():
     row = dict(day=iso(now)[:10], updated=iso(now), h149=h149,
                h146=dict(shadow=shadow_summary(a.shadow, now), drift=dict(counts=counts, examples=examples),
                          runway={} if a.no_runway else h146_runway(now),
-                         last_quote={k: lastq.get(k) for k in ("hour", "n_universe", "n_eligible", "skipped", "not_placed_cap")}),
+                         last_quote={k: lastq.get(k) for k in ("hour", "n_universe", "n_eligible", "eligible_by_shard", "skipped", "not_placed_cap")}),
                pilot=pilot_status(a.pilot),
                drift_h149_counts={k: sum(1 for d in d149 if d["item"] == k) for k in sorted({d["item"] for d in d149})})
     upsert_daily(os.path.join(a.out, "daily.jsonl"), row)

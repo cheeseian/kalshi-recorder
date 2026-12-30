@@ -1,7 +1,7 @@
 """H146 live pilot: deep resting bids that catch dumps on long-dated BTC/ETH contracts (approved 2026-12-23).
 
 Universe: open markets in the series below (prospective_spec.md's list) on the allowed exchange shards (ALLOWED_SHARDS,
-shard 0 only until shard 2 is funded), >= 3 days to close, two-sided book with spread <= 30c,
+pilot.yml: shards 0 and 2 since 2026-12-30), >= 3 days to close, two-sided book with spread <= 30c,
 >= 3 valid hourly mids in the last 6 h. Fair = median of the as-of hourly mids (spread <= 30c) at the 6 whole hours in
 (H - 6 h, H]. Post-only YES bid at fair - 25c and NO bid at (1 - fair) - 25c (cents, rounded down), only when >= 10c;
 DVOL lognormal / barrier veto (skip a side when the model's fair < bid + 5c; no veto when the model cannot run).
@@ -37,8 +37,10 @@ P = "h146"
 SERIES = ["KXBTCMAXY", "KXBTCMINY", "KXETHMAXY", "KXETHMINY", "KXBTCMAXMON", "KXBTCMINMON", "KXETHMAXMON",
           "KXETHMINMON", "KXBTCY", "KXETHY", "KXBTCPRICE", "KXBTCMAX100", "KXBTCMAX150", "KXBTCMAXW"]
 TERMINAL = {"KXBTCY", "KXETHY"}
-# Exchange shards H146 may trade (collateral is per shard: an unfunded shard rejects orders). Shard 0 only; to add
-# shard 2 once it is funded, change the default to "0,2" (or set the env var PILOT_H146_SHARDS=0,2).
+# Exchange shards H146 may trade (collateral is per shard: an unfunded shard rejects orders, and free cash is checked
+# per shard before every live order). Code default shard 0; pilot.yml sets PILOT_H146_SHARDS=0,2 since 2026-12-30,
+# when the shard-0 universe emptied (every eligible market of the spec's series was on shard 2). A dry run has no
+# collateral, so the shard does not change the rule.
 ALLOWED_SHARDS = frozenset(int(x) for x in os.environ.get("PILOT_H146_SHARDS", "0").split(",") if x.strip())
 SHARDS = ALLOWED_SHARDS                      # old name
 MIN_DAYS, MAX_SPREAD, OFFSET, MIN_PRICE, VETO = 3.0, 0.30, 0.25, 0.10, 0.05
@@ -278,6 +280,7 @@ class H146:
         stop_new = self.kill_reason or (self.tr.stopped and "global STOP") or self.duration_over(now)
         rows, cands, eligible, note_rows = [], [], {}, {}
         skipped = {"shard": 0, "days": 0, "book": 0, "mids": 0, "conflict": 0}
+        by_shard = {}                     # eligible markets per exchange shard (str key, JSON-safe)
         for m in ms:
             tk = m["ticker"]
             self.markets[tk] = m
@@ -301,6 +304,7 @@ class H146:
                 skipped["mids"] += 1; continue
             self.fairs[tk] = (f, hour)
             eligible[tk] = f
+            by_shard[str(m.get("exchange_index"))] = by_shard.get(str(m.get("exchange_index")), 0) + 1
             coin = "ETH" if "ETH" in m["_series"] else "BTC"
             S, sig = coin_in.get(coin, (None, None))
             try:
@@ -308,7 +312,7 @@ class H146:
             except Exception:  # noqa: BLE001
                 pm = None
             yb_p, nb_p = bid_prices(f)
-            row = dict(ticker=tk, event=m["event_ticker"], days=round(days, 2), yes_bid=yb, yes_ask=ya,
+            row = dict(ticker=tk, event=m["event_ticker"], shard=m.get("exchange_index"), days=round(days, 2), yes_bid=yb, yes_ask=ya,
                        mids=[None if x is None else round(x, 4) for x in mids], fair=round(f, 4),
                        model_yes=None if pm is None else round(pm, 4), bids={},
                        candle_mid_h=None if cmid is None else round(cmid, 4),
@@ -359,7 +363,7 @@ class H146:
         n_cap = sum(1 for c in cands if (c["ticker"], c["side"]) not in kept and
                     not any(self.ledger.orders[x]["ticker"] == c["ticker"] and self.ledger.orders[x]["side"] == c["side"] for x in placed))
         self.store.log("h146_quote", pilot=P, hour=iso(hour), n_universe=len(ms), skipped=skipped, n_eligible=len(eligible),
-                       n_candidates=len(cands), kept=len(kept), placed=len(placed), not_placed_cap=n_cap if not stop_new else 0,
+                       eligible_by_shard=by_shard, shards=sorted(ALLOWED_SHARDS), n_candidates=len(cands), kept=len(kept), placed=len(placed), not_placed_cap=n_cap if not stop_new else 0,
                        at_risk=round(self.ledger.at_risk(P), 4), cap=CAP[P], cap_order=CAP_ORDER, stop_new=stop_new, spot_dvol=coin_in, markets=rows)
 
     def reconcile(self, cands, eligible, stop_new):

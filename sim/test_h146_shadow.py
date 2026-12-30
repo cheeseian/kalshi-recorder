@@ -98,3 +98,33 @@ def test_gap_rejoin_and_24h_exit(tmp_path):
     tr = st["trips"]
     assert len(tr) == 1 and tr[0]["exit_how"] == "24 h at bid" and tr[0]["n"] == 0.5
     assert abs(tr[0]["pnl"] - (0.12 * 0.5 - H.taker_fee(0.12, 0.5) - 0.15 * 0.5 - H.maker_fee(0.15, 0.5))) < 1e-9
+
+
+def test_shard_carried_to_fills_trips_and_summary(tmp_path):
+    """Amendment 2026-12-30: the paper copies cover shards 0 and 2; fills and trips keep their shard and the summary
+    splits eligible markets and fill/trip counts by shard."""
+    msgs = [snap(T0, TK, [(0.15, 0)], [(0.55, 5)]),
+            trade(T0 + 10, TK, 0.10, 5, "no"),                          # through our 15c: fill
+            trade(T0 + 3700, TK, 0.40, 1, "yes")]                       # exit offer at 40c lifted
+    q = quote(T0 + 1, {TK: 0.45})
+    q["markets"][0]["shard"] = 2
+    q["eligible_by_shard"] = {"2": 2}
+    st, log = run(tmp_path, msgs, [q, place(T0 + 1, "a", TK, "yes", 0.15)])
+    fills = [kw for k, kw in log if k == "entry_fill"]
+    assert fills and all(f["shard"] == 2 for f in fills)
+    assert len(st["trips"]) == 1 and st["trips"][0]["shard"] == 2
+    sm = H.summarize(st, T0 + 7200)
+    assert sm["by_shard"] == {"2": {"fills": len(fills), "trips": 1}}
+    assert list(sm["per_day"].values())[0]["eligible_by_shard_max"] == {"2": 2}
+    H.write_md(sm, str(tmp_path / "s.md"))
+    assert "By shard" in open(tmp_path / "s.md").read()
+
+
+def test_old_state_without_shards_still_summarizes(tmp_path):
+    """Quotes logged before 2026-12-30 carry no shard: fills fall back to the market record, summaries still build."""
+    msgs = [snap(T0, TK, [(0.15, 0)], [(0.55, 5)]), trade(T0 + 10, TK, 0.10, 5, "no")]
+    st, log = run(tmp_path, msgs, [quote(T0 + 1, {TK: 0.45}), place(T0 + 1, "a", TK, "yes", 0.15)])
+    assert [kw["shard"] for k, kw in log if k == "entry_fill"] == [None]
+    sm = H.summarize(st, T0 + 7200)
+    assert sm["by_shard"] == {"None": {"fills": 1, "trips": 0}}
+    assert list(sm["per_day"].values())[0]["eligible_by_shard_max"] == {}

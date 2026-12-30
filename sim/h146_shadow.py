@@ -194,6 +194,7 @@ class Shadow:
         s = self.s
         h = e.get("hour") or iso(e["t"])
         s["quotes"][h] = dict(t=e["t"], n_universe=e.get("n_universe"), n_eligible=e.get("n_eligible"),
+                              eligible_by_shard=e.get("eligible_by_shard"),
                               n_candidates=e.get("n_candidates"), placed=e.get("placed"), kept=e.get("kept"),
                               min_days=min([r.get("days", 1e9) for r in e.get("markets") or []] or [None]) if e.get("markets") else None)
         for r in e.get("markets") or []:
@@ -201,6 +202,8 @@ class Shadow:
                 s["fairs"][r["ticker"]] = r["fair"]
             if r.get("event"):
                 s["markets"].setdefault(r["ticker"], {}).setdefault("event", r["event"])
+            if r.get("shard") is not None:
+                s.setdefault("shards", {})[r["ticker"]] = r["shard"]
         self.push(e["t"] + LAT, "requote")
 
     def requote(self):
@@ -216,6 +219,11 @@ class Shadow:
         for tk in list(s["positions"]):
             self.manage_exit(tk)
 
+    def shard(self, tk):
+        """Exchange shard of a ticker: from the dry quote rows, else the public market record (None if unknown)."""
+        sh = self.s.get("shards", {}).get(tk)
+        return sh if sh is not None else (self.market(tk) or {}).get("shard")
+
     # ----- fills
     def fill(self, o, n, px):
         s = self.s
@@ -230,14 +238,14 @@ class Shadow:
             if p is None or p["n"] <= EPS:
                 m = self.market(tk)
                 p = dict(ticker=tk, event=o["event"], side=o["b"], n=0.0, n_in=0.0, cost=0.0, fees=0.0, since=self.now,
-                         proceeds=0.0, exit_fees=0.0, exits=[], entries=[], ttc_days=round((m.get("close_ts", 0) - self.now) / 86400, 2))
+                         proceeds=0.0, exit_fees=0.0, exits=[], entries=[], shard=self.shard(tk), ttc_days=round((m.get("close_ts", 0) - self.now) / 86400, 2))
                 s["positions"][tk] = p
             p["n"] = round(p["n"] + n, 4); p["n_in"] = round(p["n_in"] + n, 4)
             p["cost"] += o["price"] * n; p["fees"] += fee
             p["entries"].append(dict(t=self.now, price=o["price"], n=n, fee=fee, ahead0=o.get("ahead0"), order=o["id"]))
             s["last_fill"][tk] = self.now
             row = dict(t=self.now, ts=iso(self.now), ticker=tk, event=o["event"], side=o["b"], price=o["price"], n=n,
-                       fee=fee, ahead0=o.get("ahead0"), ttc_days=p["ttc_days"], fair=s["fairs"].get(tk), order=o["id"])
+                       fee=fee, ahead0=o.get("ahead0"), shard=p.get("shard"), ttc_days=p["ttc_days"], fair=s["fairs"].get(tk), order=o["id"])
             s["fills"].append(row)
             self.log("entry_fill", **row)
             for oid2, o2 in list(s["orders"].items()):
@@ -268,7 +276,7 @@ class Shadow:
         trip = dict(ticker=p["ticker"], event=p["event"], side=p["side"], entry_t=p["since"], entry_ts=iso(p["since"]),
                     exit_ts=iso(self.now), n=round(p["n_in"], 4), entry=round(p["cost"] / p["n_in"], 4),
                     exit=round(p["proceeds"] / p["n_in"], 4), fees=round(p["fees"] + p["exit_fees"], 4),
-                    pnl=round(pnl, 4), c_per_ct=round(100 * pnl / p["n_in"], 2), ttc_days=p["ttc_days"],
+                    pnl=round(pnl, 4), c_per_ct=round(100 * pnl / p["n_in"], 2), ttc_days=p["ttc_days"], shard=p.get("shard"),
                     exit_how=",".join(sorted({x["how"] for x in p["exits"]})))
         s["trips"].append(trip)
         s["positions"].pop(p["ticker"], None)
@@ -623,6 +631,7 @@ def summarize(s, now):
         per_day[d] = dict(quotes=len(qs), eligible_min=min((q["n_eligible"] or 0) for q in qs),
                           eligible_max=max((q["n_eligible"] or 0) for q in qs),
                           universe=max((q["n_universe"] or 0) for q in qs),
+                          eligible_by_shard_max=shard_max(qs),
                           fills=sum(1 for f in s["fills"] if day(f["t"]) == d),
                           trips_closed=sum(1 for t in tr if t["exit_ts"][:10] == d),
                           max_at_risk=s["max_at_risk"].get(d), skipped=s["skipped"].get(d, {}),
@@ -634,8 +643,29 @@ def summarize(s, now):
                 ci90=None if lo is None else [round(lo, 2), round(hi, 2)], events=len({t["event"] for t in tr}),
                 hold_to_settlement_c=None if not sett else round(sum(sett) / len(sett), 2), n_settled_fills=len(sett),
                 open_positions=marks, resting=len([o for o in s["orders"].values() if o["kind"] == "entry"]),
-                kill=s["kill"], queue=s["pt"], per_day=per_day, bar="H146-prosp: >= 40 fills with completed exit; "
+                kill=s["kill"], queue=s["pt"], per_day=per_day, by_shard=by_shard_counts(s), bar="H146-prosp: >= 40 fills with completed exit; "
                 "mean > 0 with event-clustered 90% CI > 0 (read descriptively, spec shadow/spec.md)")
+
+
+def shard_max(qs):
+    """Per-shard max of the dry runner's eligible count over a day's quotes (quotes before 2026-12-30 have no split)."""
+    out = {}
+    for q in qs:
+        for k, v in (q.get("eligible_by_shard") or {}).items():
+            out[str(k)] = max(out.get(str(k), 0), v or 0)
+    return out
+
+
+def by_shard_counts(s):
+    """Entry fills and closed round trips per exchange shard (shadow/spec.md amendment 2026-12-30). Counts only."""
+    out = {}
+    for f in s["fills"]:
+        r = out.setdefault(str(f.get("shard")), dict(fills=0, trips=0))
+        r["fills"] += 1
+    for t in s["trips"]:
+        r = out.setdefault(str(t.get("shard")), dict(fills=0, trips=0))
+        r["trips"] += 1
+    return out
 
 
 def write_md(sm, path):
@@ -646,10 +676,11 @@ def write_md(sm, path):
          f"- Hold-to-settlement markout {sm['hold_to_settlement_c']} c/ct over {sm['n_settled_fills']} settled fills",
          f"- Open positions {len(sm['open_positions'])}: {sm['open_positions']}",
          f"- Resting shadow entry bids {sm['resting']}; paper kill {sm['kill']}",
-         f"- Queue: {sm['queue']}", f"- Bar: {sm['bar']}\n", "| day (UTC) | quotes | eligible (min-max) | fills | trips "
-         "closed | max at risk | L2 coverage | not placed |", "|---|---|---|---|---|---|---|---|"]
+         f"- By shard (fills / closed trips): {sm.get('by_shard')}",
+         f"- Queue: {sm['queue']}", f"- Bar: {sm['bar']}\n", "| day (UTC) | quotes | eligible (min-max) | eligible by shard (max) | "
+         "fills | trips closed | max at risk | L2 coverage | not placed |", "|---|---|---|---|---|---|---|---|---|"]
     for d, r in sm["per_day"].items():
-        L.append(f"| {d} | {r['quotes']} | {r['eligible_min']}-{r['eligible_max']} | {r['fills']} | {r['trips_closed']} | "
+        L.append(f"| {d} | {r['quotes']} | {r['eligible_min']}-{r['eligible_max']} | {r.get('eligible_by_shard_max') or ''} | {r['fills']} | {r['trips_closed']} | "
                  f"{r['max_at_risk']} | {r['coverage']} | {r['skipped']} |")
     open(path, "w").write("\n".join(L) + "\n")
 

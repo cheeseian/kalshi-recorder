@@ -1,4 +1,4 @@
-# Live micro pilots H149 (far-OTM 5pm maker NO, shard 2) and H146 (dump catcher, shard 0), approved by the owner on
+# Live micro pilots H149 (far-OTM 5pm maker NO, shard 2) and H146 (dump catcher, shards 0 and 2 since 2026-12-30), approved by the owner on
 # 2026-12-23. Code in pilot/ (see pilot/README.md). Logs go to the `pilot-data` branch.
 #
 # DRY-RUN BY DEFAULT. Orders are placed only when BOTH the repo secrets KALSHI_PILOT_KEY_ID / KALSHI_PILOT_PRIVATE_KEY
@@ -69,6 +69,9 @@ jobs:
           PILOT_STOP: ${{ vars.PILOT_STOP }}
           PILOT_H149_REPLAY: ${{ github.event.inputs.h149_replay || '0' }}
           MINUTES: ${{ github.event.inputs.minutes }}
+          # H146 dry runner covers shards 0 and 2 since 2026-12-30 (shard 0 emptied; kalshi-edge H146 shadow/spec.md
+          # amendment). Live orders still need free cash on the order's own shard (h146.requote).
+          PILOT_H146_SHARDS: "0,2"
         run: |
           if [ -n "$MINUTES" ]; then extra="--minutes $MINUTES"; else extra=""; fi
           python pilot/run.py --data "$RUNNER_TEMP/pdata" --repo "$GITHUB_WORKSPACE" $extra

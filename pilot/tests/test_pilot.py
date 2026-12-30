@@ -606,6 +606,9 @@ def test_h146_series_match_spec_and_shards_configurable(tmp_path, monkeypatch):
     monkeypatch.setattr(H6, "ALLOWED_SHARDS", frozenset({0, 2}))
     h2.requote(now, H)
     assert {c["ticker"] for c in k2.created} == {"KXBTCMAX100-26-T1"}
+    q2 = [e for e in st2.events() if e["kind"] == "h146_quote"][-1]
+    assert q2["skipped"]["shard"] == 0 and q2["eligible_by_shard"] == {"0": 1, "2": 1} and q2["shards"] == [0, 2]
+    assert {r["ticker"]: r["shard"] for r in q2["markets"]} == {"KXBTCMAX100-26-T1": 0, "KXBTCMAXW-27JAN08-T1": 2}
     ref = [e for e in st2.events() if e["kind"] == "refused" and e.get("ticker") == "KXBTCMAXW-27JAN08-T1"]
     assert len(ref) == 2 and all("shard 2 free cash" in e["reason"] for e in ref)
     k2.cash = {0: 10.0, 2: 10.0}
@@ -672,3 +675,11 @@ def test_h146_logs_candle_mid_next_to_live_book(tmp_path):
     assert rows["E1-A"]["mids"][-1] == pytest.approx(0.52) and rows["E1-A"]["candle_mid_h"] == pytest.approx(0.50)
     assert rows["E1-A"]["fair"] == pytest.approx(0.44) and rows["E1-A"]["fair_candle"] == pytest.approx(0.44)
     assert rows["E2-A"]["candle_mid_h"] is None and rows["E2-A"]["fair_candle"] is None
+
+
+def test_h146_pilot_workflow_sets_shards_0_and_2():
+    """2026-12-30: shard 0 emptied; the workflow runs the dry H146 runner on shards 0 and 2 (kalshi-edge H146
+    shadow/spec.md amendment)."""
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    wf = open(os.path.join(root, ".github", "workflows", "pilot.yml")).read()
+    assert wf.count('PILOT_H146_SHARDS: "0,2"') == 1
