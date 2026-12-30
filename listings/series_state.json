@@ -1230,6 +1230,11 @@ null
 null,
 null
 ],
+"KXNFLWCSB":[
+0,
+null,
+null
+],
 "KXNGCPIYOY":[
 0,
 null,
@@ -1961,7 +1966,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-1,
+0,
 "2026-12-30",
 "baseline"
 ],
@@ -70447,6 +70452,12 @@ null
 "custom",
 "2026-12-27T20:22:09Z",
 "NFL Teams to Play on Wild Card Saturday"
+],
+"KXNFLWCSB":[
+"Sports",
+"annual",
+"2026-12-30T20:04:07Z",
+"NFL Wild Card Team to Win Championship"
 ],
 "KXNFLWEEKCOMPETE":[
 "Sports",
