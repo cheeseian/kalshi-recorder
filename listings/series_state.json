@@ -291,7 +291,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -331,7 +331,7 @@ null,
 null
 ],
 "KXBTCMAXH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -496,7 +496,7 @@ null,
 null
 ],
 "KXCOPPER15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -615,6 +615,11 @@ null
 null,
 null
 ],
+"KXEIHLGAME":[
+0,
+null,
+null
+],
 "KXEMBJ":[
 0,
 null,
@@ -661,7 +666,7 @@ null
 "baseline"
 ],
 "KXETHMAXH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -751,12 +756,12 @@ null,
 null
 ],
 "KXGOLD15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
 "KXGOLDH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1161,7 +1166,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1321,12 +1326,12 @@ null,
 null
 ],
 "KXPALLADIUM15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
 "KXPALLADIUMH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1346,12 +1351,12 @@ null,
 null
 ],
 "KXPLATINUM15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
 "KXPLATINUMH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1416,12 +1421,12 @@ null
 "baseline"
 ],
 "KXSILVER15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
 "KXSILVERH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1821,7 +1826,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1841,7 +1846,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1861,7 +1866,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1871,7 +1876,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1901,12 +1906,12 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
 "KXUSDMXN15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1936,7 +1941,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1946,7 +1951,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1976,7 +1981,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1986,7 +1991,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -1996,7 +2001,7 @@ null,
 null
 ],
 "KXUSDZARAH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -2006,6 +2011,11 @@ null,
 null
 ],
 "KXVENDBENCHSCORE":[
+0,
+null,
+null
+],
+"KXVETOCOUNTM":[
 0,
 null,
 null
@@ -2061,12 +2071,12 @@ null,
 null
 ],
 "KXWTI15M":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
 "KXWTIH":[
-0,
+1,
 "2026-12-30",
 "baseline"
 ],
@@ -31732,6 +31742,12 @@ null
 "monthly",
 "baseline",
 "U.S. refinery utilization"
+],
+"KXEIHLGAME":[
+"Sports",
+"one_off",
+"2026-12-30T23:34:53Z",
+"EILH Game"
 ],
 "KXEIP3074":[
 "Crypto",
@@ -103696,6 +103712,12 @@ null
 "annual",
 "baseline",
 "Trump vetoes"
+],
+"KXVETOCOUNTM":[
+"Politics",
+"monthly",
+"2026-12-30T23:34:53Z",
+"How many bills will Trump veto this month?"
 ],
 "KXVETOOVERRIDE":[
 "Politics",
