@@ -1730,6 +1730,11 @@ null
 null,
 null
 ],
+"KXTRUMPVETONEXT":[
+0,
+null,
+null
+],
 "KXTRUNEMP":[
 0,
 null,
@@ -97499,6 +97504,12 @@ null
 "custom",
 "baseline",
 "UN Ambassadorship"
+],
+"KXTRUMPVETONEXT":[
+"Politics",
+"one_off",
+"2026-12-30T21:34:33Z",
+"When will Trump issue his next veto?"
 ],
 "KXTRUMPVH":[
 "Politics",
