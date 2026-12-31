@@ -311,7 +311,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-0,
+1,
 "2026-12-31",
 "baseline"
 ],
@@ -1231,7 +1231,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-0,
+1,
 "2026-12-31",
 "baseline"
 ],
@@ -2156,12 +2156,12 @@ null,
 null
 ],
 "KXWTI15M":[
-0,
+1,
 "2026-12-31",
 "baseline"
 ],
 "KXWTIH":[
-0,
+1,
 "2026-12-31",
 "baseline"
 ],
