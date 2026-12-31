@@ -1,6 +1,6 @@
-# Daily paper check (2026-12-30 UTC; monitoring, not a trial)
+# Daily paper check (2026-12-31 UTC; monitoring, not a trial)
 
-Updated 2026-12-30T22:16:47Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
+Updated 2026-12-31T10:06:31Z. Spec: kalshi-edge strategies/paper_check/spec.md. Official verdicts: H146-prosp 2027-03-31, H149-prosp 2027-04-30, H161-prosp 2027-05-01.
 
 ## H149 far-OTM 5pm maker NO (frozen prospective rule, 10 ct)
 
@@ -12,7 +12,7 @@ Updated 2026-12-30T22:16:47Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 - H161 (W/H vs weekday, counts only): {'wh': {'orders': 14, 'scored': 14, 'fill_dates': 4, 'contracts': 50.0}, 'weekday': {'orders': 2, 'scored': 2, 'fill_dates': 0, 'contracts': 0}}; W/H fill-dates needed 20
 - P&L: sealed until the official evaluation (H149-prosp / H161-prosp: no interim P&L looks)
 - Kill: P&L-based kill rules sealed; fill-after-cancel cannot occur under the print-through rule (fills counted only before the cancel)
-- Dry runner (pilot-data 2026-12-30.json): {'kill': None, 'at_risk': 0, 'cap': 3.96, 'filled_orders': 0, 'rules': {'realized<=-3.00': False, 'losing_fills>=3': False, 'fill_after_cancel_level': False}, 'live_start': None}
+- Dry runner (pilot-data 2026-12-31.json): {'kill': None, 'at_risk': 0, 'cap': 3.96, 'filled_orders': 0, 'rules': {'realized<=-3.00': False, 'losing_fills>=3': False, 'fill_after_cancel_level': False}, 'live_start': None}
 
 ### H149 rule drift (spec vs dry runner)
 
@@ -53,20 +53,20 @@ Updated 2026-12-30T22:16:47Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 
 ## H146 dump catcher
 
-- Paper shadow (data-h146-shadow, updated 2026-12-30T20:33:01Z, L2 through 2026-12-30T16:27:05Z): fills 0, closed trips 0 / 40, realized $0, None c/ct (90% CI None), open 0, resting 0, max at risk $4.99, paper kill None, queue {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
-- L2 coverage by day: {'2026-12-23': 0.258, '2026-12-24': 0.864, '2026-12-25': 0.85, '2026-12-26': 0.867, '2026-12-27': 0.866, '2026-12-28': 0.801, '2026-12-29': 0.829, '2026-12-30': 0.612}
-- Dry runner: {'kill': None, 'at_risk': 4.935, 'cap': 5.0, 'fills': 0, 'rules': {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}, 'live_start': None}
+- Paper shadow (data-h146-shadow, updated 2026-12-31T09:36:29Z, L2 through 2026-12-31T08:25:51Z): fills 0, closed trips 0 / 40, realized $0, None c/ct (90% CI None), open 0, resting 16, max at risk $5.0, paper kill None, queue {'at_price_prints': 0, 'at_price_cleared': 0, 'through_prints': 0}
+- L2 coverage by day: {'2026-12-23': 0.258, '2026-12-24': 0.864, '2026-12-25': 0.85, '2026-12-26': 0.867, '2026-12-27': 0.866, '2026-12-28': 0.801, '2026-12-29': 0.829, '2026-12-30': 0.844, '2026-12-31': 0.308}
+- Dry runner: {'kill': None, 'at_risk': 4.99, 'cap': 5.0, 'fills': 0, 'rules': {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}, 'live_start': None}
 - Eligible universe (public /markets, >= 3 d to close, runner's series): by shard {'2': 42}; on the paper shards [0, 2] 42 (shard 0 0, other shards 42), spec-only series 0; last paper-shard market eligible until **2027-07-05T14:00:00Z** (shard 0: None)
-- Runner's last quote: universe 147, eligible 39 (by shard {'2': 39}), skipped {'shard': 0, 'days': 105, 'book': 3, 'mids': 0, 'conflict': 0}
+- Runner's last quote: universe 147, eligible 27 (by shard {'2': 27}), skipped {'shard': 0, 'days': 105, 'book': 15, 'mids': 0, 'conflict': 0}
 
 ### H146 rule drift (prospective_spec vs dry runner, cumulative over hourly quotes)
 
 | item | count |
 |---|---|
-| quotes | 203 |
+| quotes | 216 |
 | fair_mismatch | 0 |
 | few_mids | 0 |
-| spec_bids | 3763 |
+| spec_bids | 4324 |
 | missing_cross | 0 |
 | missing_other | 0 |
 | stale_price | 691 |
@@ -76,26 +76,41 @@ Updated 2026-12-30T22:16:47Z. Spec: kalshi-edge strategies/paper_check/spec.md. 
 | max_bids_per_event | 9 |
 | skipped_shard_max | 77 |
 | skipped_book_max | 55 |
-| not_placed_cap_max | 28 |
-| late_quotes | 31 |
+| not_placed_cap_max | 30 |
+| late_quotes | 32 |
+| duplicate_quotes | 30 |
 | missing_hours | 0 |
 | veto_unavailable | 21 |
 | worst_event | KXBTCY-27JAN0100 at 2026-12-27T17:00:00Z |
+
+Hourly quotes by UTC day (late = > 10 min after the hour; duplicate = hour already quoted; the hand-over fix of 2026-12-31 should take both to 0):
+
+| day | quotes | late | duplicate |
+|---|---|---|---|
+| 2026-12-23 | 9 | 3 | 2 |
+| 2026-12-24 | 27 | 4 | 3 |
+| 2026-12-25 | 28 | 4 | 4 |
+| 2026-12-26 | 28 | 4 | 4 |
+| 2026-12-27 | 28 | 4 | 4 |
+| 2026-12-28 | 28 | 4 | 4 |
+| 2026-12-29 | 28 | 4 | 4 |
+| 2026-12-30 | 28 | 4 | 4 |
+| 2026-12-31 | 12 | 1 | 1 |
 
 ### H146 approved deviations (owner-approved pilot proposal; reported, not drift)
 
 | item | count |
 |---|---|
 | approved_veto | 0 |
-| approved_cap | 1594 |
-| approved_cap_per_hour_mean | 7.85 |
-| approved_cap_per_hour_max | 28 |
-| approved_half_size | 118 |
-| approved_quote_gap_rows | 474 |
-| approved_quote_gap_differ | 126 |
-| approved_quote_gap_mean_c | 0.11 |
+| approved_cap | 1948 |
+| approved_cap_per_hour_mean | 9.02 |
+| approved_cap_per_hour_max | 30 |
+| approved_half_size | 121 |
+| approved_quote_gap_rows | 852 |
+| approved_quote_gap_differ | 157 |
+| approved_quote_gap_mean_c | 0.093 |
 | approved_quote_gap_max_c | 3.0 |
-| approved_quote_gap_bid_changes | 1 |
+| approved_quote_gap_bid_changes | 5 |
 - approved_veto: DVOL veto (pilot_proposal.md Rule: skip a bid when the model puts the side's fair below bid + 5c)
 - approved_cap: $5 at-risk cap (pilot_proposal.md Size; spec bids left out because the cap was full)
 - approved_half_size: 0.5 contract when the price is > 60c (pilot_proposal.md Size: 'fractional (0.5) when the price is > 60c')
@@ -105,5 +120,6 @@ Examples:
 
 - late_quotes: ['2026-12-23T17:00:00Z quoted at 2026-12-23T17:35:43Z', '2026-12-23T17:00:00Z quoted at 2026-12-23T17:36:17Z', '2026-12-23T22:00:00Z quoted at 2026-12-23T22:10:37Z', '2026-12-24T03:00:00Z quoted at 2026-12-24T03:30:36Z', '2026-12-24T08:00:00Z quoted at 2026-12-24T08:50:33Z']
 - approved_cap: ['KXBTCMINY-27JAN01-25000.00 no spec 0.73 (0.73 (model 1.000)) 2026-12-23T17:00:00Z', 'KXBTCMINY-27JAN01-30000.00 no spec 0.73 (0.73 (model 1.000)) 2026-12-23T17:00:00Z', 'KXETHMINY-27JAN01-1000 no spec 0.71 (0.71 (model 1.000)) 2026-12-23T17:00:00Z', 'KXBTCY-27JAN0100-T20000.00 no spec 0.74 (0.74 (model 1.000)) 2026-12-23T17:00:00Z', 'KXBTCY-27JAN0100-B87500 no spec 0.74 (0.74 (model 1.000)) 2026-12-23T17:00:00Z']
+- duplicate_quotes: ['2026-12-23T17:00:00Z quoted again at 2026-12-23T17:36:17Z', '2026-12-23T22:00:00Z quoted again at 2026-12-23T22:10:37Z', '2026-12-24T03:00:00Z quoted again at 2026-12-24T03:30:36Z', '2026-12-24T08:00:00Z quoted again at 2026-12-24T08:50:33Z', '2026-12-24T17:00:00Z quoted again at 2026-12-24T17:30:46Z']
 - stale_price: ['KXETHMINY-27JAN01-1250 no spec 0.64 resting 0.62 2026-12-23T18:00:00Z', 'KXBTCY-27JAN0100-B52500 no spec 0.56 resting 0.55 2026-12-23T18:00:00Z', 'KXBTCY-27JAN0100-B42500 no spec 0.49 resting 0.50 2026-12-23T18:00:00Z', 'KXETHY-27JAN0100-B1875 no spec 0.70 resting 0.69 2026-12-23T18:00:00Z', 'KXETHY-27JAN0100-B1375 yes spec 0.15 resting 0.14 2026-12-23T18:00:00Z']
-- approved_quote_gap: ["KXETHMINY-27JAN01-1250 2026-12-28T17:00:00Z live mid 0.04 candle mid 0.045: bids {'yes': None, 'no': 0.71} vs {'yes': None, 'no': 0.7}"]
+- approved_quote_gap: ["KXETHMINY-27JAN01-1250 2026-12-28T17:00:00Z live mid 0.04 candle mid 0.045: bids {'yes': None, 'no': 0.71} vs {'yes': None, 'no': 0.7}", "KXBTCPRICE-60000-27JAN15 2026-12-31T07:00:00Z live mid 0.185 candle mid 0.18: bids {'yes': None, 'no': 0.56} vs {'yes': None, 'no': 0.57}", "KXBTCPRICE-60000-27FEB19 2026-12-31T07:00:00Z live mid 0.445 candle mid 0.45: bids {'yes': 0.18, 'no': 0.31} vs {'yes': 0.19, 'no': 0.31}", "KXBTCPRICE-60000-27FEB12 2026-12-31T08:00:00Z live mid 0.395 candle mid 0.4: bids {'yes': 0.14, 'no': 0.35} vs {'yes': 0.15, 'no': 0.35}", "KXBTCPRICE-30000-27MAR07 2026-12-31T08:00:00Z live mid 0.075 candle mid 0.07: bids {'yes': None, 'no': 0.67} vs {'yes': None, 'no': 0.68}"]
