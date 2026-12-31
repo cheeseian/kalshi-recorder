@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T20:33:01Z",
- "processed_through": "2026-12-30T16:27:05Z",
- "assets": 31,
+ "updated": "2026-12-31T09:36:29Z",
+ "processed_through": "2026-12-31T08:25:51Z",
+ "assets": 34,
  "fills": 0,
  "contracts": 0,
  "trips": 0,
@@ -12,7 +12,7 @@
  "hold_to_settlement_c": null,
  "n_settled_fills": 0,
  "open_positions": {},
- "resting": 0,
+ "resting": 16,
  "kill": null,
  "queue": {
   "at_price_prints": 0,
@@ -105,16 +105,32 @@
    "coverage": 0.829
   },
   "2026-12-30": {
-   "quotes": 17,
+   "quotes": 24,
    "eligible_min": 0,
-   "eligible_max": 0,
+   "eligible_max": 39,
    "universe": 147,
-   "eligible_by_shard_max": {},
+   "eligible_by_shard_max": {
+    "2": 39
+   },
    "fills": 0,
    "trips_closed": 0,
-   "max_at_risk": null,
+   "max_at_risk": 4.935,
    "skipped": {},
-   "coverage": 0.612
+   "coverage": 0.844
+  },
+  "2026-12-31": {
+   "quotes": 9,
+   "eligible_min": 37,
+   "eligible_max": 39,
+   "universe": 147,
+   "eligible_by_shard_max": {
+    "2": 39
+   },
+   "fills": 0,
+   "trips_closed": 0,
+   "max_at_risk": 5.0,
+   "skipped": {},
+   "coverage": 0.308
   }
  },
  "by_shard": {},
