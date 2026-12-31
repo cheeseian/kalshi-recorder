@@ -1,14 +1,14 @@
 {
  "day": "2026-12-31",
- "runs": 27,
- "last_run": "2026-12-31T21:42:20Z",
+ "runs": 28,
+ "last_run": "2026-12-31T22:19:16Z",
  "active_max": 7056,
- "active_last": 6788,
- "usd_per_day_active_last": 145056.91,
+ "active_last": 6787,
+ "usd_per_day_active_last": 144956.91,
  "by_class": {
   "thin_ladder": [
-   3977,
-   75266.64
+   3976,
+   75006.99
   ],
   "other": [
    2268,
@@ -16,7 +16,7 @@
   ],
   "ladder": [
    543,
-   22878.82
+   23038.47
   ]
  },
  "by_category": {
@@ -29,8 +29,8 @@
    20871.1
   ],
   "Politics": [
-   371,
-   19218.64
+   370,
+   19118.64
   ],
   "Climate and Weather": [
    708,
@@ -67,8 +67,8 @@
  },
  "by_description": {
   "series_lip": [
-   5244,
-   99884.87
+   5243,
+   99784.87
   ],
   "new_event": [
    1543,
@@ -93,8 +93,8 @@
    25251.83
   ],
   "weekly": [
-   408,
-   14946.18
+   407,
+   14846.18
   ],
   "quarterly": [
    280,
@@ -112,15 +112,15 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 5060,
- "vanished_today": 70,
+ "new_programs_today": 5118,
+ "vanished_today": 71,
  "top_series": [
   [
    "KXRT",
    170,
    17000.0,
    "Entertainment",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXDPRESPRIMARY",
