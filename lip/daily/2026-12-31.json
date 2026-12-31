@@ -1,22 +1,22 @@
 {
  "day": "2026-12-31",
- "runs": 18,
- "last_run": "2026-12-31T14:11:09Z",
+ "runs": 19,
+ "last_run": "2026-12-31T15:11:16Z",
  "active_max": 7056,
- "active_last": 6894,
- "usd_per_day_active_last": 147520.28,
+ "active_last": 6856,
+ "usd_per_day_active_last": 146354.31,
  "by_class": {
   "thin_ladder": [
-   3990,
-   74909.8
+   3982,
+   74277.18
   ],
   "other": [
-   2342,
-   48784.31
+   2315,
+   47822.64
   ],
   "ladder": [
-   562,
-   23826.18
+   559,
+   24254.5
   ]
  },
  "by_category": {
@@ -44,13 +44,13 @@
    1134,
    12366.2
   ],
-  "Science and Technology": [
-   527,
-   10972.18
-  ],
   "Companies": [
    195,
    10125.61
+  ],
+  "Science and Technology": [
+   489,
+   9806.21
   ],
   "Sports": [
    351,
@@ -67,12 +67,12 @@
  },
  "by_description": {
   "series_lip": [
-   5341,
-   102166.52
+   5312,
+   101182.28
   ],
   "new_event": [
-   1552,
-   45318.65
+   1543,
+   45136.92
   ],
   "": [
    1,
@@ -81,12 +81,12 @@
  },
  "by_frequency": {
   "one_off": [
-   2987,
-   46505.58
+   2986,
+   46491.01
   ],
   "custom": [
-   1248,
-   39678.63
+   1211,
+   38527.23
   ],
   "monthly": [
    1458,
@@ -112,8 +112,8 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 4772,
- "vanished_today": 11,
+ "new_programs_today": 4775,
+ "vanished_today": 22,
  "top_series": [
   [
    "KXRT",
@@ -257,17 +257,10 @@
   ],
   [
    "KXOPENSOURCESHARE",
-   52,
-   753.36,
+   51,
+   738.79,
    "Science and Technology",
    "thin_ladder"
-  ],
-  [
-   "KXWAYMOCITY",
-   19,
-   730.24,
-   "Science and Technology",
-   "other"
   ],
   [
    "KXFEDERALCHARGE",
@@ -288,6 +281,13 @@
    7,
    700.0,
    "Politics",
+   "other"
+  ],
+  [
+   "KXSNOWDAYS",
+   23,
+   661.96,
+   "Climate and Weather",
    "other"
   ]
  ],
