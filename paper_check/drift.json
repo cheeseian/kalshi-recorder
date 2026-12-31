@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:06:31Z",
+ "updated": "2026-12-31T17:32:54Z",
  "h149": [
   {
    "event": "KXBTCD-26DEC2317",
@@ -228,10 +228,10 @@
  ],
  "h146": {
   "counts": {
-   "quotes": 216,
+   "quotes": 223,
    "fair_mismatch": 0,
    "few_mids": 0,
-   "spec_bids": 4324,
+   "spec_bids": 4647,
    "missing_cross": 0,
    "missing_other": 0,
    "stale_price": 691,
@@ -241,19 +241,19 @@
    "max_bids_per_event": 9,
    "skipped_shard_max": 77,
    "skipped_book_max": 55,
-   "not_placed_cap_max": 30,
+   "not_placed_cap_max": 31,
    "late_quotes": 32,
    "duplicate_quotes": 30,
    "missing_hours": 0,
    "veto_unavailable": 21,
    "approved_veto": 0,
-   "approved_cap": 1948,
-   "approved_cap_per_hour_mean": 9.02,
-   "approved_cap_per_hour_max": 30,
-   "approved_half_size": 121,
-   "approved_quote_gap_rows": 852,
-   "approved_quote_gap_differ": 157,
-   "approved_quote_gap_mean_c": 0.093,
+   "approved_cap": 2159,
+   "approved_cap_per_hour_mean": 9.68,
+   "approved_cap_per_hour_max": 31,
+   "approved_half_size": 122,
+   "approved_quote_gap_rows": 1089,
+   "approved_quote_gap_differ": 162,
+   "approved_quote_gap_mean_c": 0.076,
    "approved_quote_gap_max_c": 3.0,
    "approved_quote_gap_bid_changes": 5,
    "worst_event": "KXBTCY-27JAN0100 at 2026-12-27T17:00:00Z",
@@ -299,7 +299,7 @@
      "duplicate": 4
     },
     "2026-12-31": {
-     "quotes": 12,
+     "quotes": 19,
      "late": 1,
      "duplicate": 1
     }
