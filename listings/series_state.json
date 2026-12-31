@@ -226,7 +226,7 @@ null,
 null
 ],
 "KXAUDUSD15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -311,7 +311,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -521,7 +521,7 @@ null,
 null
 ],
 "KXCOPPER15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -711,7 +711,7 @@ null
 "baseline"
 ],
 "KXEURUSD15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -766,7 +766,7 @@ null,
 null
 ],
 "KXGBPUSD15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -786,7 +786,7 @@ null,
 null
 ],
 "KXGOLD15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -850,6 +850,36 @@ null
 null,
 null
 ],
+"KXHURCROSSFLPN":[
+0,
+null,
+null
+],
+"KXHURCROSSJAX":[
+0,
+null,
+null
+],
+"KXHURCROSSORL":[
+0,
+null,
+null
+],
+"KXHURCROSSSEFL":[
+0,
+null,
+null
+],
+"KXHURCROSSSWFL":[
+0,
+null,
+null
+],
+"KXHURCROSSTPA":[
+0,
+null,
+null
+],
 "KXHURRLANDFL":[
 0,
 null,
@@ -866,6 +896,11 @@ null,
 null
 ],
 "KXHURRLANDSC":[
+0,
+null,
+null
+],
+"KXHURRLANDTX":[
 0,
 null,
 null
@@ -1196,7 +1231,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1376,12 +1411,12 @@ null,
 null
 ],
 "KXPALLADIUM15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
 "KXPALLADIUMH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1401,12 +1436,12 @@ null,
 null
 ],
 "KXPLATINUM15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
 "KXPLATINUMH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1471,7 +1506,7 @@ null
 "baseline"
 ],
 "KXSILVER15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1856,7 +1891,7 @@ null,
 null
 ],
 "KXUSDCAD15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1876,7 +1911,7 @@ null,
 null
 ],
 "KXUSDCNHAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1896,7 +1931,7 @@ null,
 null
 ],
 "KXUSDCZKAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1906,7 +1941,7 @@ null,
 null
 ],
 "KXUSDHKDAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1916,7 +1951,7 @@ null,
 null
 ],
 "KXUSDHUFAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1926,7 +1961,7 @@ null,
 null
 ],
 "KXUSDIDRAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1941,7 +1976,7 @@ null,
 null
 ],
 "KXUSDJPY15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1956,12 +1991,12 @@ null,
 null
 ],
 "KXUSDKRWAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
 "KXUSDMXN15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1976,7 +2011,7 @@ null,
 null
 ],
 "KXUSDMYRAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -1991,7 +2026,7 @@ null,
 null
 ],
 "KXUSDPHPAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -2001,7 +2036,7 @@ null,
 null
 ],
 "KXUSDPLNAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -2011,7 +2046,7 @@ null,
 null
 ],
 "KXUSDSGDAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -2021,7 +2056,7 @@ null,
 null
 ],
 "KXUSDTHBAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -2031,7 +2066,7 @@ null,
 null
 ],
 "KXUSDTRYAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -2041,7 +2076,7 @@ null,
 null
 ],
 "KXUSDTWDAH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -2121,12 +2156,12 @@ null,
 null
 ],
 "KXWTI15M":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
 "KXWTIH":[
-1,
+0,
 "2026-12-31",
 "baseline"
 ],
@@ -45035,17 +45070,53 @@ null
 "baseline",
 "Hurricane hits coastal Texas"
 ],
+"KXHURCROSSFLPN":[
+"Climate and Weather",
+"annual",
+"2026-12-31T22:38:27Z",
+"Florida Panhandle hurricane crossings"
+],
 "KXHURCROSSHOU":[
 "Climate and Weather",
 "custom",
 "baseline",
 "Houston hurricane crossing"
 ],
+"KXHURCROSSJAX":[
+"Climate and Weather",
+"annual",
+"2026-12-31T22:38:27Z",
+"Jacksonville area hurricane crossings"
+],
 "KXHURCROSSMEX":[
 "Climate and Weather",
 "annual",
 "baseline",
 "Hurricane crossings in Mexico"
+],
+"KXHURCROSSORL":[
+"Climate and Weather",
+"annual",
+"2026-12-31T22:38:27Z",
+"Orlando area hurricane crossings"
+],
+"KXHURCROSSSEFL":[
+"Climate and Weather",
+"annual",
+"2026-12-31T22:38:27Z",
+"Southeast Florida hurricane crossings"
+],
+"KXHURCROSSSWFL":[
+"Climate and Weather",
+"annual",
+"2026-12-31T22:38:27Z",
+"Southwest Florida hurricane crossings"
+],
+"KXHURCROSSTPA":[
+"Climate and Weather",
+"annual",
+"2026-12-31T22:38:27Z",
+"Tampa Bay area hurricane crossings"
 ],
 "KXHURCTOT":[
 "Climate and Weather",
@@ -45214,6 +45285,12 @@ null
 "custom",
 "2026-12-29T22:00:32Z",
 "South Carolina hurricane landfall"
+],
+"KXHURRLANDTX":[
+"Climate and Weather",
+"custom",
+"2026-12-31T22:38:27Z",
+"Texas hurricane landfall"
 ],
 "KXHURRLANDTX3":[
 "Climate and Weather",
