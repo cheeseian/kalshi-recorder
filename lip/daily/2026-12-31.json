@@ -1,22 +1,22 @@
 {
  "day": "2026-12-31",
- "runs": 26,
- "last_run": "2026-12-31T20:42:09Z",
+ "runs": 27,
+ "last_run": "2026-12-31T21:42:20Z",
  "active_max": 7056,
- "active_last": 6830,
- "usd_per_day_active_last": 145978.09,
+ "active_last": 6788,
+ "usd_per_day_active_last": 145056.91,
  "by_class": {
   "thin_ladder": [
-   3967,
-   74488.22
+   3977,
+   75266.64
   ],
   "other": [
-   2309,
-   47732.64
+   2268,
+   46911.45
   ],
   "ladder": [
-   554,
-   23757.24
+   543,
+   22878.82
   ]
  },
  "by_category": {
@@ -29,8 +29,8 @@
    20871.1
   ],
   "Politics": [
-   413,
-   20139.82
+   371,
+   19218.64
   ],
   "Climate and Weather": [
    708,
@@ -67,8 +67,8 @@
  },
  "by_description": {
   "series_lip": [
-   5286,
-   100806.06
+   5244,
+   99884.87
   ],
   "new_event": [
    1543,
@@ -93,16 +93,16 @@
    25251.83
   ],
   "weekly": [
-   409,
-   15046.18
+   408,
+   14946.18
   ],
   "quarterly": [
    280,
    11422.0
   ],
   "annual": [
-   492,
-   9329.84
+   451,
+   8508.65
   ]
  },
  "crypto": {
@@ -112,8 +112,8 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 5052,
- "vanished_today": 28,
+ "new_programs_today": 5060,
+ "vanished_today": 70,
  "top_series": [
   [
    "KXRT",
@@ -235,13 +235,6 @@
    "thin_ladder"
   ],
   [
-   "KXTRUMPADMINLEAVE",
-   41,
-   821.19,
-   "Politics",
-   "other"
-  ],
-  [
    "KXAPRPOTUS",
    8,
    800.0,
@@ -274,7 +267,7 @@
    51,
    701.3,
    "Climate and Weather",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXHORMUZMAX",
@@ -288,6 +281,13 @@
    23,
    661.96,
    "Climate and Weather",
+   "other"
+  ],
+  [
+   "KXMANAGERSOUT",
+   17,
+   637.5,
+   "Sports",
    "other"
   ]
  ],
