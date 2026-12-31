@@ -55,7 +55,27 @@ null
 "2026-12-31",
 "2026-12-23T08:35:10Z"
 ],
+"KX1SONGBRASIL":[
+0,
+null,
+null
+],
+"KX1SONGTURKEY":[
+0,
+null,
+null
+],
 "KX20YRRATEH":[
+0,
+null,
+null
+],
+"KX2SONGBRASIL":[
+0,
+null,
+null
+],
+"KX2SONGTURKEY":[
 0,
 null,
 null
@@ -1231,6 +1251,26 @@ null,
 null
 ],
 "KXNEARMINH":[
+0,
+null,
+null
+],
+"KXNETFLIXBRMOVIE":[
+0,
+null,
+null
+],
+"KXNETFLIXBRSHOW":[
+0,
+null,
+null
+],
+"KXNETFLIXTRMOVIE":[
+0,
+null,
+null
+],
+"KXNETFLIXTRSHOW":[
 0,
 null,
 null
@@ -5899,6 +5939,12 @@ null
 "baseline",
 "Blake Shelton #1 song"
 ],
+"KX1SONGBRASIL":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Billboard Brasil Hot 100 #1"
+],
 "KX1SONGCARDIB":[
 "Entertainment",
 "one_off",
@@ -6079,6 +6125,12 @@ null
 "baseline",
 "Taylor Swift #1 song"
 ],
+"KX1SONGTURKEY":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Billboard Turkey Songs #1"
+],
 "KX1SONGTYLA":[
 "Entertainment",
 "annual",
@@ -6181,6 +6233,12 @@ null
 "baseline",
 "28 Years Later: The Bone Temple"
 ],
+"KX2SONGBRASIL":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Billboard Brasil Hot 100 #2"
+],
 "KX2SONGHONGKONG":[
 "Entertainment",
 "weekly",
@@ -6192,6 +6250,12 @@ null
 "one_off",
 "baseline",
 "runner up song on the billboard mexico songs chart"
+],
+"KX2SONGTURKEY":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Billboard Turkey Songs #2"
 ],
 "KX2YFOMC":[
 "Economics",
@@ -67021,6 +67085,18 @@ null
 "baseline",
 "NetChoice v. Paxton"
 ],
+"KXNETFLIXBRMOVIE":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Netflix Brazil #1 movie"
+],
+"KXNETFLIXBRSHOW":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Netflix Brazil #1 show"
+],
 "KXNETFLIXHKMOVIE":[
 "Entertainment",
 "weekly",
@@ -67152,6 +67228,18 @@ null
 "one_off",
 "baseline",
 "NETFLIX TOP SHOW VIEW COUNT"
+],
+"KXNETFLIXTRMOVIE":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Netflix T\u00fcrkiye #1 movie"
+],
+"KXNETFLIXTRSHOW":[
+"Entertainment",
+"weekly",
+"2026-12-31T19:38:03Z",
+"Netflix T\u00fcrkiye #1 show"
 ],
 "KXNETNEU":[
 "Politics",
