@@ -1,6 +1,6 @@
 # Pilot daily summary 2026-12-30 (ET)
 
-Updated 2026-12-30T23:50:59Z. Mode: **DRY**.
+Updated 2026-12-31T00:01:04Z. Mode: **DRY**.
 
 ## H149 far-OTM 5pm maker NO
 
@@ -20,43 +20,43 @@ Updated 2026-12-30T23:50:59Z. Mode: **DRY**.
 - Realized P&L (cumulative): $+0.00; worst event (None, 0.0); fills 0/40; mean/ct None; print-throughs filled 0/0
 - At risk now: $4.93 of $5.00; open positions 0; live since None; duration over: None
 - Today: 16 bids placed, 0 cancels
-- Last quote 2026-12-30T23:00:00Z: universe 147, skipped {'shard': 0, 'days': 105, 'book': 3, 'mids': 0, 'conflict': 0}, eligible 39, candidates 44, kept 16, placed 0, not placed (cap) 28, at risk 4.935
-  - KXBTCPRICE-60000-27JAN29 fair 0.1725 (30.25 d) model 0.2554: {'yes': 'below 10c', 'no': '0.57 (model 0.745) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN22 fair 0.13 (23.25 d) model 0.199: {'yes': 'below 10c', 'no': '0.62 (model 0.801) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN15 fair 0.085 (16.25 d) model 0.1285: {'yes': 'below 10c', 'no': '0.66 (model 0.871) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN08 fair 0.045 (9.25 d) model 0.0466: {'yes': 'below 10c', 'no': '0.70 (model 0.953) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB26 fair 0.33 (58.25 d) model 0.3969: {'yes': 'below 10c', 'no': '0.42 (model 0.603) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB19 fair 0.295 (51.25 d) model 0.3701: {'yes': 'below 10c', 'no': '0.45 (model 0.630) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB12 fair 0.255 (44.25 d) model 0.3386: {'yes': 'below 10c', 'no': '0.49 (model 0.661) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB05 fair 0.22 (37.25 d) model 0.301: {'yes': 'below 10c', 'no': '0.53 (model 0.699) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27MAR14 fair 0.1125 (74.21 d) model 0.0798: {'yes': 'below 10c', 'no': '0.63 (model 0.920) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27MAR07 fair 0.075 (67.25 d) model 0.0643: {'yes': 'below 10c', 'no': '0.67 (model 0.936) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN31 fair 0.055 (32.25 d) model 0.006: {'yes': 'below 10c', 'no': '0.69 (model 0.994) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN24 fair 0.045 (25.25 d) model 0.0018: {'yes': 'below 10c', 'no': '0.70 (model 0.998) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN17 fair 0.025 (18.25 d) model 0.0002: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN10 fair 0.015 (11.25 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN03 fair 0.015 (4.25 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB28 fair 0.075 (60.25 d) model 0.0495: {'yes': 'below 10c', 'no': '0.67 (model 0.951) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB21 fair 0.085 (53.25 d) model 0.0356: {'yes': 'below 10c', 'no': '0.66 (model 0.964) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB14 fair 0.075 (46.25 d) model 0.0234: {'yes': 'below 10c', 'no': '0.67 (model 0.977) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB07 fair 0.065 (39.25 d) model 0.0133: {'yes': 'below 10c', 'no': '0.68 (model 0.987) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27MAY31 fair 0.54 (152.21 d) model 0.6364: {'yes': '0.29 (model 0.636)', 'no': '0.21 (model 0.364)'}
-  - KXBTCPRICE-40000-27MAR31 fair 0.445 (91.21 d) model 0.5196: {'yes': '0.19 (model 0.520)', 'no': '0.30 (model 0.480)'}
-  - KXBTCPRICE-40000-27JUN30 fair 0.565 (182.21 d) model 0.6728: {'yes': '0.31 (model 0.673)', 'no': '0.18 (model 0.327)'}
-  - KXBTCPRICE-40000-27JAN31 fair 0.205 (32.25 d) model 0.2474: {'yes': 'below 10c', 'no': '0.54 (model 0.753) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27JAN10 fair 0.065 (11.25 d) model 0.0432: {'yes': 'below 10c', 'no': '0.68 (model 0.957) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27JAN03 fair 0.025 (4.25 d) model 0.0009: {'yes': 'below 10c', 'no': '0.72 (model 0.999) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27FEB28 fair 0.35 (60.25 d) model 0.4134: {'yes': '0.10 (model 0.413) not placed: $5.00 cap', 'no': '0.40 (model 0.587) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27APR30 fair 0.495 (121.21 d) model 0.5867: {'yes': '0.24 (model 0.587)', 'no': '0.25 (model 0.413)'}
-  - KXBTCPRICE-25000-27MAY31 fair 0.105 (152.21 d) model 0.1068: {'yes': 'below 10c', 'no': '0.64 (model 0.893)'}
-  - KXBTCPRICE-25000-27MAR31 fair 0.085 (91.21 d) model 0.0311: {'yes': 'below 10c', 'no': '0.66 (model 0.969)'}
-  - KXBTCPRICE-25000-27JUN30 fair 0.145 (182.21 d) model 0.1469: {'yes': 'below 10c', 'no': '0.60 (model 0.853)'}
-  - KXBTCPRICE-25000-27JAN31 fair 0.025 (32.25 d) model 0.0002: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-25000-27JAN10 fair 0.015 (11.25 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-25000-27FEB28 fair 0.06 (60.25 d) model 0.0069: {'yes': 'below 10c', 'no': '0.69 (model 0.993) not placed: $5.00 cap'}
-  - KXBTCPRICE-25000-27APR30 fair 0.105 (121.21 d) model 0.066: {'yes': 'below 10c', 'no': '0.64 (model 0.934)'}
-  - KXBTCPRICE-130000-27MAY13 fair 0.035 (133.62 d) model 0.0051: {'yes': 'below 10c', 'no': '0.71 (model 0.995)'}
-  - KXBTCPRICE-130000-27MAR18 fair 0.02 (77.62 d) model 0.0003: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-130000-27JUN10 fair 0.055 (161.62 d) model 0.0101: {'yes': 'below 10c', 'no': '0.69 (model 0.990)'}
-  - KXBTCPRICE-130000-27JUL08 fair 0.065 (189.62 d) model 0.0164: {'yes': 'below 10c', 'no': '0.68 (model 0.984)'}
-  - KXBTCPRICE-130000-27APR15 fair 0.035 (105.62 d) model 0.0019: {'yes': 'below 10c', 'no': '0.71 (model 0.998)'}
+- Last quote 2026-12-31T00:00:00Z: universe 147, skipped {'shard': 0, 'days': 105, 'book': 3, 'mids': 0, 'conflict': 0}, eligible 39, candidates 44, kept 16, placed 0, not placed (cap) 28, at risk 4.935
+  - KXBTCPRICE-60000-27JAN29 fair 0.1725 (30.21 d) model 0.2745: {'yes': 'below 10c', 'no': '0.57 (model 0.726) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN22 fair 0.1325 (23.21 d) model 0.2171: {'yes': 'below 10c', 'no': '0.61 (model 0.783) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN15 fair 0.085 (16.21 d) model 0.1442: {'yes': 'below 10c', 'no': '0.66 (model 0.856) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN08 fair 0.045 (9.21 d) model 0.0558: {'yes': 'below 10c', 'no': '0.70 (model 0.944) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB26 fair 0.33 (58.21 d) model 0.4154: {'yes': 'below 10c', 'no': '0.42 (model 0.585) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB19 fair 0.295 (51.21 d) model 0.3889: {'yes': 'below 10c', 'no': '0.45 (model 0.611) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB12 fair 0.255 (44.21 d) model 0.3577: {'yes': 'below 10c', 'no': '0.49 (model 0.642) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB05 fair 0.22 (37.21 d) model 0.3203: {'yes': 'below 10c', 'no': '0.53 (model 0.680) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27MAR14 fair 0.11 (74.17 d) model 0.0813: {'yes': 'below 10c', 'no': '0.64 (model 0.919) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27MAR07 fair 0.075 (67.21 d) model 0.0656: {'yes': 'below 10c', 'no': '0.67 (model 0.934) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN31 fair 0.055 (32.21 d) model 0.0062: {'yes': 'below 10c', 'no': '0.69 (model 0.994) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN24 fair 0.045 (25.21 d) model 0.0019: {'yes': 'below 10c', 'no': '0.70 (model 0.998) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN17 fair 0.025 (18.21 d) model 0.0002: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN10 fair 0.015 (11.21 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN03 fair 0.015 (4.21 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB28 fair 0.0725 (60.21 d) model 0.0505: {'yes': 'below 10c', 'no': '0.67 (model 0.949) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB21 fair 0.085 (53.21 d) model 0.0365: {'yes': 'below 10c', 'no': '0.66 (model 0.964) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB14 fair 0.075 (46.21 d) model 0.024: {'yes': 'below 10c', 'no': '0.67 (model 0.976) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB07 fair 0.065 (39.21 d) model 0.0137: {'yes': 'below 10c', 'no': '0.68 (model 0.986) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27MAY31 fair 0.54 (152.17 d) model 0.6339: {'yes': '0.29 (model 0.634)', 'no': '0.21 (model 0.366)'}
+  - KXBTCPRICE-40000-27MAR31 fair 0.445 (91.17 d) model 0.5162: {'yes': '0.19 (model 0.516)', 'no': '0.30 (model 0.484)'}
+  - KXBTCPRICE-40000-27JUN30 fair 0.565 (182.17 d) model 0.6707: {'yes': '0.31 (model 0.671)', 'no': '0.18 (model 0.329)'}
+  - KXBTCPRICE-40000-27JAN31 fair 0.205 (32.21 d) model 0.243: {'yes': 'below 10c', 'no': '0.54 (model 0.757) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27JAN10 fair 0.065 (11.21 d) model 0.041: {'yes': 'below 10c', 'no': '0.68 (model 0.959) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27JAN03 fair 0.025 (4.21 d) model 0.0007: {'yes': 'below 10c', 'no': '0.72 (model 0.999) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27FEB28 fair 0.35 (60.21 d) model 0.4093: {'yes': '0.10 (model 0.409) not placed: $5.00 cap', 'no': '0.40 (model 0.591) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27APR30 fair 0.495 (121.17 d) model 0.5839: {'yes': '0.24 (model 0.584)', 'no': '0.25 (model 0.416)'}
+  - KXBTCPRICE-25000-27MAY31 fair 0.105 (152.17 d) model 0.1098: {'yes': 'below 10c', 'no': '0.64 (model 0.890)'}
+  - KXBTCPRICE-25000-27MAR31 fair 0.085 (91.17 d) model 0.0324: {'yes': 'below 10c', 'no': '0.66 (model 0.968)'}
+  - KXBTCPRICE-25000-27JUN30 fair 0.145 (182.17 d) model 0.1505: {'yes': 'below 10c', 'no': '0.60 (model 0.850)'}
+  - KXBTCPRICE-25000-27JAN31 fair 0.025 (32.21 d) model 0.0002: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-25000-27JAN10 fair 0.015 (11.21 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-25000-27FEB28 fair 0.06 (60.21 d) model 0.0073: {'yes': 'below 10c', 'no': '0.69 (model 0.993) not placed: $5.00 cap'}
+  - KXBTCPRICE-25000-27APR30 fair 0.105 (121.17 d) model 0.0683: {'yes': 'below 10c', 'no': '0.64 (model 0.932)'}
+  - KXBTCPRICE-130000-27MAY13 fair 0.035 (133.58 d) model 0.006: {'yes': 'below 10c', 'no': '0.71 (model 0.994)'}
+  - KXBTCPRICE-130000-27MAR18 fair 0.02 (77.58 d) model 0.0004: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-130000-27JUN10 fair 0.055 (161.58 d) model 0.0115: {'yes': 'below 10c', 'no': '0.69 (model 0.989)'}
+  - KXBTCPRICE-130000-27JUL08 fair 0.065 (189.58 d) model 0.0184: {'yes': 'below 10c', 'no': '0.68 (model 0.982)'}
+  - KXBTCPRICE-130000-27APR15 fair 0.035 (105.58 d) model 0.0022: {'yes': 'below 10c', 'no': '0.71 (model 0.998)'}
