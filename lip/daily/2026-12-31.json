@@ -1,22 +1,22 @@
 {
  "day": "2026-12-31",
- "runs": 29,
- "last_run": "2026-12-31T22:42:24Z",
+ "runs": 30,
+ "last_run": "2026-12-31T23:42:33Z",
  "active_max": 7056,
- "active_last": 6787,
- "usd_per_day_active_last": 144956.91,
+ "active_last": 6786,
+ "usd_per_day_active_last": 144909.31,
  "by_class": {
   "thin_ladder": [
-   3985,
-   75247.59
+   3993,
+   75789.89
   ],
   "other": [
-   2264,
-   46851.45
+   2263,
+   46803.85
   ],
   "ladder": [
-   538,
-   22857.87
+   530,
+   22315.56
   ]
  },
  "by_category": {
@@ -61,8 +61,8 @@
    808.92
   ],
   "Commodities": [
-   12,
-   571.18
+   11,
+   523.58
   ]
  },
  "by_description": {
@@ -71,8 +71,8 @@
    99784.87
   ],
   "new_event": [
-   1543,
-   45136.92
+   1542,
+   45089.32
   ],
   "": [
    1,
@@ -85,8 +85,8 @@
    46491.01
   ],
   "custom": [
-   1205,
-   38437.23
+   1204,
+   38389.63
   ],
   "monthly": [
    1458,
@@ -112,8 +112,8 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 5123,
- "vanished_today": 71,
+ "new_programs_today": 5137,
+ "vanished_today": 72,
  "top_series": [
   [
    "KXRT",
@@ -176,7 +176,7 @@
    18,
    1800.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXBABELMANDEBWEEKLY",
