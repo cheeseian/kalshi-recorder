@@ -1,28 +1,28 @@
 {
  "day": "2026-12-31",
- "runs": 2,
- "last_run": "2026-12-31T00:38:57Z",
- "active_max": 7035,
- "active_last": 7035,
- "usd_per_day_active_last": 153847.18,
+ "runs": 3,
+ "last_run": "2026-12-31T01:39:02Z",
+ "active_max": 7037,
+ "active_last": 7037,
+ "usd_per_day_active_last": 153851.37,
  "by_class": {
   "thin_ladder": [
-   4073,
-   81536.57
+   4079,
+   82053.51
   ],
   "other": [
-   2386,
-   50020.01
+   2385,
+   49972.42
   ],
   "ladder": [
-   576,
-   22290.6
+   573,
+   21825.44
   ]
  },
  "by_category": {
   "Entertainment": [
-   1177,
-   30440.96
+   1180,
+   30492.74
   ],
   "Economics": [
    1042,
@@ -57,8 +57,8 @@
    6820.62
   ],
   "Crypto": [
-   34,
-   856.52
+   33,
+   808.92
   ],
   "Commodities": [
    12,
@@ -67,12 +67,12 @@
  },
  "by_description": {
   "series_lip": [
-   5498,
-   108747.99
+   5501,
+   108799.77
   ],
   "new_event": [
-   1534,
-   44949.46
+   1533,
+   44901.86
   ],
   "": [
    3,
@@ -81,8 +81,8 @@
  },
  "by_frequency": {
   "one_off": [
-   3004,
-   46904.86
+   3003,
+   46857.27
   ],
   "custom": [
    1271,
@@ -93,8 +93,8 @@
    28436.76
   ],
   "weekly": [
-   430,
-   15652.23
+   433,
+   15704.02
   ],
   "quarterly": [
    280,
@@ -107,13 +107,13 @@
  },
  "crypto": {
   "one_off": [
-   34,
-   856.52
+   33,
+   808.92
   ]
  },
  "fast_programs": [],
- "new_programs_today": 16,
- "vanished_today": 0,
+ "new_programs_today": 55,
+ "vanished_today": 1,
  "top_series": [
   [
    "KXRT",
@@ -131,8 +131,8 @@
   ],
   [
    "KXYTVIEWSW",
-   271,
-   3258.2,
+   274,
+   3309.98,
    "Entertainment",
    "thin_ladder"
   ],
