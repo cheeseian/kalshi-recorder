@@ -25,8 +25,10 @@ from spot import Spot  # noqa: E402
 
 FILL_POLL_S, FLAG_POLL_S, FLUSH_S, TICK_S = 30, 120, 600, 5
 # Chain boundaries (ET wall clock). A run ends at the first boundary >= 20 min after it starts, so the H149 window
-# (13:00-17:00 ET) always sits inside one run and no 30 s cancel check is lost to a runner hand-over.
-BOUNDARIES_ET = [(3, 50), (8, 0), (12, 30), (17, 10), (22, 30)]
+# (13:00-17:00 ET) always sits inside one run and no 30 s cancel check is lost to a runner hand-over. Every boundary
+# falls mid-hour (:10 or :30; 03:50 and 08:00 until 2026-12-31), so the next run, up ~25 s after the old one ends,
+# is long up before the next H146 hourly quote at H + 1 min; the hour already quoted is not quoted again (H146.restore).
+BOUNDARIES_ET = [(3, 30), (8, 30), (12, 30), (17, 10), (22, 30)]
 
 
 def next_boundary(start):

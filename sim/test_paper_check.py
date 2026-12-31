@@ -262,6 +262,18 @@ def test_h146_drift_counts():
     assert c2["fair_mismatch"] == 1 and c2["missing_hours"] == 2 and c2["missing_other"] == 3
 
 
+def test_h146_quote_timing_late_and_duplicate_by_day():
+    H = 1798300800.0                                       # a whole hour
+    m = dict(ticker="X-B1", event="X", days=7.0, fair=0.40, mids=[0.4] * 6, bids={})
+    evs = [_quote(H, [m]), _quote(H, [m], ts=H + 1830),    # hand-over: same hour quoted again 30 min late
+           _quote(H + 3600, [m]), _quote(H + 7200, [m], ts=H + 7200 + 700)]   # unquoted hour quoted late (once)
+    c, ex = P.h146_drift(evs)
+    assert c["quotes"] == 4 and c["duplicate_quotes"] == 1 and c["late_quotes"] == 2 and c["missing_hours"] == 0
+    day = P.iso(H)[:10]
+    assert c["quote_timing_by_day"] == {day: dict(quotes=4, late=2, duplicate=1)}
+    assert ex["duplicate_quotes"] == [f"{P.iso(H)} quoted again at {P.iso(H + 1830)}"]
+
+
 def test_h146_approved_deviations_not_drift():
     """Approved deviations (pilot proposal): 0.5 above 60c, the DVOL veto and the $5 cap are counted under approved_*,
     a size the proposal does not allow stays drift; the runner's cap note is used when the quote carries cap_order;

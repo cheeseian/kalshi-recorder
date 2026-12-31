@@ -30,8 +30,13 @@ Approved by the owner on 2026-12-23. Rules: kalshi-edge `strategies/H149_far_otm
 - **H149 timing.** The decision is made at 13:00 ET, with a 5 min grace; a run that starts later skips the day.
 - **H149 spot.** Spot comes from Binance klines on `data-api.binance.vision`, because `api.binance.com` returns 451
   to US runners. The cancel check polls the in-progress 1m bar every 10 s.
-- **Chain boundaries.** Runs end at 03:50, 08:00, 12:30, 17:10 and 22:30 ET, so no runner hand-over falls inside the
-  13:00-17:00 window.
+- **Chain boundaries.** Runs end at 03:30, 08:30, 12:30, 17:10 and 22:30 ET, so no runner hand-over falls inside the
+  13:00-17:00 window, and every hand-over falls mid-hour (03:50 and 08:00 until 2026-12-31).
+- **H146 hand-over.** Each hour is quoted once: a new run restores the last quoted hour from the `h146_quote` events
+  in pilot-data and next quotes at the following H + 1 min. Until 2026-12-31 every new run re-quoted the hour the old
+  run had already quoted (e.g. 03:00 UTC quoted at 03:01 and again at 03:30), which paper_check counted as late
+  quotes (21 by 2026-12-31, all duplicates; no hour was ever missed). A run that starts inside an hour nobody quoted
+  (old run died) quotes it at once.
 - **H146 fair.** Fair is the median of the as-of hourly candle mids at H-5h..H-1h plus the live book at H. A mid is
   valid when the spread is <= 30c, and the median needs at least 3 valid mids.
 - **H146 bids.**

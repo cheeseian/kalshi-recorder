@@ -176,6 +176,11 @@ class H146:
                 continue
             if e["kind"] == "kill":
                 self.kill_reason = e.get("reason")
+            elif e["kind"] == "h146_quote" and e.get("hour"):
+                # hand-over: the previous run already quoted this hour; quote each hour once (next at H + 1 h + 1 min)
+                h = parse_ts(e["hour"])
+                if h is not None and (self.last_hour is None or h > self.last_hour):
+                    self.last_hour = h
             elif e["kind"] == "h146_printthrough":
                 self.pt[e["order_id"]] = {"through_ts": e.get("through_ts"), "checked": e["t"]}
         if self.kill_reason:
@@ -198,7 +203,8 @@ class H146:
     # ---------------- tick
     def tick(self, now):
         hour = int(now // 3600) * 3600
-        if self.last_hour != hour and now - hour >= 60:      # whole hour + 1 min (the hour's candle has closed)
+        # whole hour + 1 min (the hour's candle has closed); each hour is quoted once, also across runs (restore())
+        if (self.last_hour is None or hour > self.last_hour) and now - hour >= 60:
             self.last_hour = hour
             try:
                 self.requote(now, hour)
@@ -364,7 +370,8 @@ class H146:
                     not any(self.ledger.orders[x]["ticker"] == c["ticker"] and self.ledger.orders[x]["side"] == c["side"] for x in placed))
         self.store.log("h146_quote", pilot=P, hour=iso(hour), n_universe=len(ms), skipped=skipped, n_eligible=len(eligible),
                        eligible_by_shard=by_shard, shards=sorted(ALLOWED_SHARDS), n_candidates=len(cands), kept=len(kept), placed=len(placed), not_placed_cap=n_cap if not stop_new else 0,
-                       at_risk=round(self.ledger.at_risk(P), 4), cap=CAP[P], cap_order=CAP_ORDER, stop_new=stop_new, spot_dvol=coin_in, markets=rows)
+                       at_risk=round(self.ledger.at_risk(P), 4), cap=CAP[P], cap_order=CAP_ORDER, stop_new=stop_new, spot_dvol=coin_in,
+                       run_id=os.environ.get("GITHUB_RUN_ID"), markets=rows)
 
     def reconcile(self, cands, eligible, stop_new):
         """Hourly re-quote of the resting entry bids (prospective_spec.md: "cancelled and replaced at the new price, or

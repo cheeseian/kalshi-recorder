@@ -683,3 +683,53 @@ def test_h146_pilot_workflow_sets_shards_0_and_2():
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     wf = open(os.path.join(root, ".github", "workflows", "pilot.yml")).read()
     assert wf.count('PILOT_H146_SHARDS: "0,2"') == 1
+
+
+def test_h146_quotes_each_hour_once_across_a_handover(tmp_path):
+    """2026-12-31: every new run re-quoted the hour the old run had already quoted (03:00 UTC quoted at 03:01 and again
+    at 03:30 by the next run; 21 duplicates, counted as late quotes). The new run restores the last quoted hour from
+    the log and next quotes at H + 1 h + 1 min."""
+    H = int(T13 // 3600) * 3600
+    st = Store(str(tmp_path), mode="dry")
+    st.log("h146_quote", pilot="h146", hour=core.iso(H), ts=H + 70)
+    st.log("h146_quote", pilot="h146", hour=core.iso(H - 3600), ts=H - 3600 + 70)      # order in the log does not matter
+    st.log("h146_quote", pilot="h149", hour=core.iso(H + 3600), ts=H + 70)             # other pilot: ignored
+    k = FakeKalshi(authed=False)
+    r = R.Runner(str(tmp_path), None, k=k, spot=FakeSpot(), push_enabled=False, flags=lambda fetch=True: (False, False))
+    assert r.h146.last_hour == H
+    calls = []
+    r.h146.requote = lambda now, hour: calls.append(hour)
+    r.h146.printthrough = lambda now: None
+    r.h146.tick(H + 1800)                                  # hand-over at H + 30 min: hour H already quoted
+    assert calls == []
+    r.h146.tick(H + 3600 + 30)                             # next hour, candle not closed yet
+    assert calls == []
+    r.h146.tick(H + 3600 + 61)
+    r.h146.tick(H + 3600 + 120)                            # idempotent within the hour
+    assert calls == [H + 3600]
+
+
+def test_h146_new_run_quotes_an_unquoted_hour_at_once(tmp_path):
+    """If the old run died before quoting the current hour, the new run quotes it on its first tick."""
+    H = int(T13 // 3600) * 3600
+    k, st, lg, tr, sp, h = h146_env(tmp_path)
+    st.log("h146_quote", pilot="h146", hour=core.iso(H - 3600), ts=H - 3600 + 70)
+    h.restore(st.events())
+    calls = []
+    h.requote = lambda now, hour: calls.append(hour)
+    h.printthrough = lambda now: None
+    h.tick(H + 1500)
+    assert calls == [H]
+    h2 = H6.H146(k, sp, lg, tr, st, live_reads=False)      # empty log: first tick quotes (as before)
+    h2.requote, h2.printthrough = (lambda now, hour: calls.append(("fresh", hour))), (lambda now: None)
+    h2.restore([])
+    h2.tick(H + 61)
+    assert calls[-1] == ("fresh", H)
+
+
+def test_chain_boundaries_fall_mid_hour():
+    """No hand-over lands next to a whole hour, so the next run is up long before the H146 quote at H + 1 min."""
+    assert all(m in (10, 30) for _, m in R.BOUNDARIES_ET)
+    for minute in range(0, 24 * 60, 5):
+        b = R.next_boundary(et_at(D, 0) + minute * 60)
+        assert 10 * 60 <= b % 3600 <= 50 * 60

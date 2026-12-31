@@ -659,12 +659,13 @@ def h146_drift(evs):
     resting, quotes = {}, []
     c = dict(quotes=0, fair_mismatch=0, few_mids=0, spec_bids=0, missing_cross=0,
              missing_other=0, stale_price=0, extra=0, size_not_1=0, inside_3d=0, max_bids_per_event=0,
-             skipped_shard_max=0, skipped_book_max=0, not_placed_cap_max=0, late_quotes=0, missing_hours=0, veto_unavailable=0,
+             skipped_shard_max=0, skipped_book_max=0, not_placed_cap_max=0, late_quotes=0, duplicate_quotes=0, missing_hours=0, veto_unavailable=0,
              # approved deviations (H146_APPROVED): reported, not drift
              approved_veto=0, approved_cap=0, approved_cap_per_hour_mean=None, approved_cap_per_hour_max=0,
              approved_half_size=0, approved_quote_gap_rows=0, approved_quote_gap_differ=0, approved_quote_gap_mean_c=None,
              approved_quote_gap_max_c=0.0, approved_quote_gap_bid_changes=0)
     cap_per_hour, gaps = [], []
+    by_day = {}                                      # UTC day of the quoted hour -> quotes / late / duplicate
     examples = {}
     worst_event = None
 
@@ -694,9 +695,14 @@ def h146_drift(evs):
         elif k == "h146_quote":
             c["quotes"] += 1
             H = parse_ts(e["hour"])
+            day = by_day.setdefault(e["hour"][:10], dict(quotes=0, late=0, duplicate=0))
+            day["quotes"] += 1
+            if H in quotes:                          # hour already quoted (runner hand-over before 2026-12-31)
+                c["duplicate_quotes"] += 1; day["duplicate"] += 1
+                ex("duplicate_quotes", f"{e['hour']} quoted again at {e['ts']}")
             quotes.append(H)
             if parse_ts(e["ts"]) - H > 600:
-                c["late_quotes"] += 1; ex("late_quotes", f"{e['hour']} quoted at {e['ts']}")
+                c["late_quotes"] += 1; day["late"] += 1; ex("late_quotes", f"{e['hour']} quoted at {e['ts']}")
             sk = e.get("skipped") or {}
             c["skipped_shard_max"] = max(c["skipped_shard_max"], sk.get("shard", 0))
             c["skipped_book_max"] = max(c["skipped_book_max"], sk.get("book", 0))
@@ -770,6 +776,7 @@ def h146_drift(evs):
     if gaps:
         c["approved_quote_gap_mean_c"] = round(statistics.mean(gaps), 3)
     c["worst_event"] = worst_event
+    c["quote_timing_by_day"] = {d: by_day[d] for d in sorted(by_day)}
     return c, examples
 
 
@@ -885,7 +892,12 @@ def write_md(row, drift149, path):
           f"{h146.get('last_quote', {}).get('n_eligible')} (by shard {h146.get('last_quote', {}).get('eligible_by_shard')}), skipped {h146.get('last_quote', {}).get('skipped')}\n",
           "### H146 rule drift (prospective_spec vs dry runner, cumulative over hourly quotes)\n",
           "| item | count |", "|---|---|"]
-    L += [f"| {k} | {v} |" for k, v in dr["counts"].items() if not k.startswith("approved_")]
+    L += [f"| {k} | {v} |" for k, v in dr["counts"].items() if not k.startswith("approved_") and k != "quote_timing_by_day"]
+    tb = dr["counts"].get("quote_timing_by_day") or {}
+    if tb:
+        L += ["\nHourly quotes by UTC day (late = > 10 min after the hour; duplicate = hour already quoted; the hand-over "
+              "fix of 2026-12-31 should take both to 0):\n", "| day | quotes | late | duplicate |", "|---|---|---|---|"]
+        L += [f"| {d} | {v['quotes']} | {v['late']} | {v['duplicate']} |" for d, v in list(tb.items())[-10:]]
     L += ["\n### H146 approved deviations (owner-approved pilot proposal; reported, not drift)\n",
           "| item | count |", "|---|---|"]
     L += [f"| {k} | {v} |" for k, v in dr["counts"].items() if k.startswith("approved_")]

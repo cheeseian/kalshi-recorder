@@ -6,7 +6,7 @@
 # the repo variable PILOT_STOP=1; either cancels every h149-/h146- order and stops the chain.
 # Never uses the recorder's read-only KALSHI_API_KEY_ID / KALSHI_PRIVATE_KEY.
 #
-# Self-chaining: each run ends at the next ET boundary (03:50, 08:00, 12:30, 17:10, 22:30; never inside the
+# Self-chaining: each run ends at the next ET boundary (03:30, 08:30, 12:30, 17:10, 22:30, all mid-hour; never inside the
 # 13:00-17:00 ET H149 window) and dispatches the next one; the cron is a backup.
 name: pilot
 on:
