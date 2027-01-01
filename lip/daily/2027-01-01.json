@@ -1,22 +1,22 @@
 {
  "day": "2027-01-01",
- "runs": 22,
- "last_run": "2027-01-01T17:45:10Z",
+ "runs": 23,
+ "last_run": "2027-01-01T18:45:16Z",
  "active_max": 6785,
- "active_last": 5288,
- "usd_per_day_active_last": 89506.19,
+ "active_last": 5360,
+ "usd_per_day_active_last": 90073.19,
  "by_class": {
   "thin_ladder": [
-   3004,
-   49361.56
+   3084,
+   50065.56
   ],
   "other": [
    1849,
    20743.66
   ],
   "ladder": [
-   435,
-   19400.97
+   427,
+   19263.97
   ]
  },
  "by_category": {
@@ -45,8 +45,8 @@
    4888.0
   ],
   "Science and Technology": [
-   237,
-   3194.28
+   309,
+   3761.28
   ],
   "Climate and Weather": [
    30,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   5233,
-   88292.19
+   5305,
+   88859.19
   ],
   "new_event": [
    55,
@@ -69,12 +69,12 @@
  },
  "by_frequency": {
   "one_off": [
-   2703,
-   32201.18
+   2712,
+   32327.18
   ],
   "custom": [
-   774,
-   25097.68
+   837,
+   25538.68
   ],
   "monthly": [
    1111,
@@ -100,7 +100,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 2797,
+ "new_programs_today": 2818,
  "vanished_today": 18,
  "top_series": [
   [
@@ -216,6 +216,13 @@
    "other"
   ],
   [
+   "KXOPENSOURCESHARE",
+   52,
+   728.0,
+   "Science and Technology",
+   "thin_ladder"
+  ],
+  [
    "KXHORMUZMAX",
    7,
    700.0,
@@ -235,13 +242,6 @@
    630.0,
    "Entertainment",
    "other"
-  ],
-  [
-   "KXOPENSOURCESHARE",
-   43,
-   602.0,
-   "Science and Technology",
-   "thin_ladder"
   ],
   [
    "KXNHLSEASONGOALS",
