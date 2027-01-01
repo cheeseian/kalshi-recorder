@@ -150,6 +150,11 @@ null
 null,
 null
 ],
+"KXAMBASAMUDRAMBY":[
+0,
+null,
+null
+],
 "KXAMBRANDY":[
 0,
 null,
@@ -206,6 +211,11 @@ null,
 null
 ],
 "KXARGDPQOQ":[
+0,
+null,
+null
+],
+"KXARMEUREF":[
 0,
 null,
 null
@@ -385,6 +395,11 @@ null
 null,
 null
 ],
+"KXCANAUTO35":[
+0,
+null,
+null
+],
 "KXCANTAREIRA":[
 0,
 null,
@@ -401,6 +416,11 @@ null,
 null
 ],
 "KXCASB27":[
+0,
+null,
+null
+],
+"KXCATOPINCOMETAX":[
 0,
 null,
 null
@@ -451,6 +471,11 @@ null,
 null
 ],
 "KXCHAICUTSY":[
+0,
+null,
+null
+],
+"KXCHANGHUABY":[
 0,
 null,
 null
@@ -531,6 +556,11 @@ null,
 null
 ],
 "KXCOUE":[
+0,
+null,
+null
+],
+"KXCOWETADATACENTER":[
 0,
 null,
 null
@@ -855,6 +885,11 @@ null
 null,
 null
 ],
+"KXHOUSINGSUPPLY":[
+0,
+null,
+null
+],
 "KXHURCROSSFLPN":[
 0,
 null,
@@ -1050,12 +1085,22 @@ null
 null,
 null
 ],
+"KXKHANNABESHEARFIRST":[
+0,
+null,
+null
+],
 "KXKIDSDUTYCARE":[
 0,
 null,
 null
 ],
 "KXKILLINGTONSNOW":[
+0,
+null,
+null
+],
+"KXKOLATHURBY":[
 0,
 null,
 null
@@ -1100,6 +1145,11 @@ null
 null,
 null
 ],
+"KXLEEKIMMEET":[
+0,
+null,
+null
+],
 "KXLEVIEARN":[
 0,
 null,
@@ -1131,6 +1181,11 @@ null,
 null
 ],
 "KXLTCD":[
+0,
+null,
+null
+],
+"KXLUNARLINK":[
 0,
 null,
 null
@@ -1355,6 +1410,11 @@ null
 null,
 null
 ],
+"KXNGPRES1R":[
+0,
+null,
+null
+],
 "KXNISSANMXPROD":[
 0,
 null,
@@ -1425,7 +1485,17 @@ null
 "2026-12-31",
 "baseline"
 ],
+"KXPERUNDURAIBY":[
+0,
+null,
+null
+],
 "KXPGSUSM":[
+0,
+null,
+null
+],
+"KXPHILLYCOUNCILD1NOMD":[
 0,
 null,
 null
@@ -1476,6 +1546,11 @@ null,
 null
 ],
 "KXRIPPLED":[
+0,
+null,
+null
+],
+"KXSCHOOLTAXCREDIT":[
 0,
 null,
 null
@@ -1601,6 +1676,11 @@ null
 "baseline"
 ],
 "KXSOMALIAREMITBAN":[
+0,
+null,
+null
+],
+"KXSPAINVOXCAB":[
 0,
 null,
 null
@@ -2205,6 +2285,11 @@ null
 null,
 null
 ],
+"KXZDARSENATE":[
+0,
+null,
+null
+],
 "KXZEC":[
 0,
 null,
@@ -2231,6 +2316,11 @@ null,
 null
 ],
 "KXZECMINH":[
+0,
+null,
+null
+],
+"KXZELDINCONF":[
 0,
 null,
 null
@@ -10479,6 +10569,12 @@ null
 "baseline",
 "Amazon prime FTC case"
 ],
+"KXAMBASAMUDRAMBY":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Ambasamudram by-election winner"
+],
 "KXAMBCN":[
 "Politics",
 "one_off",
@@ -12068,6 +12164,12 @@ null
 "one_off",
 "baseline",
 "Will Armenia formally apply to join the EU?"
+],
+"KXARMEUREF":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Armenia EU membership referendum"
 ],
 "KXARMINWAGE":[
 "Politics",
@@ -19617,6 +19719,12 @@ null
 "baseline",
 "How many migrants will reach the Canary Islands?"
 ],
+"KXCANAUTO35":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"35% U.S. tariff on Canadian autos takes effect"
+],
 "KXCANAUTOSTEEL50":[
 "Politics",
 "one_off",
@@ -20438,6 +20546,12 @@ null
 "one_off",
 "baseline",
 "Caterpillar Mention"
+],
+"KXCATOPINCOMETAX":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Will California raise its top income tax rate?"
 ],
 "KXCATREV":[
 "Financials",
@@ -21416,6 +21530,12 @@ null
 "one_off",
 "baseline",
 "Chandler Mayoral Election Winner"
+],
+"KXCHANGHUABY":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Changhua 4 Legislative Yuan by-election winner"
 ],
 "KXCHARCOUNTLOLWORLDS":[
 "Sports",
@@ -24956,6 +25076,12 @@ null
 "annual",
 "baseline",
 "Colombia wage growth minus inflation"
+],
+"KXCOWETADATACENTER":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Coweta County Data Center Referendum"
 ],
 "KXCOYOTEACME":[
 "Entertainment",
@@ -44721,6 +44847,12 @@ null
 "baseline",
 "Monthly housing starts"
 ],
+"KXHOUSINGSUPPLY":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Federal housing supply legislation"
+],
 "KXHOUSNOWM":[
 "Climate and Weather",
 "monthly",
@@ -49623,6 +49755,12 @@ null
 "baseline",
 "Ali Khamenei out?"
 ],
+"KXKHANNABESHEARFIRST":[
+"Elections",
+"custom",
+"2027-01-01T20:41:28Z",
+"2028 presidential run: Khanna or Beshear first?"
+],
 "KXKHANNAMENTION":[
 "Mentions",
 "one_off",
@@ -50054,6 +50192,12 @@ null
 "quarterly",
 "baseline",
 "Coca-Cola GAAP diluted EPS"
+],
+"KXKOLATHURBY":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Kolathur Assembly by-election winner"
 ],
 "KXKOLKATAMC":[
 "Elections",
@@ -52280,6 +52424,12 @@ null
 "annual",
 "baseline",
 "Lee Jae-myung's Gallup Korea approval rating"
+],
+"KXLEEKIMMEET":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Lee Jae-myung and Kim Jong Un in-person meeting"
 ],
 "KXLEGISLATIVECOMBO":[
 "Politics",
@@ -55028,6 +55178,12 @@ null
 "custom",
 "baseline",
 "Lumiere public release"
+],
+"KXLUNARLINK":[
+"Politics",
+"custom",
+"2027-01-01T20:41:28Z",
+"FCC approval of SpaceX's Lunarlink"
 ],
 "KXLUTBESFIRST":[
 "Politics",
@@ -71115,6 +71271,12 @@ null
 "2026-12-26T18:17:50Z",
 "Nigeria private sector PMI"
 ],
+"KXNGPRES1R":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Will anyone win the Nigerian presidential election in the first round?"
+],
 "KXNGPRES1R2ND":[
 "Elections",
 "one_off",
@@ -76353,6 +76515,12 @@ null
 "baseline",
 "Will the Peruvian presidential election be invalidated?"
 ],
+"KXPERUNDURAIBY":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Perundurai Assembly by-election winner"
+],
 "KXPERUPRES":[
 "Elections",
 "one_off",
@@ -76970,6 +77138,12 @@ null
 "one_off",
 "baseline",
 "Philips Rivers Play This Year"
+],
+"KXPHILLYCOUNCILD1NOMD":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Philadelphia City Council District 1 Democratic nominee"
 ],
 "KXPHILSNOWM":[
 "Climate and Weather",
@@ -84327,6 +84501,12 @@ null
 "baseline",
 "When will schools reopen?"
 ],
+"KXSCHOOLTAXCREDIT":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"State opt-ins to the federal scholarship tax credit"
+],
 "KXSCHUMERBACKERS":[
 "Politics",
 "one_off",
@@ -88772,6 +88952,12 @@ null
 "one_off",
 "baseline",
 "Spain General Election Voter Turnout"
+],
+"KXSPAINVOXCAB":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Vox in Spain's next cabinet at formation"
 ],
 "KXSPAINVOXCOUNT":[
 "Elections",
@@ -109611,6 +109797,12 @@ null
 "baseline",
 "Zambia presidency"
 ],
+"KXZDARSENATE":[
+"Elections",
+"one_off",
+"2027-01-01T20:41:28Z",
+"\u017d\u010f\u00e1r nad S\u00e1zavou Senate election winner"
+],
 "KXZEC":[
 "Crypto",
 "hourly",
@@ -109682,6 +109874,12 @@ null
 "annual",
 "baseline",
 "ZEC Yearly"
+],
+"KXZELDINCONF":[
+"Politics",
+"one_off",
+"2027-01-01T20:41:28Z",
+"Will the Senate confirm Lee Zeldin as U.N. ambassador?"
 ],
 "KXZELDINCOUNT":[
 "Politics",
