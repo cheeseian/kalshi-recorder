@@ -740,6 +740,11 @@ null
 null,
 null
 ],
+"KXFEDBALYE":[
+0,
+null,
+null
+],
 "KXFLCOUNTYMERGER":[
 0,
 null,
@@ -36033,6 +36038,12 @@ null
 "custom",
 "baseline",
 "Fed funds rate"
+],
+"KXFEDBALYE":[
+"Economics",
+"annual",
+"2027-01-01T18:41:15Z",
+"Fed balance sheet at year-end"
 ],
 "KXFEDCHAIRCONFIRM":[
 "Politics",
