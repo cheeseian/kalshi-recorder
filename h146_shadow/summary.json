@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T17:18:56Z",
- "processed_through": "2026-12-31T13:21:52Z",
- "assets": 35,
+ "updated": "2027-01-01T09:40:26Z",
+ "processed_through": "2027-01-01T05:00:36Z",
+ "assets": 38,
  "fills": 0,
  "contracts": 0,
  "trips": 0,
@@ -119,7 +119,7 @@
    "coverage": 0.844
   },
   "2026-12-31": {
-   "quotes": 14,
+   "quotes": 24,
    "eligible_min": 27,
    "eligible_max": 39,
    "universe": 147,
@@ -130,7 +130,21 @@
    "trips_closed": 0,
    "max_at_risk": 5.0,
    "skipped": {},
-   "coverage": 0.484
+   "coverage": 0.844
+  },
+  "2027-01-01": {
+   "quotes": 5,
+   "eligible_min": 39,
+   "eligible_max": 39,
+   "universe": 147,
+   "eligible_by_shard_max": {
+    "2": 39
+   },
+   "fills": 0,
+   "trips_closed": 0,
+   "max_at_risk": 4.95,
+   "skipped": {},
+   "coverage": 0.18
   }
  },
  "by_shard": {},
