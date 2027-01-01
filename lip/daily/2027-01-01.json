@@ -1,28 +1,28 @@
 {
  "day": "2027-01-01",
- "runs": 27,
- "last_run": "2027-01-01T21:45:36Z",
+ "runs": 28,
+ "last_run": "2027-01-01T22:45:45Z",
  "active_max": 6785,
- "active_last": 5421,
- "usd_per_day_active_last": 91166.19,
+ "active_last": 5423,
+ "usd_per_day_active_last": 91366.19,
  "by_class": {
   "thin_ladder": [
-   3087,
-   50616.42
+   3095,
+   50873.42
   ],
   "other": [
    1891,
    21570.66
   ],
   "ladder": [
-   443,
-   18979.11
+   437,
+   18922.11
   ]
  },
  "by_category": {
   "Entertainment": [
-   1054,
-   26982.37
+   1056,
+   27182.37
   ],
   "Financials": [
    1293,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   5366,
-   89952.19
+   5368,
+   90152.19
   ],
   "new_event": [
    55,
@@ -73,8 +73,8 @@
    32806.18
   ],
   "custom": [
-   874,
-   26080.68
+   876,
+   26280.68
   ],
   "monthly": [
    1111,
@@ -100,13 +100,13 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 3028,
+ "new_programs_today": 3071,
  "vanished_today": 19,
  "top_series": [
   [
    "KXRT",
-   170,
-   17000.0,
+   172,
+   17200.0,
    "Entertainment",
    "thin_ladder"
   ],
