@@ -1,22 +1,22 @@
 {
  "day": "2027-01-01",
- "runs": 25,
- "last_run": "2027-01-01T20:34:23Z",
+ "runs": 26,
+ "last_run": "2027-01-01T20:45:31Z",
  "active_max": 6785,
  "active_last": 5395,
  "usd_per_day_active_last": 90607.19,
  "by_class": {
   "thin_ladder": [
-   3079,
-   50177.7
+   3076,
+   50410.7
   ],
   "other": [
    1884,
    21277.66
   ],
   "ladder": [
-   432,
-   19151.83
+   435,
+   18918.83
   ]
  },
  "by_category": {
@@ -192,7 +192,7 @@
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXPANAMAWEEKLY",
