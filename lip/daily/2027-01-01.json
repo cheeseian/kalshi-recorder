@@ -1,28 +1,28 @@
 {
  "day": "2027-01-01",
- "runs": 13,
- "last_run": "2027-01-01T10:44:00Z",
+ "runs": 14,
+ "last_run": "2027-01-01T11:44:07Z",
  "active_max": 6785,
- "active_last": 4643,
- "usd_per_day_active_last": 81832.46,
+ "active_last": 4690,
+ "usd_per_day_active_last": 82168.46,
  "by_class": {
   "thin_ladder": [
-   2491,
-   43471.54
+   2488,
+   43630.26
   ],
   "other": [
-   1750,
-   19396.66
+   1797,
+   19732.66
   ],
   "ladder": [
-   402,
-   18964.26
+   405,
+   18805.54
   ]
  },
  "by_category": {
   "Entertainment": [
-   575,
-   21438.64
+   621,
+   21760.64
   ],
   "Financials": [
    1289,
@@ -41,8 +41,8 @@
    9917.46
   ],
   "Sports": [
-   328,
-   4888.0
+   329,
+   4902.0
   ],
   "Science and Technology": [
    146,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   4588,
-   80618.46
+   4635,
+   80954.46
   ],
   "new_event": [
    55,
@@ -73,8 +73,8 @@
    31085.18
   ],
   "custom": [
-   664,
-   24327.68
+   711,
+   24663.68
   ],
   "monthly": [
    959,
@@ -100,7 +100,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1077,
+ "new_programs_today": 1092,
  "vanished_today": 7,
  "top_series": [
   [
