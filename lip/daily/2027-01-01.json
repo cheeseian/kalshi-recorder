@@ -1,0 +1,295 @@
+{
+ "day": "2027-01-01",
+ "runs": 1,
+ "last_run": "2027-01-01T00:42:40Z",
+ "active_max": 6785,
+ "active_last": 6785,
+ "usd_per_day_active_last": 144894.31,
+ "by_class": {
+  "thin_ladder": [
+   3980,
+   74961.7
+  ],
+  "other": [
+   2262,
+   46788.85
+  ],
+  "ladder": [
+   543,
+   23143.75
+  ]
+ },
+ "by_category": {
+  "Entertainment": [
+   1180,
+   30545.6
+  ],
+  "Financials": [
+   1394,
+   20871.1
+  ],
+  "Politics": [
+   370,
+   19118.64
+  ],
+  "Climate and Weather": [
+   708,
+   18991.63
+  ],
+  "Economics": [
+   927,
+   16037.65
+  ],
+  "Elections": [
+   1134,
+   12366.2
+  ],
+  "Companies": [
+   195,
+   10125.61
+  ],
+  "Science and Technology": [
+   489,
+   9806.21
+  ],
+  "Sports": [
+   344,
+   5699.17
+  ],
+  "Crypto": [
+   33,
+   808.92
+  ],
+  "Commodities": [
+   11,
+   523.58
+  ]
+ },
+ "by_description": {
+  "series_lip": [
+   5242,
+   99769.87
+  ],
+  "new_event": [
+   1542,
+   45089.32
+  ],
+  "": [
+   1,
+   35.11
+  ]
+ },
+ "by_frequency": {
+  "one_off": [
+   2986,
+   46491.01
+  ],
+  "custom": [
+   1203,
+   38374.63
+  ],
+  "monthly": [
+   1458,
+   25251.83
+  ],
+  "weekly": [
+   407,
+   14846.18
+  ],
+  "quarterly": [
+   280,
+   11422.0
+  ],
+  "annual": [
+   451,
+   8508.65
+  ]
+ },
+ "crypto": {
+  "one_off": [
+   33,
+   808.92
+  ]
+ },
+ "fast_programs": [],
+ "new_programs_today": 46,
+ "vanished_today": 1,
+ "top_series": [
+  [
+   "KXRT",
+   170,
+   17000.0,
+   "Entertainment",
+   "thin_ladder"
+  ],
+  [
+   "KXDPRESPRIMARY",
+   775,
+   5535.75,
+   "Elections",
+   "other"
+  ],
+  [
+   "KXYTVIEWSW",
+   274,
+   3309.98,
+   "Entertainment",
+   "thin_ladder"
+  ],
+  [
+   "KXYTVIEWSHIGH",
+   354,
+   2799.98,
+   "Entertainment",
+   "thin_ladder"
+  ],
+  [
+   "KXBBSINGLE",
+   121,
+   2751.42,
+   "Entertainment",
+   "thin_ladder"
+  ],
+  [
+   "KXCPI",
+   178,
+   2660.83,
+   "Economics",
+   "thin_ladder"
+  ],
+  [
+   "KXCPIYOY",
+   186,
+   2637.51,
+   "Economics",
+   "thin_ladder"
+  ],
+  [
+   "KXLOCALELECTION",
+   92,
+   1834.51,
+   "Elections",
+   "other"
+  ],
+  [
+   "KXHORMUZWEEKLY",
+   18,
+   1800.0,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXBABELMANDEBWEEKLY",
+   12,
+   1200.0,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXEOWEEK",
+   12,
+   1200.0,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXPRECIPNIGHTSWEEKENDS",
+   33,
+   1178.57,
+   "Climate and Weather",
+   "other"
+  ],
+  [
+   "KXPERFORMROLE007",
+   41,
+   1166.49,
+   "Entertainment",
+   "other"
+  ],
+  [
+   "KXPRECIPDAYSWEEKDAYS",
+   32,
+   1160.0,
+   "Climate and Weather",
+   "other"
+  ],
+  [
+   "KXSUEZWEEKLY",
+   11,
+   1100.0,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXHORMUZPEAK",
+   11,
+   1100.0,
+   "Politics",
+   "ladder"
+  ],
+  [
+   "KXPANAMAWEEKLY",
+   11,
+   1100.0,
+   "Politics",
+   "thin_ladder"
+  ],
+  [
+   "KXAPRPOTUS",
+   8,
+   800.0,
+   "Politics",
+   "thin_ladder"
+  ],
+  [
+   "KXONIONACT",
+   4,
+   784.77,
+   "Politics",
+   "other"
+  ],
+  [
+   "KXOPENSOURCESHARE",
+   51,
+   738.79,
+   "Science and Technology",
+   "thin_ladder"
+  ],
+  [
+   "KXFEDERALCHARGE",
+   47,
+   728.78,
+   "Politics",
+   "other"
+  ],
+  [
+   "KXRAINNYE",
+   51,
+   701.3,
+   "Climate and Weather",
+   "thin_ladder"
+  ],
+  [
+   "KXHORMUZMAX",
+   7,
+   700.0,
+   "Politics",
+   "other"
+  ],
+  [
+   "KXSNOWDAYS",
+   23,
+   661.96,
+   "Climate and Weather",
+   "other"
+  ],
+  [
+   "KXMANAGERSOUT",
+   17,
+   637.5,
+   "Sports",
+   "other"
+  ]
+ ],
+ "note": "usd_per_day = period_reward / 1e4 / period days (period_reward in centi-cents); target 1,000 ct, discount 0.5 typical"
+}
