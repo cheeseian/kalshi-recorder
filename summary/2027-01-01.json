@@ -1,6 +1,6 @@
 {
  "date_et": "2027-01-01",
- "updated": "2027-01-01T14:51:08Z",
+ "updated": "2027-01-01T15:02:07Z",
  "mode": "dry",
  "creds": false,
  "stopped": false,
@@ -48,15 +48,15 @@
    "printthrough_fill_rate<30%": false
   },
   "fills_today": [],
-  "orders_placed_today": 29,
-  "cancels_today": 22,
+  "orders_placed_today": 31,
+  "cancels_today": 24,
   "last_quote": {
-   "ts": "2027-01-01T14:01:32Z",
-   "t": 1798812092.515,
+   "ts": "2027-01-01T15:02:02Z",
+   "t": 1798815722.514,
    "kind": "h146_quote",
    "mode": "dry",
    "pilot": "h146",
-   "hour": "2027-01-01T14:00:00Z",
+   "hour": "2027-01-01T15:00:00Z",
    "n_universe": 113,
    "skipped": {
     "shard": 0,
@@ -74,702 +74,693 @@
     2
    ],
    "n_candidates": 123,
-   "kept": 18,
-   "placed": 5,
+   "kept": 21,
+   "placed": 2,
    "not_placed_cap": 100,
    "at_risk": 4.965,
    "cap": 5.0,
    "cap_order": "longest-dated first, then cheaper",
    "stop_new": null,
-   "spot_dvol": {
-    "BTC": [
-     49577.45,
-     0.5760000000000001
-    ],
-    "ETH": [
-     1623.27,
-     0.6304
-    ]
-   },
+   "spot_dvol": {},
    "run_id": "53145277854",
    "markets": [
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-9250000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.13,
+     "days": 364.58,
+     "yes_bid": 0.12,
      "yes_ask": 0.34,
      "mids": [
-      null,
       null,
       0.25,
       0.245,
       0.245,
-      0.235
+      0.235,
+      0.23
      ],
      "fair": 0.245,
-     "model_yes": 0.1994,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.50 (model 0.801) not placed: $5.00 cap"
+      "no": "0.50 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.235,
+     "candle_mid_h": 0.23,
      "fair_candle": 0.245
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-9000000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.17,
-     "yes_ask": 0.24,
+     "yes_ask": 0.25,
      "mids": [
-      null,
       null,
       0.27,
       0.25,
       0.265,
-      0.205
+      0.205,
+      0.21
      ],
-     "fair": 0.2575,
-     "model_yes": 0.218,
+     "fair": 0.25,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.49 (model 0.782) not placed: $5.00 cap"
+      "no": "0.50 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.205,
-     "fair_candle": 0.2575
+     "candle_mid_h": 0.21,
+     "fair_candle": 0.25
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-8750000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.18,
+     "days": 364.58,
+     "yes_bid": 0.15,
      "yes_ask": 0.4,
      "mids": [
       null,
-      null,
       0.29,
       0.29,
       0.29,
-      0.29
+      0.29,
+      0.275
      ],
      "fair": 0.29,
-     "model_yes": 0.2385,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.46 (model 0.762) not placed: $5.00 cap"
+      "no": "0.46 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.29,
+     "candle_mid_h": 0.275,
      "fair_candle": 0.29
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-8500000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.2,
+     "days": 364.58,
+     "yes_bid": 0.19,
      "yes_ask": 0.43,
      "mids": [
-      null,
       null,
       0.32,
       0.315,
       0.315,
-      0.315
+      0.315,
+      0.31
      ],
      "fair": 0.315,
-     "model_yes": 0.2611,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.43 (model 0.739) not placed: $5.00 cap"
+      "no": "0.43 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.315,
+     "candle_mid_h": 0.31,
      "fair_candle": 0.315
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-8250000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.24,
-     "yes_ask": 0.46,
+     "days": 364.58,
+     "yes_bid": 0.23,
+     "yes_ask": 0.45,
      "mids": [
-      null,
       null,
       0.355,
       0.35,
       0.35,
-      0.35
+      0.35,
+      0.34
      ],
      "fair": 0.35,
-     "model_yes": 0.286,
+     "model_yes": null,
      "bids": {
-      "yes": "0.10 (model 0.286)",
-      "no": "0.40 (model 0.714) not placed: $5.00 cap"
+      "yes": "0.10 (model unavailable: no veto)",
+      "no": "0.40 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.35,
+     "candle_mid_h": 0.34,
      "fair_candle": 0.35
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-8000000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.27,
-     "yes_ask": 0.5,
+     "days": 364.58,
+     "yes_bid": 0.25,
+     "yes_ask": 0.49,
      "mids": [
-      null,
       null,
       0.385,
       0.385,
       0.39,
-      0.385
+      0.385,
+      0.37
      ],
      "fair": 0.385,
-     "model_yes": 0.3134,
+     "model_yes": null,
      "bids": {
-      "yes": "0.13 (model 0.313)",
-      "no": "0.36 (model 0.687) not placed: $5.00 cap"
+      "yes": "0.13 (model unavailable: no veto)",
+      "no": "0.36 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.385,
+     "candle_mid_h": 0.37,
      "fair_candle": 0.385
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-7750000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.31,
+     "days": 364.58,
+     "yes_bid": 0.28,
      "yes_ask": 0.53,
      "mids": [
       null,
-      null,
       0.425,
       0.425,
       0.425,
-      0.42
+      0.42,
+      0.405
      ],
      "fair": 0.425,
-     "model_yes": 0.3438,
+     "model_yes": null,
      "bids": {
-      "yes": "0.17 (model 0.344)",
-      "no": "0.32 (model 0.656) not placed: $5.00 cap"
+      "yes": "0.17 (model unavailable: no veto)",
+      "no": "0.32 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.42,
+     "candle_mid_h": 0.405,
      "fair_candle": 0.425
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-7500000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.35,
+     "days": 364.58,
+     "yes_bid": 0.37,
      "yes_ask": 0.5,
      "mids": [
-      null,
       null,
       0.46,
       0.46,
       0.42,
-      0.425
+      0.425,
+      0.435
      ],
-     "fair": 0.4425,
-     "model_yes": 0.3772,
+     "fair": 0.435,
+     "model_yes": null,
      "bids": {
-      "yes": "0.19 (model 0.377)",
-      "no": "0.30 (model 0.623) not placed: $5.00 cap"
+      "yes": "0.18 (model unavailable: no veto)",
+      "no": "0.31 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.425,
-     "fair_candle": 0.4425
+     "candle_mid_h": 0.435,
+     "fair_candle": 0.435
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-7250000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.41,
-     "yes_ask": 0.59,
+     "days": 364.58,
+     "yes_bid": 0.36,
+     "yes_ask": 0.6,
      "mids": [
-      null,
       null,
       0.51,
       0.505,
       0.525,
-      0.5
+      0.51,
+      0.48
      ],
-     "fair": 0.5075,
-     "model_yes": 0.4142,
+     "fair": 0.51,
+     "model_yes": null,
      "bids": {
-      "yes": "0.25 (model 0.414) not placed: $5.00 cap",
-      "no": "0.24 (model 0.586)"
+      "yes": "0.26 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.24 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.51,
+     "candle_mid_h": 0.48,
      "fair_candle": 0.51
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-7000000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.43,
+     "days": 364.58,
+     "yes_bid": 0.41,
      "yes_ask": 0.64,
      "mids": [
-      null,
       null,
       0.545,
       0.54,
       0.565,
-      0.535
+      0.535,
+      0.525
      ],
-     "fair": 0.5425,
-     "model_yes": 0.4551,
+     "fair": 0.54,
+     "model_yes": null,
      "bids": {
-      "yes": "0.29 (model 0.455) not placed: $5.00 cap",
-      "no": "0.20 (model 0.545)"
+      "yes": "0.29 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.21 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.535,
-     "fair_candle": 0.5425
+     "candle_mid_h": 0.525,
+     "fair_candle": 0.54
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-6750000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.52,
-     "yes_ask": 0.71,
+     "days": 364.58,
+     "yes_bid": 0.5,
+     "yes_ask": 0.69,
      "mids": [
-      0.73,
       0.56,
       0.615,
       0.615,
       0.615,
-      0.615
+      0.615,
+      0.595
      ],
      "fair": 0.615,
-     "model_yes": 0.5003,
+     "model_yes": null,
      "bids": {
-      "yes": "0.36 (model 0.500) not placed: $5.00 cap",
-      "no": "0.13 (model 0.500)"
+      "yes": "0.36 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.13 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.615,
+     "candle_mid_h": 0.595,
      "fair_candle": 0.615
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-6500000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.6,
-     "yes_ask": 0.71,
+     "yes_ask": 0.72,
      "mids": [
-      0.68,
       0.505,
       0.62,
       0.645,
       0.655,
-      0.655
+      0.655,
+      0.66
      ],
      "fair": 0.65,
-     "model_yes": 0.5502,
+     "model_yes": null,
      "bids": {
-      "yes": "0.40 (model 0.550) not placed: $5.00 cap",
-      "no": "0.10 (model 0.450)"
+      "yes": "0.40 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.10 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.655,
+     "candle_mid_h": 0.66,
      "fair_candle": 0.65
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-6250000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.68,
+     "days": 364.58,
+     "yes_bid": 0.69,
      "yes_ask": 0.79,
      "mids": [
-      0.745,
       0.755,
       0.72,
       0.75,
       0.725,
-      0.735
+      0.735,
+      0.74
      ],
-     "fair": 0.74,
-     "model_yes": 0.6055,
+     "fair": 0.7375,
+     "model_yes": null,
      "bids": {
-      "yes": "0.49 (model 0.606) not placed: $5.00 cap",
+      "yes": "0.48 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.735,
-     "fair_candle": 0.74
+     "candle_mid_h": 0.74,
+     "fair_candle": 0.7375
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-6000000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.69,
-     "yes_ask": 0.83,
+     "days": 364.58,
+     "yes_bid": 0.73,
+     "yes_ask": 0.85,
      "mids": [
-      0.8,
       0.81,
       0.755,
       0.755,
       0.76,
-      0.76
+      0.765,
+      0.79
      ],
-     "fair": 0.76,
-     "model_yes": 0.6666,
+     "fair": 0.7625,
+     "model_yes": null,
      "bids": {
-      "yes": "0.51 (model 0.667) not placed: $5.00 cap",
+      "yes": "0.51 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.765,
+     "candle_mid_h": 0.785,
      "fair_candle": 0.7625
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-5750000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.75,
-     "yes_ask": 0.86,
+     "yes_ask": 0.87,
      "mids": [
-      0.78,
       0.78,
       0.79,
       0.795,
       0.8,
-      0.805
+      0.805,
+      0.81
      ],
-     "fair": 0.7925,
-     "model_yes": 0.7343,
+     "fair": 0.7975,
+     "model_yes": null,
      "bids": {
-      "yes": "0.54 (model 0.734) not placed: $5.00 cap",
+      "yes": "0.54 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.805,
-     "fair_candle": 0.7925
+     "candle_mid_h": 0.81,
+     "fair_candle": 0.7975
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-5500000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.88,
      "yes_ask": 0.91,
      "mids": [
-      0.86,
       0.885,
       0.88,
       0.905,
       0.9,
+      0.895,
       0.895
      ],
-     "fair": 0.89,
-     "model_yes": 0.8091,
+     "fair": 0.895,
+     "model_yes": null,
      "bids": {
-      "yes": "0.64 (model 0.809) not placed: $5.00 cap",
+      "yes": "0.64 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
      "candle_mid_h": 0.895,
-     "fair_candle": 0.89
+     "fair_candle": 0.895
     },
     {
      "ticker": "KXBTCMAXY-BTC-27DEC31-5250000",
      "event": "KXBTCMAXY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.87,
-     "yes_ask": 0.94,
+     "days": 364.58,
+     "yes_bid": 0.88,
+     "yes_ask": 0.95,
      "mids": [
-      0.91,
       0.91,
       0.91,
       0.905,
       0.91,
-      0.905
+      0.905,
+      0.915
      ],
      "fair": 0.91,
-     "model_yes": 0.892,
+     "model_yes": null,
      "bids": {
-      "yes": "0.66 (model 0.892) not placed: $5.00 cap",
+      "yes": "0.66 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.905,
+     "candle_mid_h": 0.91,
      "fair_candle": 0.91
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-4500000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.78,
+     "days": 364.58,
+     "yes_bid": 0.79,
      "yes_ask": 0.86,
      "mids": [
-      0.83,
       0.825,
       0.825,
       0.825,
       0.825,
-      0.82
+      0.82,
+      0.825
      ],
      "fair": 0.825,
-     "model_yes": 0.9047,
+     "model_yes": null,
      "bids": {
-      "yes": "0.57 (model 0.905) not placed: $5.00 cap",
+      "yes": "0.57 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.82,
+     "candle_mid_h": 0.825,
      "fair_candle": 0.825
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-4250000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.7,
-     "yes_ask": 0.78,
+     "days": 364.58,
+     "yes_bid": 0.74,
+     "yes_ask": 0.8,
      "mids": [
-      0.765,
       0.75,
       0.75,
       0.75,
       0.75,
-      0.74
+      0.74,
+      0.77
      ],
      "fair": 0.75,
-     "model_yes": 0.8456,
+     "model_yes": null,
      "bids": {
-      "yes": "0.50 (model 0.846) not placed: $5.00 cap",
+      "yes": "0.50 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.74,
+     "candle_mid_h": 0.77,
      "fair_candle": 0.75
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-4000000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.65,
-     "yes_ask": 0.68,
+     "days": 364.58,
+     "yes_bid": 0.63,
+     "yes_ask": 0.71,
      "mids": [
-      0.645,
       0.65,
       0.65,
       0.67,
       0.67,
-      0.665
+      0.665,
+      0.67
      ],
-     "fair": 0.6575,
-     "model_yes": 0.7814,
+     "fair": 0.6675,
+     "model_yes": null,
      "bids": {
-      "yes": "0.40 (model 0.781) not placed: $5.00 cap",
+      "yes": "0.41 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.665,
-     "fair_candle": 0.6575
+     "candle_mid_h": 0.67,
+     "fair_candle": 0.6675
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-3750000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.52,
-     "yes_ask": 0.58,
+     "days": 364.58,
+     "yes_bid": 0.53,
+     "yes_ask": 0.59,
      "mids": [
-      0.56,
       0.565,
       0.565,
       0.565,
       0.565,
-      0.55
+      0.55,
+      0.56
      ],
      "fair": 0.565,
-     "model_yes": 0.7125,
+     "model_yes": null,
      "bids": {
-      "yes": "0.31 (model 0.712) not placed: $5.00 cap",
-      "no": "0.18 (model 0.288)"
+      "yes": "0.31 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.18 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.55,
+     "candle_mid_h": 0.56,
      "fair_candle": 0.565
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-3500000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.48,
-     "yes_ask": 0.51,
+     "days": 364.58,
+     "yes_bid": 0.47,
+     "yes_ask": 0.53,
      "mids": [
-      0.48,
       0.475,
       0.49,
       0.525,
       0.49,
-      0.495
+      0.495,
+      0.5
      ],
-     "fair": 0.49,
-     "model_yes": 0.6391,
+     "fair": 0.4925,
+     "model_yes": null,
      "bids": {
-      "yes": "0.24 (model 0.639)",
-      "no": "0.26 (model 0.361) not placed: $5.00 cap"
+      "yes": "0.24 (model unavailable: no veto)",
+      "no": "0.25 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.495,
-     "fair_candle": 0.49
+     "candle_mid_h": 0.5,
+     "fair_candle": 0.4925
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-3250000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.36,
-     "yes_ask": 0.4,
+     "yes_ask": 0.43,
      "mids": [
       0.39,
       0.39,
       0.39,
-      0.39,
       0.38,
-      0.38
+      0.38,
+      0.395
      ],
      "fair": 0.39,
-     "model_yes": 0.5621,
+     "model_yes": null,
      "bids": {
-      "yes": "0.14 (model 0.562)",
-      "no": "0.36 (model 0.438) not placed: $5.00 cap"
+      "yes": "0.14 (model unavailable: no veto)",
+      "no": "0.36 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.38,
+     "candle_mid_h": 0.395,
      "fair_candle": 0.39
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-3000000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.31,
-     "yes_ask": 0.32,
+     "days": 364.58,
+     "yes_bid": 0.28,
+     "yes_ask": 0.33,
      "mids": [
-      0.335,
       0.32,
       0.32,
       0.32,
       0.315,
-      0.315
+      0.315,
+      0.305
      ],
-     "fair": 0.32,
-     "model_yes": 0.4825,
+     "fair": 0.3175,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.43 (model 0.517) not placed: $5.00 cap"
+      "no": "0.43 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.315,
-     "fair_candle": 0.32
+     "candle_mid_h": 0.305,
+     "fair_candle": 0.3175
     },
     {
      "ticker": "KXBTCMINY-BTC-27DEC31-2750000",
      "event": "KXBTCMINY-BTC-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.24,
-     "yes_ask": 0.26,
+     "days": 364.58,
+     "yes_bid": 0.25,
+     "yes_ask": 0.27,
      "mids": [
-      0.23,
       0.22,
       0.22,
       0.26,
       0.245,
-      0.25
+      0.25,
+      0.26
      ],
-     "fair": 0.2375,
-     "model_yes": 0.4019,
+     "fair": 0.2475,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.51 (model 0.598) not placed: $5.00 cap"
+      "no": "0.50 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.25,
-     "fair_candle": 0.2375
+     "candle_mid_h": 0.26,
+     "fair_candle": 0.2475
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-375000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.2,
-     "yes_ask": 0.26,
+     "days": 364.58,
+     "yes_bid": 0.19,
+     "yes_ask": 0.24,
      "mids": [
       0.24,
       0.24,
       0.24,
       0.24,
-      0.24,
-      0.23
+      0.23,
+      0.215
      ],
      "fair": 0.24,
-     "model_yes": 0.1173,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.51 (model 0.883) not placed: $5.00 cap"
+      "no": "0.51 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.23,
+     "candle_mid_h": 0.215,
      "fair_candle": 0.24
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-350000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.24,
-     "yes_ask": 0.34,
+     "yes_ask": 0.3,
      "mids": [
       0.29,
       0.29,
       0.29,
       0.29,
       0.29,
-      0.29
+      0.27
      ],
      "fair": 0.29,
-     "model_yes": 0.1473,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.46 (model 0.853) not placed: $5.00 cap"
+      "no": "0.46 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.29,
+     "candle_mid_h": 0.27,
      "fair_candle": 0.29
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-325000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.28,
-     "yes_ask": 0.37,
+     "yes_ask": 0.34,
      "mids": [
-      0.3,
       0.325,
       0.325,
       0.33,
       0.33,
-      0.325
+      0.325,
+      0.31
      ],
      "fair": 0.325,
-     "model_yes": 0.186,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.42 (model 0.814) not placed: $5.00 cap"
+      "no": "0.42 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.325,
+     "candle_mid_h": 0.31,
      "fair_candle": 0.325
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-300000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.34,
      "yes_ask": 0.43,
      "mids": [
@@ -781,10 +772,10 @@
       0.385
      ],
      "fair": 0.385,
-     "model_yes": 0.2364,
+     "model_yes": null,
      "bids": {
-      "yes": "0.13 (model 0.236)",
-      "no": "0.36 (model 0.764) not placed: $5.00 cap"
+      "yes": "0.13 (model unavailable: no veto)",
+      "no": "0.36 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.385,
      "fair_candle": 0.385
@@ -793,93 +784,93 @@
      "ticker": "KXETHMAXY-ETH-27DEC31-275000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.41,
-     "yes_ask": 0.48,
+     "days": 364.58,
+     "yes_bid": 0.42,
+     "yes_ask": 0.5,
      "mids": [
-      0.42,
       0.455,
       0.455,
       0.455,
       0.46,
-      0.445
+      0.445,
+      0.46
      ],
      "fair": 0.455,
-     "model_yes": 0.3024,
+     "model_yes": null,
      "bids": {
-      "yes": "0.20 (model 0.302)",
-      "no": "0.29 (model 0.698) not placed: $5.00 cap"
+      "yes": "0.20 (model unavailable: no veto)",
+      "no": "0.29 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.445,
+     "candle_mid_h": 0.46,
      "fair_candle": 0.455
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-250000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.51,
-     "yes_ask": 0.59,
+     "days": 364.58,
+     "yes_bid": 0.49,
+     "yes_ask": 0.58,
      "mids": [
       0.545,
       0.545,
       0.545,
       0.545,
-      0.545,
-      0.55
+      0.55,
+      0.535
      ],
      "fair": 0.545,
-     "model_yes": 0.3894,
+     "model_yes": null,
      "bids": {
-      "yes": "0.29 (model 0.389) not placed: $5.00 cap",
-      "no": "0.20 (model 0.611)"
+      "yes": "0.29 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.20 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.55,
+     "candle_mid_h": 0.535,
      "fair_candle": 0.545
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-225000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.59,
+     "days": 364.58,
+     "yes_bid": 0.58,
      "yes_ask": 0.68,
      "mids": [
-      0.605,
       0.64,
       0.64,
       0.625,
       0.635,
-      0.635
+      0.635,
+      0.63
      ],
      "fair": 0.635,
-     "model_yes": 0.505,
+     "model_yes": null,
      "bids": {
-      "yes": "0.38 (model 0.505) not placed: $5.00 cap",
-      "no": "0.11 (model 0.495)"
+      "yes": "0.38 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.11 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.635,
+     "candle_mid_h": 0.63,
      "fair_candle": 0.635
     },
     {
      "ticker": "KXETHMAXY-ETH-27DEC31-200000",
      "event": "KXETHMAXY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.71,
      "yes_ask": 0.79,
      "mids": [
       0.745,
       0.745,
-      0.745,
       0.735,
       0.745,
+      0.75,
       0.75
      ],
      "fair": 0.745,
-     "model_yes": 0.6596,
+     "model_yes": null,
      "bids": {
-      "yes": "0.49 (model 0.660) not placed: $5.00 cap",
+      "yes": "0.49 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
      "candle_mid_h": 0.75,
@@ -889,35 +880,35 @@
      "ticker": "KXETHMINY-ETH-27DEC31-75000",
      "event": "KXETHMINY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.27,
      "yes_ask": 0.34,
      "mids": [
-      0.34,
       0.305,
       0.305,
       0.305,
       0.31,
+      0.305,
       0.305
      ],
      "fair": 0.305,
-     "model_yes": 0.3149,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.44 (model 0.685) not placed: $5.00 cap"
+      "no": "0.44 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.305,
+     "candle_mid_h": 0.31,
      "fair_candle": 0.305
     },
     {
      "ticker": "KXETHMINY-ETH-27DEC31-50000",
      "event": "KXETHMINY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.11,
      "yes_ask": 0.15,
      "mids": [
-      0.15,
+      0.13,
       0.13,
       0.13,
       0.13,
@@ -925,10 +916,10 @@
       0.13
      ],
      "fair": 0.13,
-     "model_yes": 0.1071,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.62 (model 0.893) not placed: $5.00 cap"
+      "no": "0.62 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -937,7 +928,7 @@
      "ticker": "KXETHMINY-ETH-27DEC31-25000",
      "event": "KXETHMINY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.02,
      "yes_ask": 0.08,
      "mids": [
@@ -949,10 +940,10 @@
       0.05
      ],
      "fair": 0.05,
-     "model_yes": 0.0073,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.993) not placed: $5.00 cap"
+      "no": "0.70 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -961,31 +952,31 @@
      "ticker": "KXETHMINY-ETH-27DEC31-150000",
      "event": "KXETHMINY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
-     "yes_bid": 0.87,
-     "yes_ask": 0.96,
+     "days": 364.58,
+     "yes_bid": 0.88,
+     "yes_ask": 0.97,
      "mids": [
-      0.925,
       0.92,
       0.915,
       0.915,
       0.92,
-      0.915
+      0.915,
+      0.925
      ],
      "fair": 0.9175,
-     "model_yes": 0.9322,
+     "model_yes": null,
      "bids": {
-      "yes": "0.66 (model 0.932) not placed: $5.00 cap",
+      "yes": "0.66 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.915,
+     "candle_mid_h": 0.925,
      "fair_candle": 0.9175
     },
     {
      "ticker": "KXETHMINY-ETH-27DEC31-125000",
      "event": "KXETHMINY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.69,
      "yes_ask": 0.76,
      "mids": [
@@ -993,13 +984,13 @@
       0.73,
       0.73,
       0.73,
-      0.73,
+      0.725,
       0.725
      ],
      "fair": 0.73,
-     "model_yes": 0.7626,
+     "model_yes": null,
      "bids": {
-      "yes": "0.48 (model 0.763) not placed: $5.00 cap",
+      "yes": "0.48 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
      "candle_mid_h": 0.725,
@@ -1009,22 +1000,22 @@
      "ticker": "KXETHMINY-ETH-27DEC31-100000",
      "event": "KXETHMINY-ETH-27DEC31",
      "shard": 2,
-     "days": 364.62,
+     "days": 364.58,
      "yes_bid": 0.48,
      "yes_ask": 0.54,
      "mids": [
       0.52,
-      0.52,
+      0.51,
       0.51,
       0.51,
       0.51,
       0.51
      ],
      "fair": 0.51,
-     "model_yes": 0.5509,
+     "model_yes": null,
      "bids": {
-      "yes": "0.26 (model 0.551) not placed: $5.00 cap",
-      "no": "0.24 (model 0.449) not placed: $5.00 cap"
+      "yes": "0.26 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.24 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.51,
      "fair_candle": 0.51
@@ -1033,46 +1024,46 @@
      "ticker": "KXBTCMAXMON-BTC-27JAN31-6750000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.03,
-     "yes_ask": 0.05,
+     "yes_ask": 0.04,
      "mids": [
       0.05,
-      0.05,
       0.035,
       0.035,
       0.05,
-      0.04
+      0.055,
+      0.035
      ],
-     "fair": 0.045,
-     "model_yes": 0.055,
+     "fair": 0.0425,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.945) not placed: $5.00 cap"
+      "no": "0.70 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.055,
-     "fair_candle": 0.05
+     "candle_mid_h": 0.035,
+     "fair_candle": 0.0425
     },
     {
      "ticker": "KXBTCMAXMON-BTC-27JAN31-6500000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.04,
-     "yes_ask": 0.06,
+     "yes_ask": 0.11,
      "mids": [
-      0.065,
       0.055,
       0.055,
       0.055,
       0.055,
-      0.05
+      0.05,
+      0.075
      ],
      "fair": 0.055,
-     "model_yes": 0.0911,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.69 (model 0.909) not placed: $5.00 cap"
+      "no": "0.69 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.05,
      "fair_candle": 0.055
@@ -1081,262 +1072,262 @@
      "ticker": "KXBTCMAXMON-BTC-27JAN31-6250000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.07,
      "yes_ask": 0.08,
      "mids": [
-      0.115,
       0.105,
       0.105,
       0.095,
       0.075,
+      0.075,
       0.075
      ],
-     "fair": 0.1,
-     "model_yes": 0.1467,
+     "fair": 0.085,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.65 (model 0.853) not placed: $5.00 cap"
+      "no": "0.66 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.075,
-     "fair_candle": 0.1
+     "fair_candle": 0.085
     },
     {
      "ticker": "KXBTCMAXMON-BTC-27JAN31-6000000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.15,
-     "yes_ask": 0.16,
+     "days": 30.58,
+     "yes_bid": 0.14,
+     "yes_ask": 0.15,
      "mids": [
-      0.175,
       0.16,
       0.175,
       0.155,
       0.145,
-      0.155
+      0.155,
+      0.145
      ],
-     "fair": 0.1575,
-     "model_yes": 0.2293,
+     "fair": 0.155,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.59 (model 0.771) not placed: $5.00 cap"
+      "no": "0.59 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.155,
-     "fair_candle": 0.1575
+     "candle_mid_h": 0.14,
+     "fair_candle": 0.155
     },
     {
      "ticker": "KXBTCMAXMON-BTC-27JAN31-5750000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.25,
+     "days": 30.58,
+     "yes_bid": 0.24,
      "yes_ask": 0.26,
      "mids": [
-      0.275,
       0.275,
       0.285,
       0.255,
       0.255,
-      0.255
+      0.255,
+      0.25
      ],
-     "fair": 0.265,
-     "model_yes": 0.3469,
+     "fair": 0.255,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.48 (model 0.653) not placed: $5.00 cap"
+      "no": "0.49 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.255,
-     "fair_candle": 0.265
+     "candle_mid_h": 0.24,
+     "fair_candle": 0.255
     },
     {
      "ticker": "KXBTCMAXMON-BTC-27JAN31-5500000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.44,
+     "days": 30.58,
+     "yes_bid": 0.42,
      "yes_ask": 0.45,
      "mids": [
-      0.47,
       0.455,
       0.465,
       0.455,
       0.44,
-      0.445
+      0.445,
+      0.435
      ],
-     "fair": 0.455,
-     "model_yes": 0.5062,
+     "fair": 0.45,
+     "model_yes": null,
      "bids": {
-      "yes": "0.20 (model 0.506) not placed: $5.00 cap",
-      "no": "0.29 (model 0.494) not placed: $5.00 cap"
+      "yes": "0.20 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.30 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.445,
-     "fair_candle": 0.455
+     "candle_mid_h": 0.42,
+     "fair_candle": 0.45
     },
     {
      "ticker": "KXBTCMAXMON-BTC-27JAN31-5250000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.66,
-     "yes_ask": 0.69,
+     "days": 30.58,
+     "yes_bid": 0.62,
+     "yes_ask": 0.67,
      "mids": [
-      0.66,
       0.675,
       0.68,
       0.68,
       0.67,
-      0.675
+      0.675,
+      0.645
      ],
      "fair": 0.675,
-     "model_yes": 0.7101,
+     "model_yes": null,
      "bids": {
-      "yes": "0.42 (model 0.710) not placed: $5.00 cap",
+      "yes": "0.42 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.675,
+     "candle_mid_h": 0.63,
      "fair_candle": 0.675
     },
     {
      "ticker": "KXBTCMAXMON-BTC-27JAN31-5000000",
      "event": "KXBTCMAXMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.93,
-     "yes_ask": 0.96,
+     "days": 30.58,
+     "yes_bid": 0.87,
+     "yes_ask": 0.93,
      "mids": [
-      0.91,
       0.915,
       0.915,
       0.915,
       0.92,
-      0.945
+      0.945,
+      0.9
      ],
      "fair": 0.915,
-     "model_yes": 0.9552,
+     "model_yes": null,
      "bids": {
-      "yes": "0.66 (model 0.955) not placed: $5.00 cap",
+      "yes": "0.66 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.945,
+     "candle_mid_h": 0.885,
      "fair_candle": 0.915
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-4500000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.54,
-     "yes_ask": 0.56,
+     "days": 30.58,
+     "yes_bid": 0.55,
+     "yes_ask": 0.6,
      "mids": [
-      0.555,
       0.54,
       0.535,
       0.535,
       0.555,
-      0.55
+      0.54,
+      0.575
      ],
-     "fair": 0.545,
-     "model_yes": 0.5886,
+     "fair": 0.54,
+     "model_yes": null,
      "bids": {
-      "yes": "0.29 (model 0.589) not placed: $5.00 cap",
-      "no": "0.20 (model 0.411) not placed: $5.00 cap"
+      "yes": "0.29 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.21 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.54,
+     "candle_mid_h": 0.6,
      "fair_candle": 0.54
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-4250000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.34,
-     "yes_ask": 0.35,
+     "days": 30.58,
+     "yes_bid": 0.37,
+     "yes_ask": 0.39,
      "mids": [
-      0.365,
       0.36,
       0.355,
       0.355,
       0.36,
-      0.345
+      0.35,
+      0.38
      ],
      "fair": 0.3575,
-     "model_yes": 0.3837,
+     "model_yes": null,
      "bids": {
-      "yes": "0.10 (model 0.384)",
-      "no": "0.39 (model 0.616) not placed: $5.00 cap"
+      "yes": "0.10 (model unavailable: no veto)",
+      "no": "0.39 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.35,
+     "candle_mid_h": 0.38,
      "fair_candle": 0.3575
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-4000000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.19,
-     "yes_ask": 0.21,
+     "days": 30.58,
+     "yes_bid": 0.22,
+     "yes_ask": 0.23,
      "mids": [
-      0.235,
       0.21,
       0.2,
       0.2,
       0.2,
-      0.2
+      0.2,
+      0.225
      ],
      "fair": 0.2,
-     "model_yes": 0.2202,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.55 (model 0.780) not placed: $5.00 cap"
+      "no": "0.55 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.2,
+     "candle_mid_h": 0.225,
      "fair_candle": 0.2
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-3750000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.13,
-     "yes_ask": 0.14,
+     "days": 30.58,
+     "yes_bid": 0.15,
+     "yes_ask": 0.16,
      "mids": [
-      0.14,
       0.165,
       0.135,
       0.135,
       0.135,
-      0.135
+      0.135,
+      0.155
      ],
      "fair": 0.135,
-     "model_yes": 0.1081,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.61 (model 0.892) not placed: $5.00 cap"
+      "no": "0.61 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.135,
+     "candle_mid_h": 0.155,
      "fair_candle": 0.135
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-3500000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.08,
      "yes_ask": 0.09,
      "mids": [
       0.095,
-      0.095,
       0.075,
       0.08,
       0.08,
+      0.085,
       0.085
      ],
      "fair": 0.0825,
-     "model_yes": 0.0438,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.66 (model 0.956) not placed: $5.00 cap"
+      "no": "0.66 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.085,
      "fair_candle": 0.0825
@@ -1345,166 +1336,166 @@
      "ticker": "KXBTCMINMON-BTC-27JAN31-3250000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.03,
-     "yes_ask": 0.05,
+     "yes_ask": 0.06,
      "mids": [
-      0.035,
       0.05,
       0.035,
       0.035,
       0.04,
-      0.04
+      0.035,
+      0.045
      ],
      "fair": 0.0375,
-     "model_yes": 0.014,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.71 (model 0.986) not placed: $5.00 cap"
+      "no": "0.71 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.035,
-     "fair_candle": 0.035
+     "candle_mid_h": 0.045,
+     "fair_candle": 0.0375
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-3000000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.03,
      "yes_ask": 0.05,
      "mids": [
-      0.055,
       0.045,
       0.045,
+      0.04,
       0.04,
       0.04,
       0.04
      ],
-     "fair": 0.0425,
-     "model_yes": 0.0033,
+     "fair": 0.04,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.997) not placed: $5.00 cap"
+      "no": "0.71 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.04,
-     "fair_candle": 0.0425
+     "candle_mid_h": 0.035,
+     "fair_candle": 0.04
     },
     {
      "ticker": "KXBTCMINMON-BTC-27JAN31-2750000",
      "event": "KXBTCMINMON-BTC-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "mids": [
       0.03,
       0.03,
       0.03,
-      0.03,
+      0.025,
       0.025,
       0.025
      ],
-     "fair": 0.03,
-     "model_yes": 0.0006,
+     "fair": 0.0275,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.72 (model 0.999) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.025,
-     "fair_candle": 0.03
+     "fair_candle": 0.0275
     },
     {
      "ticker": "KXETHMAXMON-ETH-27JAN31-225000",
      "event": "KXETHMAXMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.05,
-     "yes_ask": 0.09,
+     "days": 30.58,
+     "yes_bid": 0.04,
+     "yes_ask": 0.08,
      "mids": [
-      0.075,
       0.08,
       0.06,
       0.06,
       0.07,
-      0.07
+      0.07,
+      0.06
      ],
-     "fair": 0.07,
-     "model_yes": 0.0625,
+     "fair": 0.065,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.68 (model 0.938) not placed: $5.00 cap"
+      "no": "0.68 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.07,
-     "fair_candle": 0.07
+     "candle_mid_h": 0.06,
+     "fair_candle": 0.065
     },
     {
      "ticker": "KXETHMAXMON-ETH-27JAN31-200000",
      "event": "KXETHMAXMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.19,
-     "yes_ask": 0.23,
+     "yes_ask": 0.21,
      "mids": [
-      0.205,
       0.21,
       0.21,
       0.21,
       0.21,
-      0.21
+      0.21,
+      0.2
      ],
      "fair": 0.21,
-     "model_yes": 0.2274,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.54 (model 0.773) not placed: $5.00 cap"
+      "no": "0.54 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.21,
+     "candle_mid_h": 0.19,
      "fair_candle": 0.21
     },
     {
      "ticker": "KXETHMINMON-ETH-27JAN31-75000",
      "event": "KXETHMINMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.01,
      "yes_ask": 0.03,
      "mids": [
       0.03,
-      0.03,
+      0.02,
       0.02,
       0.02,
       0.02,
       0.02
      ],
      "fair": 0.02,
-     "model_yes": 0.0,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.73 (model 1.000) not placed: $5.00 cap"
+      "no": "0.73 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.02,
+     "fair_candle": 0.02
     },
     {
      "ticker": "KXETHMINMON-ETH-27JAN31-50000",
      "event": "KXETHMINMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "mids": [
       0.025,
-      0.025,
+      0.015,
       0.015,
       0.015,
       0.015,
       0.015
      ],
      "fair": 0.015,
-     "model_yes": 0.0,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.73 (model 1.000) not placed: $5.00 cap"
+      "no": "0.73 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -1513,7 +1504,7 @@
      "ticker": "KXETHMINMON-ETH-27JAN31-25000",
      "event": "KXETHMINMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "mids": [
@@ -1525,10 +1516,10 @@
       0.015
      ],
      "fair": 0.015,
-     "model_yes": 0.0,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.73 (model 1.000) not placed: $5.00 cap"
+      "no": "0.73 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -1537,79 +1528,79 @@
      "ticker": "KXETHMINMON-ETH-27JAN31-150000",
      "event": "KXETHMINMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.64,
-     "yes_ask": 0.67,
+     "days": 30.58,
+     "yes_bid": 0.66,
+     "yes_ask": 0.7,
      "mids": [
-      0.715,
       0.69,
       0.665,
       0.675,
       0.675,
-      0.655
+      0.66,
+      0.68
      ],
      "fair": 0.675,
-     "model_yes": 0.6913,
+     "model_yes": null,
      "bids": {
-      "yes": "0.42 (model 0.691) not placed: $5.00 cap",
+      "yes": "0.42 (model unavailable: no veto) not placed: $5.00 cap",
       "no": "below 10c"
      },
-     "candle_mid_h": 0.66,
+     "candle_mid_h": 0.685,
      "fair_candle": 0.675
     },
     {
      "ticker": "KXETHMINMON-ETH-27JAN31-125000",
      "event": "KXETHMINMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.15,
-     "yes_ask": 0.19,
+     "days": 30.58,
+     "yes_bid": 0.17,
+     "yes_ask": 0.2,
      "mids": [
-      0.195,
       0.19,
       0.175,
       0.165,
       0.175,
-      0.17
+      0.17,
+      0.185
      ],
      "fair": 0.175,
-     "model_yes": 0.1732,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.57 (model 0.827) not placed: $5.00 cap"
+      "no": "0.57 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.17,
+     "candle_mid_h": 0.19,
      "fair_candle": 0.175
     },
     {
      "ticker": "KXETHMINMON-ETH-27JAN31-100000",
      "event": "KXETHMINMON-ETH-27JAN31",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.03,
      "yes_ask": 0.06,
      "mids": [
-      0.05,
       0.055,
       0.04,
       0.04,
       0.04,
+      0.045,
       0.045
      ],
      "fair": 0.0425,
-     "model_yes": 0.0101,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.990) not placed: $5.00 cap"
+      "no": "0.70 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.045,
-     "fair_candle": 0.0425
+     "candle_mid_h": null,
+     "fair_candle": null
     },
     {
      "ticker": "KXBTCPRICE-60000-27JAN29",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 28.62,
+     "days": 28.58,
      "yes_bid": 0.17,
      "yes_ask": 0.18,
      "mids": [
@@ -1621,10 +1612,10 @@
       0.175
      ],
      "fair": 0.175,
-     "model_yes": 0.2149,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.57 (model 0.785) not placed: $5.00 cap"
+      "no": "0.57 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.175,
      "fair_candle": 0.175
@@ -1633,31 +1624,31 @@
      "ticker": "KXBTCPRICE-60000-27JAN22",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 21.62,
-     "yes_bid": 0.13,
+     "days": 21.58,
+     "yes_bid": 0.12,
      "yes_ask": 0.14,
      "mids": [
       0.13,
       0.13,
       0.13,
       0.13,
-      0.13,
-      0.135
+      0.135,
+      0.13
      ],
      "fair": 0.13,
-     "model_yes": 0.1575,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.62 (model 0.843) not placed: $5.00 cap"
+      "no": "0.62 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.135,
+     "candle_mid_h": 0.13,
      "fair_candle": 0.13
     },
     {
      "ticker": "KXBTCPRICE-60000-27JAN15",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 14.62,
+     "days": 14.58,
      "yes_bid": 0.08,
      "yes_ask": 0.09,
      "mids": [
@@ -1669,19 +1660,19 @@
       0.085
      ],
      "fair": 0.085,
-     "model_yes": 0.0889,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.66 (model 0.911) not placed: $5.00 cap"
+      "no": "0.66 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.085,
+     "fair_candle": 0.085
     },
     {
      "ticker": "KXBTCPRICE-60000-27JAN08",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 7.62,
+     "days": 7.58,
      "yes_bid": 0.02,
      "yes_ask": 0.04,
      "mids": [
@@ -1693,10 +1684,10 @@
       0.03
      ],
      "fair": 0.03,
-     "model_yes": 0.0199,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.72 (model 0.980) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -1705,70 +1696,70 @@
      "ticker": "KXBTCPRICE-60000-27FEB26",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 56.62,
-     "yes_bid": 0.33,
-     "yes_ask": 0.37,
+     "days": 56.58,
+     "yes_bid": 0.31,
+     "yes_ask": 0.35,
      "mids": [
-      0.345,
       0.35,
       0.355,
       0.355,
       0.35,
-      0.35
+      0.35,
+      0.33
      ],
      "fair": 0.35,
-     "model_yes": 0.3628,
+     "model_yes": null,
      "bids": {
-      "yes": "0.10 (model 0.363) not placed: $5.00 cap",
-      "no": "0.40 (model 0.637) not placed: $5.00 cap"
+      "yes": "0.10 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.40 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.35,
+     "candle_mid_h": 0.33,
      "fair_candle": 0.35
     },
     {
      "ticker": "KXBTCPRICE-60000-27FEB19",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 49.62,
-     "yes_bid": 0.3,
+     "days": 49.58,
+     "yes_bid": 0.27,
      "yes_ask": 0.32,
      "mids": [
-      0.3,
       0.31,
       0.315,
       0.315,
       0.315,
-      0.31
+      0.31,
+      0.295
      ],
      "fair": 0.3125,
-     "model_yes": 0.3345,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.43 (model 0.666) not placed: $5.00 cap"
+      "no": "0.43 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.31,
+     "candle_mid_h": 0.295,
      "fair_candle": 0.3125
     },
     {
      "ticker": "KXBTCPRICE-60000-27FEB12",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 42.62,
+     "days": 42.58,
      "yes_bid": 0.26,
      "yes_ask": 0.29,
      "mids": [
-      0.27,
       0.28,
+      0.275,
       0.275,
       0.275,
       0.275,
       0.275
      ],
      "fair": 0.275,
-     "model_yes": 0.3014,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.47 (model 0.699) not placed: $5.00 cap"
+      "no": "0.47 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.275,
      "fair_candle": 0.275
@@ -1777,35 +1768,35 @@
      "ticker": "KXBTCPRICE-60000-27FEB05",
      "event": "KXBTCPRICE-60000",
      "shard": 2,
-     "days": 35.62,
-     "yes_bid": 0.23,
+     "days": 35.58,
+     "yes_bid": 0.21,
      "yes_ask": 0.25,
      "mids": [
-      0.22,
       0.235,
       0.235,
       0.235,
       0.23,
-      0.24
+      0.24,
+      0.23
      ],
      "fair": 0.235,
-     "model_yes": 0.2621,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.51 (model 0.738) not placed: $5.00 cap"
+      "no": "0.51 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.24,
+     "candle_mid_h": 0.22,
      "fair_candle": 0.235
     },
     {
      "ticker": "KXBTCPRICE-30000-27MAR14",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 72.58,
+     "days": 72.54,
      "yes_bid": 0.09,
      "yes_ask": 0.11,
      "mids": [
-      0.095,
+      0.1,
       0.1,
       0.1,
       0.1,
@@ -1813,19 +1804,19 @@
       0.1
      ],
      "fair": 0.1,
-     "model_yes": 0.0645,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.65 (model 0.935) not placed: $5.00 cap"
+      "no": "0.65 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.1,
+     "fair_candle": 0.1
     },
     {
      "ticker": "KXBTCPRICE-30000-27MAR07",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 65.62,
+     "days": 65.58,
      "yes_bid": 0.07,
      "yes_ask": 0.09,
      "mids": [
@@ -1837,10 +1828,10 @@
       0.08
      ],
      "fair": 0.08,
-     "model_yes": 0.0508,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.67 (model 0.949) not placed: $5.00 cap"
+      "no": "0.67 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -1849,7 +1840,7 @@
      "ticker": "KXBTCPRICE-30000-27JAN31",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.05,
      "yes_ask": 0.06,
      "mids": [
@@ -1861,19 +1852,19 @@
       0.055
      ],
      "fair": 0.055,
-     "model_yes": 0.0033,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.69 (model 0.997) not placed: $5.00 cap"
+      "no": "0.69 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.055,
+     "fair_candle": 0.055
     },
     {
      "ticker": "KXBTCPRICE-30000-27JAN24",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 23.62,
+     "days": 23.58,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "mids": [
@@ -1885,19 +1876,19 @@
       0.015
      ],
      "fair": 0.015,
-     "model_yes": 0.0008,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.73 (model 0.999) not placed: $5.00 cap"
+      "no": "0.73 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.015,
+     "fair_candle": 0.015
     },
     {
      "ticker": "KXBTCPRICE-30000-27JAN17",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 16.62,
+     "days": 16.58,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "mids": [
@@ -1909,23 +1900,23 @@
       0.025
      ],
      "fair": 0.025,
-     "model_yes": 0.0001,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.72 (model 1.000) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.025,
+     "fair_candle": 0.025
     },
     {
      "ticker": "KXBTCPRICE-30000-27JAN10",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 9.62,
+     "days": 9.58,
      "yes_bid": 0.01,
      "yes_ask": 0.03,
      "mids": [
-      0.015,
+      0.02,
       0.02,
       0.02,
       0.02,
@@ -1933,10 +1924,10 @@
       0.02
      ],
      "fair": 0.02,
-     "model_yes": 0.0,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.73 (model 1.000) not placed: $5.00 cap"
+      "no": "0.73 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -1945,7 +1936,7 @@
      "ticker": "KXBTCPRICE-30000-27FEB28",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 58.62,
+     "days": 58.58,
      "yes_bid": 0.07,
      "yes_ask": 0.09,
      "mids": [
@@ -1957,10 +1948,10 @@
       0.08
      ],
      "fair": 0.08,
-     "model_yes": 0.0378,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.67 (model 0.962) not placed: $5.00 cap"
+      "no": "0.67 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -1969,11 +1960,11 @@
      "ticker": "KXBTCPRICE-30000-27FEB21",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 51.62,
+     "days": 51.58,
      "yes_bid": 0.04,
      "yes_ask": 0.05,
      "mids": [
-      0.05,
+      0.045,
       0.045,
       0.045,
       0.045,
@@ -1981,10 +1972,10 @@
       0.045
      ],
      "fair": 0.045,
-     "model_yes": 0.0261,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.974) not placed: $5.00 cap"
+      "no": "0.70 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.045,
      "fair_candle": 0.045
@@ -1993,11 +1984,11 @@
      "ticker": "KXBTCPRICE-30000-27FEB14",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 44.62,
+     "days": 44.58,
      "yes_bid": 0.02,
      "yes_ask": 0.04,
      "mids": [
-      0.035,
+      0.03,
       0.03,
       0.03,
       0.03,
@@ -2005,10 +1996,10 @@
       0.03
      ],
      "fair": 0.03,
-     "model_yes": 0.0162,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.72 (model 0.984) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": null,
      "fair_candle": null
@@ -2017,11 +2008,11 @@
      "ticker": "KXBTCPRICE-30000-27FEB07",
      "event": "KXBTCPRICE-30000",
      "shard": 2,
-     "days": 37.62,
+     "days": 37.58,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "mids": [
-      0.04,
+      0.035,
       0.035,
       0.035,
       0.035,
@@ -2029,187 +2020,187 @@
       0.035
      ],
      "fair": 0.035,
-     "model_yes": 0.0085,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.71 (model 0.992) not placed: $5.00 cap"
+      "no": "0.71 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.035,
+     "fair_candle": 0.035
     },
     {
      "ticker": "KXBTCPRICE-40000-27MAY31",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 150.58,
-     "yes_bid": 0.49,
-     "yes_ask": 0.51,
+     "days": 150.54,
+     "yes_bid": 0.53,
+     "yes_ask": 0.57,
      "mids": [
-      0.495,
       0.495,
       0.49,
       0.49,
       0.5,
-      0.5
+      0.5,
+      0.55
      ],
-     "fair": 0.495,
-     "model_yes": 0.6216,
+     "fair": 0.4975,
+     "model_yes": null,
      "bids": {
-      "yes": "0.24 (model 0.622) not placed: $5.00 cap",
-      "no": "0.25 (model 0.378) not placed: $5.00 cap"
+      "yes": "0.24 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.25 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.5,
-     "fair_candle": 0.495
+     "candle_mid_h": 0.55,
+     "fair_candle": 0.4975
     },
     {
      "ticker": "KXBTCPRICE-40000-27MAR31",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 89.58,
-     "yes_bid": 0.39,
-     "yes_ask": 0.41,
+     "days": 89.54,
+     "yes_bid": 0.42,
+     "yes_ask": 0.47,
      "mids": [
-      0.405,
       0.405,
       0.395,
       0.4,
       0.405,
-      0.4
+      0.4,
+      0.445
      ],
      "fair": 0.4025,
-     "model_yes": 0.5009,
+     "model_yes": null,
      "bids": {
-      "yes": "0.15 (model 0.501)",
-      "no": "0.34 (model 0.499)"
+      "yes": "0.15 (model unavailable: no veto)",
+      "no": "0.34 (model unavailable: no veto)"
      },
-     "candle_mid_h": 0.4,
+     "candle_mid_h": 0.445,
      "fair_candle": 0.4025
     },
     {
      "ticker": "KXBTCPRICE-40000-27JUN30",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 180.58,
-     "yes_bid": 0.5,
-     "yes_ask": 0.54,
+     "days": 180.54,
+     "yes_bid": 0.54,
+     "yes_ask": 0.6,
      "mids": [
-      0.53,
       0.53,
       0.525,
       0.515,
       0.52,
-      0.52
+      0.52,
+      0.57
      ],
      "fair": 0.5225,
-     "model_yes": 0.6592,
+     "model_yes": null,
      "bids": {
-      "yes": "0.27 (model 0.659) not placed: $5.00 cap",
-      "no": "0.22 (model 0.341) not placed: $5.00 cap"
+      "yes": "0.27 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.22 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.52,
+     "candle_mid_h": 0.57,
      "fair_candle": 0.5225
     },
     {
      "ticker": "KXBTCPRICE-40000-27JAN31",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 30.62,
-     "yes_bid": 0.14,
-     "yes_ask": 0.16,
+     "days": 30.58,
+     "yes_bid": 0.16,
+     "yes_ask": 0.18,
      "mids": [
-      0.16,
       0.15,
       0.15,
       0.15,
       0.15,
-      0.15
+      0.15,
+      0.17
      ],
      "fair": 0.15,
-     "model_yes": 0.2202,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.60 (model 0.780) not placed: $5.00 cap"
+      "no": "0.60 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.15,
+     "candle_mid_h": 0.17,
      "fair_candle": 0.15
     },
     {
      "ticker": "KXBTCPRICE-40000-27JAN10",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 9.62,
-     "yes_bid": 0.01,
+     "days": 9.58,
+     "yes_bid": 0.02,
      "yes_ask": 0.03,
      "mids": [
-      0.04,
       0.04,
       0.035,
       0.035,
       0.025,
-      0.02
+      0.02,
+      0.025
      ],
-     "fair": 0.035,
-     "model_yes": 0.0242,
+     "fair": 0.03,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.71 (model 0.976) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.02,
-     "fair_candle": 0.035
+     "candle_mid_h": 0.025,
+     "fair_candle": 0.03
     },
     {
      "ticker": "KXBTCPRICE-40000-27FEB28",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 58.62,
-     "yes_bid": 0.28,
-     "yes_ask": 0.31,
+     "days": 58.58,
+     "yes_bid": 0.34,
+     "yes_ask": 0.37,
      "mids": [
-      0.3,
       0.295,
       0.295,
       0.295,
       0.295,
-      0.295
+      0.295,
+      0.355
      ],
      "fair": 0.295,
-     "model_yes": 0.3911,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.45 (model 0.609) not placed: $5.00 cap"
+      "no": "0.45 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.295,
+     "candle_mid_h": 0.355,
      "fair_candle": 0.295
     },
     {
      "ticker": "KXBTCPRICE-40000-27APR30",
      "event": "KXBTCPRICE-40000",
      "shard": 2,
-     "days": 119.58,
-     "yes_bid": 0.45,
-     "yes_ask": 0.46,
+     "days": 119.54,
+     "yes_bid": 0.47,
+     "yes_ask": 0.52,
      "mids": [
-      0.465,
       0.465,
       0.455,
       0.45,
       0.455,
-      0.455
+      0.455,
+      0.495
      ],
      "fair": 0.455,
-     "model_yes": 0.5703,
+     "model_yes": null,
      "bids": {
-      "yes": "0.20 (model 0.570) not placed: $5.00 cap",
-      "no": "0.29 (model 0.430) not placed: $5.00 cap"
+      "yes": "0.20 (model unavailable: no veto) not placed: $5.00 cap",
+      "no": "0.29 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.455,
+     "candle_mid_h": 0.495,
      "fair_candle": 0.455
     },
     {
      "ticker": "KXBTCPRICE-25000-27MAY31",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 150.58,
+     "days": 150.54,
      "yes_bid": 0.11,
      "yes_ask": 0.12,
      "mids": [
@@ -2221,10 +2212,10 @@
       0.115
      ],
      "fair": 0.115,
-     "model_yes": 0.0893,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.63 (model 0.911)"
+      "no": "0.63 (model unavailable: no veto)"
      },
      "candle_mid_h": 0.115,
      "fair_candle": 0.115
@@ -2233,7 +2224,7 @@
      "ticker": "KXBTCPRICE-25000-27MAR31",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 89.58,
+     "days": 89.54,
      "yes_bid": 0.08,
      "yes_ask": 0.09,
      "mids": [
@@ -2245,10 +2236,10 @@
       0.085
      ],
      "fair": 0.085,
-     "model_yes": 0.0229,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.66 (model 0.977)"
+      "no": "0.66 (model unavailable: no veto)"
      },
      "candle_mid_h": 0.085,
      "fair_candle": 0.085
@@ -2257,7 +2248,7 @@
      "ticker": "KXBTCPRICE-25000-27JUN30",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 180.58,
+     "days": 180.54,
      "yes_bid": 0.14,
      "yes_ask": 0.15,
      "mids": [
@@ -2269,10 +2260,10 @@
       0.145
      ],
      "fair": 0.145,
-     "model_yes": 0.1264,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.60 (model 0.874)"
+      "no": "0.60 (model unavailable: no veto)"
      },
      "candle_mid_h": 0.145,
      "fair_candle": 0.145
@@ -2281,7 +2272,7 @@
      "ticker": "KXBTCPRICE-25000-27JAN31",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 30.62,
+     "days": 30.58,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "mids": [
@@ -2293,10 +2284,10 @@
       0.025
      ],
      "fair": 0.025,
-     "model_yes": 0.0001,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.72 (model 1.000) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.025,
      "fair_candle": 0.025
@@ -2305,7 +2296,7 @@
      "ticker": "KXBTCPRICE-25000-27JAN10",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 9.62,
+     "days": 9.58,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "mids": [
@@ -2317,10 +2308,10 @@
       0.015
      ],
      "fair": 0.015,
-     "model_yes": 0.0,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.73 (model 1.000) not placed: $5.00 cap"
+      "no": "0.73 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.015,
      "fair_candle": 0.015
@@ -2329,7 +2320,7 @@
      "ticker": "KXBTCPRICE-25000-27FEB28",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 58.62,
+     "days": 58.58,
      "yes_bid": 0.05,
      "yes_ask": 0.06,
      "mids": [
@@ -2341,10 +2332,10 @@
       0.055
      ],
      "fair": 0.055,
-     "model_yes": 0.0042,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.69 (model 0.996) not placed: $5.00 cap"
+      "no": "0.69 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.055,
      "fair_candle": 0.055
@@ -2353,7 +2344,7 @@
      "ticker": "KXBTCPRICE-25000-27APR30",
      "event": "KXBTCPRICE-25000",
      "shard": 2,
-     "days": 119.58,
+     "days": 119.54,
      "yes_bid": 0.11,
      "yes_ask": 0.12,
      "mids": [
@@ -2365,10 +2356,10 @@
       0.115
      ],
      "fair": 0.115,
-     "model_yes": 0.0527,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.63 (model 0.947)"
+      "no": "0.63 (model unavailable: no veto)"
      },
      "candle_mid_h": 0.115,
      "fair_candle": 0.115
@@ -2377,79 +2368,79 @@
      "ticker": "KXBTCPRICE-130000-27MAY13",
      "event": "KXBTCPRICE-130000",
      "shard": 2,
-     "days": 132.0,
+     "days": 131.96,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "mids": [
       0.035,
       0.035,
-      0.035,
+      0.025,
       0.025,
       0.025,
       0.025
      ],
-     "fair": 0.03,
-     "model_yes": 0.0033,
+     "fair": 0.025,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.72 (model 0.997) not placed: $5.00 cap"
+      "no": "0.72 (model unavailable: no veto) not placed: $5.00 cap"
      },
      "candle_mid_h": 0.025,
-     "fair_candle": 0.03
+     "fair_candle": 0.025
     },
     {
      "ticker": "KXBTCPRICE-130000-27JUN10",
      "event": "KXBTCPRICE-130000",
      "shard": 2,
-     "days": 160.0,
+     "days": 159.96,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "mids": [
       0.045,
       0.045,
-      0.045,
+      0.035,
       0.035,
       0.035,
       0.035
      ],
-     "fair": 0.04,
-     "model_yes": 0.007,
+     "fair": 0.035,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.71 (model 0.993) not placed: $5.00 cap"
+      "no": "0.71 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": null,
-     "fair_candle": null
+     "candle_mid_h": 0.035,
+     "fair_candle": 0.035
     },
     {
      "ticker": "KXBTCPRICE-130000-27JUL08",
      "event": "KXBTCPRICE-130000",
      "shard": 2,
-     "days": 188.0,
-     "yes_bid": 0.04,
-     "yes_ask": 0.05,
+     "days": 187.96,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
      "mids": [
       0.065,
-      0.065,
       0.045,
       0.045,
       0.045,
-      0.045
+      0.045,
+      0.035
      ],
      "fair": 0.045,
-     "model_yes": 0.012,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.70 (model 0.988) not placed: $5.00 cap"
+      "no": "0.70 (model unavailable: no veto) not placed: $5.00 cap"
      },
-     "candle_mid_h": 0.045,
+     "candle_mid_h": 0.035,
      "fair_candle": 0.045
     },
     {
      "ticker": "KXBTCPRICE-130000-27APR15",
      "event": "KXBTCPRICE-130000",
      "shard": 2,
-     "days": 104.0,
+     "days": 103.96,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "mids": [
@@ -2457,14 +2448,14 @@
       0.035,
       0.035,
       0.035,
-      0.035,
+      0.025,
       0.025
      ],
      "fair": 0.035,
-     "model_yes": 0.001,
+     "model_yes": null,
      "bids": {
       "yes": "below 10c",
-      "no": "0.71 (model 0.999)"
+      "no": "0.71 (model unavailable: no veto)"
      },
      "candle_mid_h": 0.025,
      "fair_candle": 0.035
