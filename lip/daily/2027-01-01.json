@@ -1,22 +1,22 @@
 {
  "day": "2027-01-01",
- "runs": 17,
- "last_run": "2027-01-01T13:14:29Z",
+ "runs": 18,
+ "last_run": "2027-01-01T14:14:36Z",
  "active_max": 6785,
  "active_last": 4693,
  "usd_per_day_active_last": 82189.46,
  "by_class": {
   "thin_ladder": [
-   2482,
-   43059.97
+   2484,
+   43360.97
   ],
   "other": [
    1797,
    19732.66
   ],
   "ladder": [
-   414,
-   19396.83
+   412,
+   19095.83
   ]
  },
  "by_category": {
@@ -100,7 +100,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 1112,
+ "new_programs_today": 1115,
  "vanished_today": 7,
  "top_series": [
   [
@@ -171,14 +171,14 @@
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXPANAMAWEEKLY",
    11,
    1100.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXPERFORMROLE007",
