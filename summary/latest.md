@@ -1,6 +1,6 @@
 # Pilot daily summary 2027-01-01 (ET)
 
-Updated 2027-01-01T11:51:52Z. Mode: **DRY**.
+Updated 2027-01-01T12:01:56Z. Mode: **DRY**.
 
 ## H149 far-OTM 5pm maker NO
 
@@ -12,95 +12,95 @@ Updated 2027-01-01T11:51:52Z. Mode: **DRY**.
 
 - Kill: not triggered; rules {'realized<=-2.50': False, 'event<-1.50': False, 'mean<-5c_after_15': False, 'printthrough_fill_rate<30%': False}
 - Realized P&L (cumulative): $+0.00; worst event (None, 0.0); fills 0/40; mean/ct None; print-throughs filled 0/0
-- At risk now: $4.94 of $5.00; open positions 0; live since None; duration over: None
-- Today: 15 bids placed, 12 cancels
-- Last quote 2027-01-01T11:00:00Z: universe 113, skipped {'shard': 0, 'days': 4, 'book': 10, 'mids': 10, 'conflict': 0}, eligible 89, candidates 107, kept 15, placed 4, not placed (cap) 88, at risk 4.94
-  - KXBTCMAXY-BTC-27DEC31-6750000 fair 0.5625 (364.75 d) model 0.5013: {'yes': '0.31 (model 0.501) not placed: $5.00 cap', 'no': '0.18 (model 0.499)'}
-  - KXBTCMAXY-BTC-27DEC31-6500000 fair 0.525 (364.75 d) model 0.5513: {'yes': '0.27 (model 0.551) not placed: $5.00 cap', 'no': '0.22 (model 0.449) not placed: $5.00 cap'}
-  - KXBTCMAXY-BTC-27DEC31-6250000 fair 0.665 (364.75 d) model 0.6067: {'yes': '0.41 (model 0.607) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMAXY-BTC-27DEC31-6000000 fair 0.7525 (364.75 d) model 0.6679: {'yes': '0.50 (model 0.668) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMAXY-BTC-27DEC31-5750000 fair 0.7825 (364.75 d) model 0.7356: {'yes': '0.53 (model 0.736) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMAXY-BTC-27DEC31-5500000 fair 0.875 (364.75 d) model 0.8105: {'yes': '0.62 (model 0.811) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMAXY-BTC-27DEC31-5250000 fair 0.91 (364.75 d) model 0.8934: {'yes': '0.66 (model 0.893) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMINY-BTC-27DEC31-4500000 fair 0.83 (364.75 d) model 0.9039: {'yes': '0.58 (model 0.904) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMINY-BTC-27DEC31-4250000 fair 0.7425 (364.75 d) model 0.8448: {'yes': '0.49 (model 0.845) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMINY-BTC-27DEC31-4000000 fair 0.6425 (364.75 d) model 0.7807: {'yes': '0.39 (model 0.781) not placed: $5.00 cap', 'no': '0.10 (model 0.219)'}
-  - KXBTCMINY-BTC-27DEC31-3750000 fair 0.565 (364.75 d) model 0.7117: {'yes': '0.31 (model 0.712) not placed: $5.00 cap', 'no': '0.18 (model 0.288)'}
-  - KXBTCMINY-BTC-27DEC31-3500000 fair 0.475 (364.75 d) model 0.6384: {'yes': '0.22 (model 0.638) not placed: $5.00 cap', 'no': '0.27 (model 0.362) not placed: $5.00 cap'}
-  - KXBTCMINY-BTC-27DEC31-3250000 fair 0.39 (364.75 d) model 0.5614: {'yes': '0.14 (model 0.561)', 'no': '0.36 (model 0.439) not placed: $5.00 cap'}
-  - KXBTCMINY-BTC-27DEC31-3000000 fair 0.3275 (364.75 d) model 0.4819: {'yes': 'below 10c', 'no': '0.42 (model 0.518) not placed: $5.00 cap'}
-  - KXBTCMINY-BTC-27DEC31-2750000 fair 0.23 (364.75 d) model 0.4013: {'yes': 'below 10c', 'no': '0.52 (model 0.599) not placed: $5.00 cap'}
-  - KXETHMAXY-ETH-27DEC31-375000 fair 0.24 (364.75 d) model 0.1167: {'yes': 'below 10c', 'no': '0.51 (model 0.883) not placed: $5.00 cap'}
-  - KXETHMAXY-ETH-27DEC31-350000 fair 0.29 (364.75 d) model 0.1465: {'yes': 'below 10c', 'no': '0.46 (model 0.854) not placed: $5.00 cap'}
-  - KXETHMAXY-ETH-27DEC31-325000 fair 0.325 (364.75 d) model 0.1851: {'yes': 'below 10c', 'no': '0.42 (model 0.815) not placed: $5.00 cap'}
-  - KXETHMAXY-ETH-27DEC31-300000 fair 0.3825 (364.75 d) model 0.2353: {'yes': '0.13 (model 0.235)', 'no': '0.36 (model 0.765) not placed: $5.00 cap'}
-  - KXETHMAXY-ETH-27DEC31-275000 fair 0.455 (364.75 d) model 0.3011: {'yes': '0.20 (model 0.301)', 'no': '0.29 (model 0.699) not placed: $5.00 cap'}
-  - KXETHMAXY-ETH-27DEC31-250000 fair 0.545 (364.75 d) model 0.3879: {'yes': '0.29 (model 0.388) not placed: $5.00 cap', 'no': '0.20 (model 0.612)'}
-  - KXETHMAXY-ETH-27DEC31-225000 fair 0.63 (364.75 d) model 0.5032: {'yes': '0.38 (model 0.503) not placed: $5.00 cap', 'no': '0.12 (model 0.497)'}
-  - KXETHMAXY-ETH-27DEC31-200000 fair 0.745 (364.75 d) model 0.6576: {'yes': '0.49 (model 0.658) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXETHMINY-ETH-27DEC31-75000 fair 0.33 (364.75 d) model 0.3156: {'yes': 'below 10c', 'no': '0.42 (model 0.684) not placed: $5.00 cap'}
-  - KXETHMINY-ETH-27DEC31-50000 fair 0.15 (364.75 d) model 0.1074: {'yes': 'below 10c', 'no': '0.60 (model 0.893) not placed: $5.00 cap'}
-  - KXETHMINY-ETH-27DEC31-25000 fair 0.05 (364.75 d) model 0.0073: {'yes': 'below 10c', 'no': '0.70 (model 0.993) not placed: $5.00 cap'}
-  - KXETHMINY-ETH-27DEC31-150000 fair 0.925 (364.75 d) model 0.9333: {'yes': '0.67 (model 0.933) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXETHMINY-ETH-27DEC31-125000 fair 0.73 (364.75 d) model 0.7637: {'yes': '0.48 (model 0.764) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXETHMINY-ETH-27DEC31-100000 fair 0.525 (364.75 d) model 0.5519: {'yes': '0.27 (model 0.552) not placed: $5.00 cap', 'no': '0.22 (model 0.448) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-6750000 fair 0.05 (30.75 d) model 0.0561: {'yes': 'below 10c', 'no': '0.70 (model 0.944) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-6500000 fair 0.0675 (30.75 d) model 0.0926: {'yes': 'below 10c', 'no': '0.68 (model 0.907) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-6250000 fair 0.115 (30.75 d) model 0.1488: {'yes': 'below 10c', 'no': '0.63 (model 0.851) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-6000000 fair 0.1825 (30.75 d) model 0.232: {'yes': 'below 10c', 'no': '0.56 (model 0.768) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-5750000 fair 0.29 (30.75 d) model 0.3503: {'yes': 'below 10c', 'no': '0.46 (model 0.650) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-5500000 fair 0.4675 (30.75 d) model 0.5101: {'yes': '0.21 (model 0.510) not placed: $5.00 cap', 'no': '0.28 (model 0.490) not placed: $5.00 cap'}
-  - KXBTCMAXMON-BTC-27JAN31-5250000 fair 0.6625 (30.75 d) model 0.7143: {'yes': '0.41 (model 0.714) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMAXMON-BTC-27JAN31-5000000 fair 0.9125 (30.75 d) model 0.9594: {'yes': '0.66 (model 0.959) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXBTCMINMON-BTC-27JAN31-4500000 fair 0.5575 (30.75 d) model 0.5864: {'yes': '0.30 (model 0.586) not placed: $5.00 cap', 'no': '0.19 (model 0.414) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-4250000 fair 0.3625 (30.75 d) model 0.3823: {'yes': '0.11 (model 0.382)', 'no': '0.38 (model 0.618) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-4000000 fair 0.225 (30.75 d) model 0.2195: {'yes': 'below 10c', 'no': '0.52 (model 0.780) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-3750000 fair 0.145 (30.75 d) model 0.1079: {'yes': 'below 10c', 'no': '0.60 (model 0.892) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-3500000 fair 0.09 (30.75 d) model 0.0438: {'yes': 'below 10c', 'no': '0.66 (model 0.956) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-3250000 fair 0.0475 (30.75 d) model 0.014: {'yes': 'below 10c', 'no': '0.70 (model 0.986) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-3000000 fair 0.045 (30.75 d) model 0.0034: {'yes': 'below 10c', 'no': '0.70 (model 0.997) not placed: $5.00 cap'}
-  - KXBTCMINMON-BTC-27JAN31-2750000 fair 0.03 (30.75 d) model 0.0006: {'yes': 'below 10c', 'no': '0.72 (model 0.999) not placed: $5.00 cap'}
-  - KXETHMAXMON-ETH-27JAN31-225000 fair 0.0775 (30.75 d) model 0.0618: {'yes': 'below 10c', 'no': '0.67 (model 0.938) not placed: $5.00 cap'}
-  - KXETHMAXMON-ETH-27JAN31-200000 fair 0.21 (30.75 d) model 0.2251: {'yes': 'below 10c', 'no': '0.54 (model 0.775) not placed: $5.00 cap'}
-  - KXETHMINMON-ETH-27JAN31-75000 fair 0.03 (30.75 d) model 0.0: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
-  - KXETHMINMON-ETH-27JAN31-50000 fair 0.025 (30.75 d) model 0.0: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
-  - KXETHMINMON-ETH-27JAN31-25000 fair 0.0175 (30.75 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXETHMINMON-ETH-27JAN31-150000 fair 0.7225 (30.75 d) model 0.697: {'yes': '0.47 (model 0.697) not placed: $5.00 cap', 'no': 'below 10c'}
-  - KXETHMINMON-ETH-27JAN31-125000 fair 0.195 (30.75 d) model 0.1762: {'yes': 'below 10c', 'no': '0.55 (model 0.824) not placed: $5.00 cap'}
-  - KXETHMINMON-ETH-27JAN31-100000 fair 0.05 (30.75 d) model 0.0105: {'yes': 'below 10c', 'no': '0.70 (model 0.990) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN29 fair 0.175 (28.75 d) model 0.2176: {'yes': 'below 10c', 'no': '0.57 (model 0.782) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN22 fair 0.13 (21.75 d) model 0.1603: {'yes': 'below 10c', 'no': '0.62 (model 0.840) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN15 fair 0.085 (14.75 d) model 0.0915: {'yes': 'below 10c', 'no': '0.66 (model 0.908) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27JAN08 fair 0.03 (7.75 d) model 0.0214: {'yes': 'below 10c', 'no': '0.72 (model 0.979) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB26 fair 0.345 (56.75 d) model 0.3651: {'yes': 'below 10c', 'no': '0.40 (model 0.635) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB19 fair 0.305 (49.75 d) model 0.3369: {'yes': 'below 10c', 'no': '0.44 (model 0.663) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB12 fair 0.2725 (42.75 d) model 0.3039: {'yes': 'below 10c', 'no': '0.47 (model 0.696) not placed: $5.00 cap'}
-  - KXBTCPRICE-60000-27FEB05 fair 0.23 (35.75 d) model 0.2648: {'yes': 'below 10c', 'no': '0.52 (model 0.735) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27MAR14 fair 0.095 (72.71 d) model 0.0643: {'yes': 'below 10c', 'no': '0.65 (model 0.936) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27MAR07 fair 0.08 (65.75 d) model 0.0506: {'yes': 'below 10c', 'no': '0.67 (model 0.949) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN31 fair 0.055 (30.75 d) model 0.0034: {'yes': 'below 10c', 'no': '0.69 (model 0.997) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN24 fair 0.015 (23.75 d) model 0.0008: {'yes': 'below 10c', 'no': '0.73 (model 0.999) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN17 fair 0.025 (16.75 d) model 0.0001: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27JAN10 fair 0.015 (9.75 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB28 fair 0.08 (58.75 d) model 0.0377: {'yes': 'below 10c', 'no': '0.67 (model 0.962) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB21 fair 0.05 (51.75 d) model 0.0261: {'yes': 'below 10c', 'no': '0.70 (model 0.974) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB14 fair 0.035 (44.75 d) model 0.0162: {'yes': 'below 10c', 'no': '0.71 (model 0.984) not placed: $5.00 cap'}
-  - KXBTCPRICE-30000-27FEB07 fair 0.04 (37.75 d) model 0.0085: {'yes': 'below 10c', 'no': '0.71 (model 0.992) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27MAY31 fair 0.4975 (150.71 d) model 0.6204: {'yes': '0.24 (model 0.620) not placed: $5.00 cap', 'no': '0.25 (model 0.380) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27MAR31 fair 0.405 (89.71 d) model 0.4996: {'yes': '0.15 (model 0.500) not placed: $5.00 cap', 'no': '0.34 (model 0.500)'}
-  - KXBTCPRICE-40000-27JUN30 fair 0.53 (180.71 d) model 0.6582: {'yes': '0.28 (model 0.658) not placed: $5.00 cap', 'no': '0.22 (model 0.342) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27JAN31 fair 0.165 (30.75 d) model 0.2195: {'yes': 'below 10c', 'no': '0.58 (model 0.780) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27JAN10 fair 0.04 (9.75 d) model 0.0246: {'yes': 'below 10c', 'no': '0.71 (model 0.975) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27FEB28 fair 0.3 (58.75 d) model 0.3898: {'yes': 'below 10c', 'no': '0.45 (model 0.610) not placed: $5.00 cap'}
-  - KXBTCPRICE-40000-27APR30 fair 0.465 (119.71 d) model 0.5691: {'yes': '0.21 (model 0.569) not placed: $5.00 cap', 'no': '0.28 (model 0.431)'}
-  - KXBTCPRICE-25000-27MAY31 fair 0.115 (150.71 d) model 0.0891: {'yes': 'below 10c', 'no': '0.63 (model 0.911)'}
-  - KXBTCPRICE-25000-27MAR31 fair 0.085 (89.71 d) model 0.0229: {'yes': 'below 10c', 'no': '0.66 (model 0.977)'}
-  - KXBTCPRICE-25000-27JUN30 fair 0.145 (180.71 d) model 0.1261: {'yes': 'below 10c', 'no': '0.60 (model 0.874)'}
-  - KXBTCPRICE-25000-27JAN31 fair 0.025 (30.75 d) model 0.0001: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-25000-27JAN10 fair 0.015 (9.75 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
-  - KXBTCPRICE-25000-27FEB28 fair 0.055 (58.75 d) model 0.0042: {'yes': 'below 10c', 'no': '0.69 (model 0.996) not placed: $5.00 cap'}
-  - KXBTCPRICE-25000-27APR30 fair 0.115 (119.71 d) model 0.0526: {'yes': 'below 10c', 'no': '0.63 (model 0.947)'}
-  - KXBTCPRICE-130000-27MAY13 fair 0.035 (132.12 d) model 0.0033: {'yes': 'below 10c', 'no': '0.71 (model 0.997)'}
-  - KXBTCPRICE-130000-27JUN10 fair 0.045 (160.12 d) model 0.007: {'yes': 'below 10c', 'no': '0.70 (model 0.993)'}
-  - KXBTCPRICE-130000-27JUL08 fair 0.065 (188.12 d) model 0.0121: {'yes': 'below 10c', 'no': '0.68 (model 0.988)'}
-  - KXBTCPRICE-130000-27APR15 fair 0.035 (104.12 d) model 0.0011: {'yes': 'below 10c', 'no': '0.71 (model 0.999)'}
+- At risk now: $4.89 of $5.00; open positions 0; live since None; duration over: None
+- Today: 16 bids placed, 13 cancels
+- Last quote 2027-01-01T12:00:00Z: universe 113, skipped {'shard': 0, 'days': 4, 'book': 10, 'mids': 10, 'conflict': 0}, eligible 89, candidates 107, kept 18, placed 1, not placed (cap) 88, at risk 4.89
+  - KXBTCMAXY-BTC-27DEC31-6750000 fair 0.59 (364.71 d) model 0.4987: {'yes': '0.34 (model 0.499) not placed: $5.00 cap', 'no': '0.16 (model 0.501) not placed: $5.00 cap'}
+  - KXBTCMAXY-BTC-27DEC31-6500000 fair 0.62 (364.71 d) model 0.5484: {'yes': '0.37 (model 0.548) not placed: $5.00 cap', 'no': '0.13 (model 0.452)'}
+  - KXBTCMAXY-BTC-27DEC31-6250000 fair 0.7325 (364.71 d) model 0.6034: {'yes': '0.48 (model 0.603) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMAXY-BTC-27DEC31-6000000 fair 0.755 (364.71 d) model 0.6643: {'yes': '0.50 (model 0.664) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMAXY-BTC-27DEC31-5750000 fair 0.7875 (364.71 d) model 0.7316: {'yes': '0.53 (model 0.732) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMAXY-BTC-27DEC31-5500000 fair 0.8825 (364.71 d) model 0.8061: {'yes': '0.63 (model 0.806) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMAXY-BTC-27DEC31-5250000 fair 0.91 (364.71 d) model 0.8885: {'yes': '0.66 (model 0.889) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMINY-BTC-27DEC31-4500000 fair 0.8275 (364.71 d) model 0.9072: {'yes': '0.57 (model 0.907) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMINY-BTC-27DEC31-4250000 fair 0.75 (364.71 d) model 0.8484: {'yes': '0.50 (model 0.848) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMINY-BTC-27DEC31-4000000 fair 0.6475 (364.71 d) model 0.7845: {'yes': '0.39 (model 0.785) not placed: $5.00 cap', 'no': '0.10 (model 0.215)'}
+  - KXBTCMINY-BTC-27DEC31-3750000 fair 0.565 (364.71 d) model 0.7158: {'yes': '0.31 (model 0.716) not placed: $5.00 cap', 'no': '0.18 (model 0.284)'}
+  - KXBTCMINY-BTC-27DEC31-3500000 fair 0.4775 (364.71 d) model 0.6427: {'yes': '0.22 (model 0.643) not placed: $5.00 cap', 'no': '0.27 (model 0.357) not placed: $5.00 cap'}
+  - KXBTCMINY-BTC-27DEC31-3250000 fair 0.39 (364.71 d) model 0.5659: {'yes': '0.14 (model 0.566)', 'no': '0.36 (model 0.434) not placed: $5.00 cap'}
+  - KXBTCMINY-BTC-27DEC31-3000000 fair 0.32 (364.71 d) model 0.4864: {'yes': 'below 10c', 'no': '0.43 (model 0.514) not placed: $5.00 cap'}
+  - KXBTCMINY-BTC-27DEC31-2750000 fair 0.23 (364.71 d) model 0.4057: {'yes': 'below 10c', 'no': '0.52 (model 0.594) not placed: $5.00 cap'}
+  - KXETHMAXY-ETH-27DEC31-375000 fair 0.24 (364.71 d) model 0.1166: {'yes': 'below 10c', 'no': '0.51 (model 0.883) not placed: $5.00 cap'}
+  - KXETHMAXY-ETH-27DEC31-350000 fair 0.29 (364.71 d) model 0.1463: {'yes': 'below 10c', 'no': '0.46 (model 0.854) not placed: $5.00 cap'}
+  - KXETHMAXY-ETH-27DEC31-325000 fair 0.325 (364.71 d) model 0.1846: {'yes': 'below 10c', 'no': '0.42 (model 0.815) not placed: $5.00 cap'}
+  - KXETHMAXY-ETH-27DEC31-300000 fair 0.385 (364.71 d) model 0.2344: {'yes': '0.13 (model 0.234)', 'no': '0.36 (model 0.766) not placed: $5.00 cap'}
+  - KXETHMAXY-ETH-27DEC31-275000 fair 0.455 (364.71 d) model 0.2997: {'yes': '0.20 (model 0.300)', 'no': '0.29 (model 0.700) not placed: $5.00 cap'}
+  - KXETHMAXY-ETH-27DEC31-250000 fair 0.545 (364.71 d) model 0.3858: {'yes': '0.29 (model 0.386) not placed: $5.00 cap', 'no': '0.20 (model 0.614)'}
+  - KXETHMAXY-ETH-27DEC31-225000 fair 0.6275 (364.71 d) model 0.5001: {'yes': '0.37 (model 0.500) not placed: $5.00 cap', 'no': '0.12 (model 0.500)'}
+  - KXETHMAXY-ETH-27DEC31-200000 fair 0.745 (364.71 d) model 0.653: {'yes': '0.49 (model 0.653) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXETHMINY-ETH-27DEC31-75000 fair 0.3175 (364.71 d) model 0.3222: {'yes': 'below 10c', 'no': '0.43 (model 0.678) not placed: $5.00 cap'}
+  - KXETHMINY-ETH-27DEC31-50000 fair 0.14 (364.71 d) model 0.1114: {'yes': 'below 10c', 'no': '0.61 (model 0.889) not placed: $5.00 cap'}
+  - KXETHMINY-ETH-27DEC31-25000 fair 0.05 (364.71 d) model 0.0079: {'yes': 'below 10c', 'no': '0.70 (model 0.992) not placed: $5.00 cap'}
+  - KXETHMINY-ETH-27DEC31-150000 fair 0.9225 (364.71 d) model 0.9375: {'yes': '0.67 (model 0.937) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXETHMINY-ETH-27DEC31-125000 fair 0.73 (364.71 d) model 0.7695: {'yes': '0.48 (model 0.770) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXETHMINY-ETH-27DEC31-100000 fair 0.52 (364.71 d) model 0.5589: {'yes': '0.27 (model 0.559) not placed: $5.00 cap', 'no': '0.23 (model 0.441) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-6750000 fair 0.0425 (30.71 d) model 0.0545: {'yes': 'below 10c', 'no': '0.70 (model 0.945) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-6500000 fair 0.06 (30.71 d) model 0.0901: {'yes': 'below 10c', 'no': '0.69 (model 0.910) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-6250000 fair 0.11 (30.71 d) model 0.145: {'yes': 'below 10c', 'no': '0.64 (model 0.855) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-6000000 fair 0.175 (30.71 d) model 0.2265: {'yes': 'below 10c', 'no': '0.57 (model 0.773) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-5750000 fair 0.28 (30.71 d) model 0.3426: {'yes': 'below 10c', 'no': '0.47 (model 0.657) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-5500000 fair 0.465 (30.71 d) model 0.4999: {'yes': '0.21 (model 0.500) not placed: $5.00 cap', 'no': '0.28 (model 0.500) not placed: $5.00 cap'}
+  - KXBTCMAXMON-BTC-27JAN31-5250000 fair 0.67 (30.71 d) model 0.7018: {'yes': '0.42 (model 0.702) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMAXMON-BTC-27JAN31-5000000 fair 0.915 (30.71 d) model 0.9449: {'yes': '0.66 (model 0.945) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXBTCMINMON-BTC-27JAN31-4500000 fair 0.5575 (30.71 d) model 0.5984: {'yes': '0.30 (model 0.598) not placed: $5.00 cap', 'no': '0.19 (model 0.402) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-4250000 fair 0.36 (30.71 d) model 0.3925: {'yes': '0.11 (model 0.392)', 'no': '0.39 (model 0.608) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-4000000 fair 0.2175 (30.71 d) model 0.227: {'yes': 'below 10c', 'no': '0.53 (model 0.773) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-3750000 fair 0.1425 (30.71 d) model 0.1125: {'yes': 'below 10c', 'no': '0.60 (model 0.888) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-3500000 fair 0.09 (30.71 d) model 0.0461: {'yes': 'below 10c', 'no': '0.66 (model 0.954) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-3250000 fair 0.04 (30.71 d) model 0.0149: {'yes': 'below 10c', 'no': '0.71 (model 0.985) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-3000000 fair 0.045 (30.71 d) model 0.0036: {'yes': 'below 10c', 'no': '0.70 (model 0.996) not placed: $5.00 cap'}
+  - KXBTCMINMON-BTC-27JAN31-2750000 fair 0.03 (30.71 d) model 0.0006: {'yes': 'below 10c', 'no': '0.72 (model 0.999) not placed: $5.00 cap'}
+  - KXETHMAXMON-ETH-27JAN31-225000 fair 0.075 (30.71 d) model 0.0599: {'yes': 'below 10c', 'no': '0.67 (model 0.940) not placed: $5.00 cap'}
+  - KXETHMAXMON-ETH-27JAN31-200000 fair 0.21 (30.71 d) model 0.2186: {'yes': 'below 10c', 'no': '0.54 (model 0.781) not placed: $5.00 cap'}
+  - KXETHMINMON-ETH-27JAN31-75000 fair 0.03 (30.71 d) model 0.0: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
+  - KXETHMINMON-ETH-27JAN31-50000 fair 0.025 (30.71 d) model 0.0: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
+  - KXETHMINMON-ETH-27JAN31-25000 fair 0.015 (30.71 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXETHMINMON-ETH-27JAN31-150000 fair 0.7025 (30.71 d) model 0.7142: {'yes': '0.45 (model 0.714) not placed: $5.00 cap', 'no': 'below 10c'}
+  - KXETHMINMON-ETH-27JAN31-125000 fair 0.1925 (30.71 d) model 0.1858: {'yes': 'below 10c', 'no': '0.55 (model 0.814) not placed: $5.00 cap'}
+  - KXETHMINMON-ETH-27JAN31-100000 fair 0.05 (30.71 d) model 0.0116: {'yes': 'below 10c', 'no': '0.70 (model 0.988) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN29 fair 0.175 (28.71 d) model 0.2122: {'yes': 'below 10c', 'no': '0.57 (model 0.788) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN22 fair 0.13 (21.71 d) model 0.1552: {'yes': 'below 10c', 'no': '0.62 (model 0.845) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN15 fair 0.085 (14.71 d) model 0.0875: {'yes': 'below 10c', 'no': '0.66 (model 0.913) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27JAN08 fair 0.03 (7.71 d) model 0.0196: {'yes': 'below 10c', 'no': '0.72 (model 0.980) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB26 fair 0.3475 (56.71 d) model 0.3596: {'yes': 'below 10c', 'no': '0.40 (model 0.640) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB19 fair 0.305 (49.71 d) model 0.3313: {'yes': 'below 10c', 'no': '0.44 (model 0.669) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB12 fair 0.2725 (42.71 d) model 0.2983: {'yes': 'below 10c', 'no': '0.47 (model 0.702) not placed: $5.00 cap'}
+  - KXBTCPRICE-60000-27FEB05 fair 0.2325 (35.71 d) model 0.2591: {'yes': 'below 10c', 'no': '0.51 (model 0.741) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27MAR14 fair 0.0975 (72.67 d) model 0.0667: {'yes': 'below 10c', 'no': '0.65 (model 0.933) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27MAR07 fair 0.08 (65.71 d) model 0.0527: {'yes': 'below 10c', 'no': '0.67 (model 0.947) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN31 fair 0.055 (30.71 d) model 0.0036: {'yes': 'below 10c', 'no': '0.69 (model 0.996) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN24 fair 0.015 (23.71 d) model 0.0009: {'yes': 'below 10c', 'no': '0.73 (model 0.999) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN17 fair 0.025 (16.71 d) model 0.0001: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27JAN10 fair 0.0175 (9.71 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB28 fair 0.08 (58.71 d) model 0.0394: {'yes': 'below 10c', 'no': '0.67 (model 0.961) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB21 fair 0.0475 (51.71 d) model 0.0274: {'yes': 'below 10c', 'no': '0.70 (model 0.973) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB14 fair 0.0325 (44.71 d) model 0.0171: {'yes': 'below 10c', 'no': '0.71 (model 0.983) not placed: $5.00 cap'}
+  - KXBTCPRICE-30000-27FEB07 fair 0.0375 (37.71 d) model 0.009: {'yes': 'below 10c', 'no': '0.71 (model 0.991) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27MAY31 fair 0.495 (150.67 d) model 0.6265: {'yes': '0.24 (model 0.626) not placed: $5.00 cap', 'no': '0.25 (model 0.374) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27MAR31 fair 0.405 (89.67 d) model 0.5069: {'yes': '0.15 (model 0.507) not placed: $5.00 cap', 'no': '0.34 (model 0.493)'}
+  - KXBTCPRICE-40000-27JUN30 fair 0.53 (180.67 d) model 0.6638: {'yes': '0.28 (model 0.664) not placed: $5.00 cap', 'no': '0.22 (model 0.336) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27JAN31 fair 0.155 (30.71 d) model 0.227: {'yes': 'below 10c', 'no': '0.59 (model 0.773) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27JAN10 fair 0.04 (9.71 d) model 0.0267: {'yes': 'below 10c', 'no': '0.71 (model 0.973) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27FEB28 fair 0.2975 (58.71 d) model 0.3977: {'yes': 'below 10c', 'no': '0.45 (model 0.602) not placed: $5.00 cap'}
+  - KXBTCPRICE-40000-27APR30 fair 0.465 (119.67 d) model 0.5757: {'yes': '0.21 (model 0.576) not placed: $5.00 cap', 'no': '0.28 (model 0.424)'}
+  - KXBTCPRICE-25000-27MAY31 fair 0.115 (150.67 d) model 0.0916: {'yes': 'below 10c', 'no': '0.63 (model 0.908)'}
+  - KXBTCPRICE-25000-27MAR31 fair 0.085 (89.67 d) model 0.0239: {'yes': 'below 10c', 'no': '0.66 (model 0.976)'}
+  - KXBTCPRICE-25000-27JUN30 fair 0.145 (180.67 d) model 0.1291: {'yes': 'below 10c', 'no': '0.60 (model 0.871)'}
+  - KXBTCPRICE-25000-27JAN31 fair 0.025 (30.71 d) model 0.0001: {'yes': 'below 10c', 'no': '0.72 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-25000-27JAN10 fair 0.015 (9.71 d) model 0.0: {'yes': 'below 10c', 'no': '0.73 (model 1.000) not placed: $5.00 cap'}
+  - KXBTCPRICE-25000-27FEB28 fair 0.055 (58.71 d) model 0.0045: {'yes': 'below 10c', 'no': '0.69 (model 0.995) not placed: $5.00 cap'}
+  - KXBTCPRICE-25000-27APR30 fair 0.115 (119.67 d) model 0.0544: {'yes': 'below 10c', 'no': '0.63 (model 0.946)'}
+  - KXBTCPRICE-130000-27MAY13 fair 0.035 (132.08 d) model 0.0033: {'yes': 'below 10c', 'no': '0.71 (model 0.997)'}
+  - KXBTCPRICE-130000-27JUN10 fair 0.045 (160.08 d) model 0.007: {'yes': 'below 10c', 'no': '0.70 (model 0.993)'}
+  - KXBTCPRICE-130000-27JUL08 fair 0.065 (188.08 d) model 0.012: {'yes': 'below 10c', 'no': '0.68 (model 0.988)'}
+  - KXBTCPRICE-130000-27APR15 fair 0.035 (104.08 d) model 0.0011: {'yes': 'below 10c', 'no': '0.71 (model 0.999)'}
