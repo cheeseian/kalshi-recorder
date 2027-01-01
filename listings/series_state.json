@@ -321,7 +321,7 @@ null,
 null
 ],
 "KXBRENT15M":[
-1,
+0,
 "2027-01-01",
 "baseline"
 ],
@@ -366,7 +366,7 @@ null
 "baseline"
 ],
 "KXBTCMINH":[
-0,
+1,
 "2027-01-01",
 "baseline"
 ],
@@ -731,7 +731,7 @@ null
 "baseline"
 ],
 "KXETHMINH":[
-0,
+1,
 "2027-01-01",
 "baseline"
 ],
@@ -1291,7 +1291,7 @@ null
 "baseline"
 ],
 "KXNATGAS15M":[
-1,
+0,
 "2027-01-01",
 "baseline"
 ],
@@ -1671,7 +1671,7 @@ null
 "baseline"
 ],
 "KXSOLMINH":[
-0,
+1,
 "2027-01-01",
 "baseline"
 ],
@@ -2241,7 +2241,7 @@ null,
 null
 ],
 "KXWTI15M":[
-1,
+0,
 "2027-01-01",
 "baseline"
 ],
