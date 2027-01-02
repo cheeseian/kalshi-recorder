@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:51:55Z",
+ "updated": "2027-01-02T02:01:57Z",
  "mode": "dry",
  "h149": {
   "kill": null,
@@ -28,7 +28,7 @@
   "mean_realized_per_ct": null,
   "printthroughs": 0,
   "printthroughs_filled": 0,
-  "at_risk": 4.94,
+  "at_risk": 4.95,
   "cap": 5.0,
   "open_positions": {},
   "duration_over": null,
