@@ -1,22 +1,22 @@
 {
  "day": "2027-01-02",
- "runs": 4,
- "last_run": "2027-01-02T02:16:21Z",
- "active_max": 5455,
- "active_last": 5455,
- "usd_per_day_active_last": 92314.19,
+ "runs": 5,
+ "last_run": "2027-01-02T03:16:19Z",
+ "active_max": 5479,
+ "active_last": 5479,
+ "usd_per_day_active_last": 92672.19,
  "by_class": {
   "thin_ladder": [
-   3068,
-   51667.42
+   3087,
+   51814.71
   ],
   "other": [
-   1900,
-   21701.66
+   1901,
+   21737.66
   ],
   "ladder": [
-   487,
-   18945.11
+   491,
+   19119.82
   ]
  },
  "by_category": {
@@ -25,12 +25,12 @@
    27803.37
   ],
   "Financials": [
-   1293,
-   17946.33
+   1310,
+   18184.33
   ],
   "Economics": [
-   881,
-   14932.83
+   888,
+   15052.83
   ],
   "Politics": [
    196,
@@ -59,8 +59,8 @@
  },
  "by_description": {
   "series_lip": [
-   5400,
-   91100.19
+   5424,
+   91458.19
   ],
   "new_event": [
    55,
@@ -69,8 +69,8 @@
  },
  "by_frequency": {
   "one_off": [
-   2735,
-   32820.18
+   2744,
+   32968.18
   ],
   "custom": [
    901,
@@ -85,12 +85,12 @@
    12772.75
   ],
   "annual": [
-   256,
-   5008.11
+   262,
+   5092.11
   ],
   "quarterly": [
-   59,
-   826.0
+   68,
+   952.0
   ]
  },
  "crypto": {
@@ -100,7 +100,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 40,
+ "new_programs_today": 309,
  "vanished_today": 1,
  "top_series": [
   [
@@ -269,7 +269,7 @@
    5,
    500.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXNCAAFCOACHOUT",
