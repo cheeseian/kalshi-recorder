@@ -42,6 +42,6 @@ jobs:
             gh release upload "$TAG" "$name" -R "$R"
             rm -f "$name"
           done
-          n=$(gh api "repos/$R/releases/tags/$TAG" --jq '[.assets[].name | select(startswith("l2raw_"))] | length')
+          n=$(gh api "repos/$R/releases/tags/$TAG" --jq '[.assets[].name | select(startswith("l2raw_") and endswith(".zip"))] | length')
           echo "run zips in the release: $n of 31"
           [ "$n" -eq 31 ]
