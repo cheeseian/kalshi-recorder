@@ -685,6 +685,14 @@ def write_md(sm, path):
     open(path, "w").write("\n".join(L) + "\n")
 
 
+
+def event_line(kind, now, kw):
+    """One events.jsonl line. kw may carry its own t/ts (entry_fill rows do); those win over the shadow clock.
+    Before 2027-01-02 this built dict(kind=, t=, ts=, **kw) and crashed on the first paper fill ever."""
+    row = dict(kind=kind, t=round(now, 3), ts=iso(now))
+    row.update(kw)
+    return json.dumps(row, separators=(",", ":")) + "\n"
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--events", required=True)
@@ -699,7 +707,7 @@ def main():
     evf = open(os.path.join(a.out, "events.jsonl"), "a")
 
     def log(kind, **kw):
-        evf.write(json.dumps(dict(kind=kind, t=round(sh.now, 3), ts=iso(sh.now), **kw), separators=(",", ":")) + "\n")
+        evf.write(event_line(kind, sh.now, kw))
 
     sh = Shadow(st, log)
     dry = [e for e in load_dry(a.events) if e["t"] >= START_T - 1]

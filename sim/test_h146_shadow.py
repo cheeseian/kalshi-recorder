@@ -128,3 +128,10 @@ def test_old_state_without_shards_still_summarizes(tmp_path):
     sm = H.summarize(st, T0 + 7200)
     assert sm["by_shard"] == {"None": {"fills": 1, "trips": 0}}
     assert list(sm["per_day"].values())[0]["eligible_by_shard_max"] == {}
+
+
+def test_event_line_accepts_rows_with_their_own_t():
+    line = H.event_line("entry_fill", 1767225600.0, dict(t=1767225600.0, ts="x", ticker="T", n=1.0))
+    d = json.loads(line)
+    assert d["kind"] == "entry_fill" and d["ticker"] == "T" and d["ts"] == "x"
+    assert json.loads(H.event_line("cancel", 5.0, dict(id=1)))["t"] == 5.0
