@@ -1,22 +1,22 @@
 {
  "day": "2027-01-02",
- "runs": 5,
- "last_run": "2027-01-02T03:16:19Z",
+ "runs": 6,
+ "last_run": "2027-01-02T04:16:24Z",
  "active_max": 5479,
  "active_last": 5479,
  "usd_per_day_active_last": 92672.19,
  "by_class": {
   "thin_ladder": [
-   3087,
-   51814.71
+   3078,
+   51760.43
   ],
   "other": [
    1901,
    21737.66
   ],
   "ladder": [
-   491,
-   19119.82
+   500,
+   19174.1
   ]
  },
  "by_category": {
@@ -100,7 +100,7 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 309,
+ "new_programs_today": 355,
  "vanished_today": 1,
  "top_series": [
   [
@@ -192,7 +192,7 @@
    11,
    1100.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXPANAMAWEEKLY",
@@ -269,7 +269,7 @@
    5,
    500.0,
    "Politics",
-   "ladder"
+   "thin_ladder"
   ],
   [
    "KXNCAAFCOACHOUT",
