@@ -1,22 +1,22 @@
 {
  "day": "2027-01-02",
- "runs": 13,
- "last_run": "2027-01-02T09:47:29Z",
- "active_max": 6453,
- "active_last": 6453,
- "usd_per_day_active_last": 116068.19,
+ "runs": 14,
+ "last_run": "2027-01-02T10:17:26Z",
+ "active_max": 6461,
+ "active_last": 6461,
+ "usd_per_day_active_last": 116180.19,
  "by_class": {
   "thin_ladder": [
-   3721,
-   66067.71
+   3720,
+   65714.71
   ],
   "other": [
    2058,
    26309.66
   ],
   "ladder": [
-   674,
-   23690.82
+   683,
+   24155.82
   ]
  },
  "by_category": {
@@ -25,8 +25,8 @@
    28350.37
   ],
   "Financials": [
-   1630,
-   24639.33
+   1638,
+   24751.33
   ],
   "Economics": [
    1031,
@@ -63,8 +63,8 @@
  },
  "by_description": {
   "series_lip": [
-   5523,
-   93815.19
+   5531,
+   93927.19
   ],
   "new_event": [
    930,
@@ -73,8 +73,8 @@
  },
  "by_frequency": {
   "one_off": [
-   2801,
-   34066.18
+   2809,
+   34178.18
   ],
   "custom": [
    1037,
@@ -169,7 +169,7 @@
    18,
    1800.0,
    "Politics",
-   "thin_ladder"
+   "ladder"
   ],
   [
    "KXBABELMANDEBWEEKLY",
