@@ -1,23 +1,23 @@
 {
- "updated": "2027-01-01T09:40:26Z",
- "processed_through": "2027-01-01T05:00:36Z",
- "assets": 38,
- "fills": 0,
- "contracts": 0,
- "trips": 0,
- "realized": 0,
- "c_per_ct": null,
+ "updated": "2027-01-02T10:27:04Z",
+ "processed_through": "2027-01-02T06:59:07Z",
+ "assets": 43,
+ "fills": 2,
+ "contracts": 1.0,
+ "trips": 1,
+ "realized": 0.0274,
+ "c_per_ct": 2.74,
  "ci90": null,
- "events": 0,
+ "events": 1,
  "hold_to_settlement_c": null,
  "n_settled_fills": 0,
  "open_positions": {},
- "resting": 16,
+ "resting": 22,
  "kill": null,
  "queue": {
-  "at_price_prints": 0,
+  "at_price_prints": 1,
   "at_price_cleared": 0,
-  "through_prints": 0
+  "through_prints": 2
  },
  "per_day": {
   "2026-12-23": {
@@ -133,20 +133,44 @@
    "coverage": 0.844
   },
   "2027-01-01": {
-   "quotes": 5,
-   "eligible_min": 39,
-   "eligible_max": 39,
+   "quotes": 24,
+   "eligible_min": 37,
+   "eligible_max": 101,
    "universe": 147,
    "eligible_by_shard_max": {
-    "2": 39
+    "2": 101
+   },
+   "fills": 2,
+   "trips_closed": 1,
+   "max_at_risk": 5.0,
+   "skipped": {
+    "fill in last 24 h": 9,
+    "open position in event": 6
+   },
+   "coverage": 0.843
+  },
+  "2027-01-02": {
+   "quotes": 7,
+   "eligible_min": 99,
+   "eligible_max": 100,
+   "universe": 113,
+   "eligible_by_shard_max": {
+    "2": 100
    },
    "fills": 0,
    "trips_closed": 0,
-   "max_at_risk": 4.95,
-   "skipped": {},
-   "coverage": 0.18
+   "max_at_risk": 4.87,
+   "skipped": {
+    "fill in last 24 h": 10
+   },
+   "coverage": 0.239
   }
  },
- "by_shard": {},
+ "by_shard": {
+  "2": {
+   "fills": 2,
+   "trips": 1
+  }
+ },
  "bar": "H146-prosp: >= 40 fills with completed exit; mean > 0 with event-clustered 90% CI > 0 (read descriptively, spec shadow/spec.md)"
 }
