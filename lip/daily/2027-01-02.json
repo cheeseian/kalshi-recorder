@@ -1,22 +1,22 @@
 {
  "day": "2027-01-02",
- "runs": 10,
- "last_run": "2027-01-02T07:47:11Z",
+ "runs": 11,
+ "last_run": "2027-01-02T08:35:23Z",
  "active_max": 6450,
  "active_last": 6450,
- "usd_per_day_active_last": 116037.19,
+ "usd_per_day_active_last": 116026.19,
  "by_class": {
   "thin_ladder": [
-   3728,
-   66110.71
+   3708,
+   65553.71
   ],
   "other": [
-   2057,
-   26295.66
+   2058,
+   26309.66
   ],
   "ladder": [
-   665,
-   23630.82
+   684,
+   24162.82
   ]
  },
  "by_category": {
@@ -29,8 +29,8 @@
    24639.33
   ],
   "Economics": [
-   1027,
-   17757.83
+   1028,
+   17771.83
   ],
   "Politics": [
    203,
@@ -45,8 +45,8 @@
    6618.28
   ],
   "Crypto": [
-   217,
-   5652.0
+   216,
+   5627.0
   ],
   "Sports": [
    368,
@@ -63,12 +63,12 @@
  },
  "by_description": {
   "series_lip": [
-   5519,
-   93759.19
+   5520,
+   93773.19
   ],
   "new_event": [
-   931,
-   22278.0
+   930,
+   22253.0
   ]
  },
  "by_frequency": {
@@ -81,16 +81,16 @@
    30506.68
   ],
   "monthly": [
-   1707,
-   27205.47
+   1706,
+   27180.47
   ],
   "weekly": [
    422,
    13877.75
   ],
   "annual": [
-   415,
-   9429.11
+   416,
+   9443.11
   ],
   "quarterly": [
    68,
@@ -98,13 +98,13 @@
   ]
  },
  "crypto": {
-  "monthly": [
-   102,
-   2726.0
-  ],
   "annual": [
    99,
    2702.0
+  ],
+  "monthly": [
+   101,
+   2701.0
   ],
   "one_off": [
    16,
@@ -112,8 +112,8 @@
   ]
  },
  "fast_programs": [],
- "new_programs_today": 372,
- "vanished_today": 10,
+ "new_programs_today": 428,
+ "vanished_today": 11,
  "top_series": [
   [
    "KXRT",
