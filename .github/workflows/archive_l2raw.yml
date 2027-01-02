@@ -1,0 +1,47 @@
+# One-off, manual: copy the Dec 16-23 2026 raw L2 artifacts (l2-raw-<run>, expiring 2027-01-15..22) into the
+# prerelease l2raw-archive-202612 (not latest). Owner-approved 2027-01-02. Each artifact zip is checked against
+# archive/l2raw_manifest_202612.tsv (size + sha256 of every hourly file) before upload. Safe to re-run: runs
+# already uploaded are skipped. Touches no other release, artifact or workflow.
+name: archive-l2raw-202612
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: archive-l2raw-202612
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+      TAG: l2raw-archive-202612
+      M: archive/l2raw_manifest_202612.tsv
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the prerelease if missing
+        run: |
+          gh release view "$TAG" -R "$R" >/dev/null 2>&1 || gh release create "$TAG" -R "$R" --prerelease --latest=false \
+            --title "Raw L2 archive 2026-12-16 06:00 .. 12-23 00:59 UTC" \
+            --notes "31 record runs (49731602470 .. 51147460893), 179 hourly jsonl.gz files, 24,918,577,920 bytes. One zip per run (the original l2-raw-<run> artifact), each verified against the manifest asset (size + sha256)." \
+            "$M"
+      - name: Copy, verify and upload each run
+        run: |
+          set -euo pipefail
+          have=$(gh api "repos/$R/releases/tags/$TAG" --jq '.assets[].name')
+          for run in $(tail -n +2 "$M" | cut -f1 | sort -u); do
+            name="l2raw_${run}.zip"
+            if grep -qx "$name" <<<"$have"; then echo "skip $name (already uploaded)"; continue; fi
+            id=$(gh api "repos/$R/actions/runs/$run/artifacts" --jq ".artifacts[] | select(.name==\"l2-raw-$run\" and .expired==false) | .id")
+            if [ -z "$id" ]; then echo "::error::artifact l2-raw-$run not found or expired"; exit 1; fi
+            gh api "repos/$R/actions/artifacts/$id/zip" > "$name"
+            python3 archive/verify_l2raw.py "$run" "$name" "$M"
+            gh release upload "$TAG" "$name" -R "$R"
+            rm -f "$name"
+          done
+          n=$(gh api "repos/$R/releases/tags/$TAG" --jq '[.assets[].name | select(startswith("l2raw_"))] | length')
+          echo "run zips in the release: $n of 31"
+          [ "$n" -eq 31 ]
